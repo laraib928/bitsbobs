@@ -3,6 +3,8 @@
 import { revalidatePath } from 'next/cache';
 import { createClient, createAdminClient } from '@/lib/supabase/server';
 import type { Database } from '@/lib/supabase/database.types';
+import { sendTradeApprovalEmail } from '@/lib/email/sendTradeApproval';
+import { sendAdminTradeApprovalNotification } from '@/lib/email/sendAdminTradeApproval';
 
 type OrderStatus = Database['public']['Enums']['order_status'];
 type AccountStatus = Database['public']['Enums']['account_status'];
@@ -103,33 +105,132 @@ export async function updateTradeAccountStatusAction(
 
     if (isConfigured) {
       const adminClient = createAdminClient();
+
+      // Retrieve existing profile state for duplicate prevention and email details
+      const { data: existingProfile, error: fetchError } = await adminClient
+        .from('profiles')
+        .select('id, status, approved_at, notes, email, contact_name, business_name, phone')
+        .eq('id', profileId)
+        .maybeSingle();
+
+      if (fetchError) {
+        console.error('[Admin] Error fetching profile prior to status change:', fetchError);
+      }
+
+      // Check if this is a first-time approval transitioning from pending to approved
+      // Prevents duplicate emails if admin double-clicks or refreshes the page
+      const wasPending = existingProfile?.status === 'pending';
+      const isAlreadyApproved = existingProfile?.status === 'approved' || Boolean(existingProfile?.approved_at);
+      const emailAlreadySent = Boolean(existingProfile?.notes?.includes('APPROVAL_EMAIL_SENT'));
+      const shouldSendApprovalEmail =
+        newStatus === 'approved' &&
+        wasPending &&
+        !isAlreadyApproved &&
+        !emailAlreadySent;
+
       const updateData: Database['public']['Tables']['profiles']['Update'] = {
         status: newStatus,
         updated_at: new Date().toISOString(),
       };
 
       if (newStatus === 'approved') {
-        updateData.approved_at = new Date().toISOString();
-        updateData.approved_by = auth.adminId || null;
+        updateData.approved_at = existingProfile?.approved_at || new Date().toISOString();
+        const isValidUuid =
+          typeof auth.adminId === 'string' &&
+          /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(auth.adminId);
+        updateData.approved_by = isValidUuid ? auth.adminId : null;
       }
 
+      // Prepare notes with stamps (reason note stamp and/or approval email record stamp)
+      const noteAdditions: string[] = [];
       if (reason) {
-        const { data: existing } = await adminClient
-          .from('profiles')
-          .select('notes')
-          .eq('id', profileId)
-          .single();
-        const noteStamp = `[${newStatus.toUpperCase()}: ${new Date().toLocaleDateString('en-GB')}] ${reason}`;
-        updateData.notes = existing?.notes ? `${existing.notes}\n${noteStamp}` : noteStamp;
+        noteAdditions.push(`[${newStatus.toUpperCase()}: ${new Date().toLocaleDateString('en-GB')}] ${reason}`);
+      }
+      if (shouldSendApprovalEmail) {
+        noteAdditions.push(`[APPROVAL_EMAIL_SENT: ${new Date().toISOString()}]`);
       }
 
-      const { error } = await adminClient
+      if (noteAdditions.length > 0) {
+        const existingNotes = existingProfile?.notes ? existingProfile.notes.trim() : '';
+        updateData.notes = existingNotes
+          ? `${existingNotes}\n${noteAdditions.join('\n')}`
+          : noteAdditions.join('\n');
+      }
+
+      // 1. Commit update to the database FIRST
+      const { error: updateError } = await adminClient
         .from('profiles')
         .update(updateData)
         .eq('id', profileId);
 
-      if (error) {
-        return { success: false, error: error.message };
+      if (updateError) {
+        return { success: false, error: updateError.message };
+      }
+
+      // 2. ONLY AFTER database update succeeds, send approval notifications
+      if (shouldSendApprovalEmail) {
+        let recipientEmail: string | undefined = existingProfile?.email?.trim();
+
+        // Fallback to Supabase Auth User record if email is absent on profile row
+        if (!recipientEmail) {
+          try {
+            const { data: authUser } = await adminClient.auth.admin.getUserById(profileId);
+            recipientEmail = authUser?.user?.email?.trim();
+          } catch (authLookupErr) {
+            console.warn('[Admin] Could not retrieve email from Supabase Auth:', authLookupErr);
+          }
+        }
+
+        // 2a. Attempt Customer Notification (independent)
+        if (recipientEmail) {
+          try {
+            const emailResult = await sendTradeApprovalEmail({
+              to: recipientEmail,
+              customerName: existingProfile?.contact_name || existingProfile?.business_name || 'Valued Retailer',
+              businessName: existingProfile?.business_name || undefined,
+            });
+
+            if (!emailResult.success) {
+              console.error(
+                `[Admin] Failed to deliver trade approval email to customer (${recipientEmail}):`,
+                emailResult.error
+              );
+            } else {
+              console.info(
+                `[Admin] Customer approval email sent successfully${emailResult.simulated ? ' (simulated)' : ''} to ${recipientEmail}. Message ID: ${emailResult.messageId}`
+              );
+            }
+          } catch (emailErr) {
+            console.error('[Admin] Unexpected error sending customer trade approval email:', emailErr);
+          }
+        } else {
+          console.warn(`[Admin] Account ${profileId} approved, but no registered customer email address was found.`);
+        }
+
+        // 2b. Attempt Admin Notification (sent independently of customer email status)
+        try {
+          const adminNotificationResult = await sendAdminTradeApprovalNotification({
+            businessName: existingProfile?.business_name || 'N/A',
+            contactName: existingProfile?.contact_name || 'N/A',
+            customerEmail: recipientEmail || existingProfile?.email || 'N/A',
+            phone: existingProfile?.phone || undefined,
+            approvedAt: (updateData.approved_at as string | undefined) || undefined,
+            approvedBy: (updateData.approved_by as string | undefined) || auth.adminId || 'Admin',
+          });
+
+          if (!adminNotificationResult.success) {
+            console.error(
+              '[Admin] Admin trade approval notification delivery failed:',
+              adminNotificationResult.error
+            );
+          } else {
+            console.info(
+              `[Admin] Admin notification successfully sent${adminNotificationResult.simulated ? ' (simulated)' : ''}. Message ID: ${adminNotificationResult.messageId}`
+            );
+          }
+        } catch (adminEmailErr) {
+          console.error('[Admin] Unexpected error sending admin approval notification:', adminEmailErr);
+        }
       }
     }
 
