@@ -18,6 +18,8 @@ import { matchesProductSearch } from '@/lib/search';
 interface TradeShopViewProps {
   initialData: TradeShopData;
   initialQuery?: string;
+  initialTab?: string;
+  initialSub?: string;
   mode?: 'trade' | 'retail';
 }
 
@@ -399,6 +401,8 @@ function FilterControls({
 export function TradeShopView({
   initialData,
   initialQuery = '',
+  initialTab,
+  initialSub,
   mode = 'trade',
 }: TradeShopViewProps) {
   const { showToast } = useToast();
@@ -408,13 +412,24 @@ export function TradeShopView({
   const [selectedCategory, setSelectedCategory] = useState<string>(
     initialData.currentCategory?.slug || 'all'
   );
-  const [selectedType, setSelectedType] = useState<string>('all');
+  const [selectedType, setSelectedType] = useState<string>(initialSub || 'all');
   const [inStockOnly, setInStockOnly] = useState(false);
-  const [newOnly, setNewOnly] = useState(false);
+  const [newOnly, setNewOnly] = useState(initialTab === 'fresh');
+  const [offersOnly, setOffersOnly] = useState(initialTab === 'offers');
   const [sortBy, setSortBy] = useState<
     'best' | 'profit' | 'newest' | 'alpha' | 'price-asc' | 'price-desc'
-  >('best');
+  >(initialTab === 'fresh' ? 'newest' : 'best');
   const [search, setSearch] = useState(initialQuery);
+
+  useEffect(() => {
+    setNewOnly(initialTab === 'fresh');
+    setOffersOnly(initialTab === 'offers');
+    if (initialTab === 'fresh') setSortBy('newest');
+  }, [initialTab]);
+
+  useEffect(() => {
+    if (initialSub) setSelectedType(initialSub);
+  }, [initialSub]);
 
   // View mode: Grid vs List (persisted in localStorage)
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
@@ -439,14 +454,16 @@ export function TradeShopView({
     }
     if (inStockOnly) count++;
     if (newOnly) count++;
+    if (offersOnly) count++;
     return count;
-  }, [mode, selectedCategory, selectedType, inStockOnly, newOnly]);
+  }, [mode, selectedCategory, selectedType, inStockOnly, newOnly, offersOnly]);
 
   const handleResetFilters = () => {
     setSelectedCategory('all');
     setSelectedType('all');
     setInStockOnly(false);
     setNewOnly(false);
+    setOffersOnly(false);
     setSearch('');
   };
 
@@ -659,6 +676,11 @@ export function TradeShopView({
       );
     }
 
+    // Special offers filter (?tab=offers)
+    if (offersOnly) {
+      list = list.filter((p) => p.flags.specialOffer);
+    }
+
     // Search query with synonyms support
     if (search.trim()) {
       list = list.filter((p) => matchesProductSearch(p, search));
@@ -699,6 +721,7 @@ export function TradeShopView({
     selectedType,
     search,
     sortBy,
+    offersOnly,
     initialData.categories,
     subcategoriesList,
   ]);
@@ -709,23 +732,6 @@ export function TradeShopView({
     mode === 'trade' ? tradeSubcategoryCounts : retailSubcategoryCounts;
   const currentCatCount =
     mode === 'trade' ? tradeAllCount : retailCurrentCatCount;
-
-  // Auto-reset selectedCategory if it has 0 products
-  useEffect(() => {
-    if (selectedCategory !== 'all') {
-      const count =
-        categoryCounts[selectedCategory] ??
-        categoryCounts[
-          initialData.categories.find(
-            (c) => c.slug === selectedCategory || c.id === selectedCategory
-          )?.id || ''
-        ] ??
-        0;
-      if (count === 0 && allCount > 0) {
-        setSelectedCategory('all');
-      }
-    }
-  }, [selectedCategory, categoryCounts, allCount, initialData.categories]);
 
   // Auto-reset selectedType if it has 0 products
   useEffect(() => {
@@ -881,6 +887,53 @@ export function TradeShopView({
         </div>
       </div>
 
+      {/* Horizontal Category Tabs (All Products + Non-empty Categories) */}
+      <nav
+        aria-label="Shop categories"
+        className="flex items-center gap-2 overflow-x-auto pb-1 [scrollbar-width:none]"
+      >
+        <Link
+          href={mode === 'trade' ? '/trade/shop' : '/shop'}
+          onClick={() => {
+            setSelectedCategory('all');
+            setSelectedType('all');
+            setVisibleCount(24);
+          }}
+          className={`flex-none inline-flex items-center gap-1.5 h-9 px-4 rounded-full text-[13px] font-bold no-underline transition-colors border ${
+            selectedCategory === 'all'
+              ? 'bg-navy-deep text-white border-navy-deep'
+              : 'bg-white text-ink border-line hover:border-brand-navy'
+          }`}
+        >
+          <span>All Products</span>
+          <span className="opacity-75 text-[12px]">({allCount})</span>
+        </Link>
+        {initialData.categories.map((cat) => {
+          const count = categoryCounts[cat.id] ?? categoryCounts[cat.slug] ?? 0;
+          if (count <= 0) return null;
+          const isCurrent = selectedCategory === cat.slug || selectedCategory === cat.id;
+          return (
+            <Link
+              key={cat.id}
+              href={`${mode === 'trade' ? '/trade/shop' : '/shop'}/${cat.slug}`}
+              onClick={() => {
+                setSelectedCategory(cat.slug);
+                setSelectedType('all');
+                setVisibleCount(24);
+              }}
+              className={`flex-none inline-flex items-center gap-1.5 h-9 px-4 rounded-full text-[13px] font-bold no-underline transition-colors border ${
+                isCurrent
+                  ? 'bg-navy-deep text-white border-navy-deep'
+                  : 'bg-white text-ink border-line hover:border-brand-navy'
+              }`}
+            >
+              <span>{cat.name}</span>
+              <span className="opacity-75 text-[12px]">({count})</span>
+            </Link>
+          );
+        })}
+      </nav>
+
       {/* 2. Promotion & Display Stands Banner Row */}
       {mode === 'trade' ? (
         <div
@@ -983,23 +1036,30 @@ export function TradeShopView({
           className="flex-1 min-w-0 flex flex-col gap-6"
         >
           {filteredProducts.length === 0 ? (
-            <div className="bg-white border border-line rounded-[16px] p-12 text-center text-muted">
-              <p className="text-[16px] font-bold text-ink">
-                No products match your filters.
+            <div className="bg-white border border-line rounded-[16px] p-10 sm:p-12 text-center text-muted flex flex-col items-center gap-3">
+              <p className="m-0 text-[17px] font-bold text-ink">
+                {selectedCategory !== 'all' && currentCatCount === 0
+                  ? 'No products in this category yet.'
+                  : 'No products match your filters.'}
               </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSelectedCategory('all');
-                  setSelectedType('all');
-                  setInStockOnly(false);
-                  setNewOnly(false);
-                  setSearch('');
-                }}
-                className="mt-3 px-4 py-2 rounded-xl bg-brand-navy text-white text-[13px] font-bold border-0 cursor-pointer hover:bg-navy-deep transition-colors"
-              >
-                Reset all filters
-              </button>
+              <div className="flex flex-wrap items-center justify-center gap-2.5">
+                <Link
+                  href={mode === 'trade' ? '/trade/shop' : '/shop'}
+                  onClick={handleResetFilters}
+                  className="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-brand-navy text-white text-[13px] font-bold no-underline hover:bg-navy-deep transition-colors"
+                >
+                  View All Products
+                </Link>
+                {(inStockOnly || newOnly || offersOnly || search.trim() || selectedType !== 'all') && (
+                  <button
+                    type="button"
+                    onClick={handleResetFilters}
+                    className="px-4 py-2.5 rounded-xl border border-line bg-surface text-ink text-[13px] font-bold cursor-pointer hover:bg-line/40 transition-colors"
+                  >
+                    Reset filters
+                  </button>
+                )}
+              </div>
             </div>
           ) : viewMode === 'grid' ? (
             /* Shorter, Denser Product Grid: 4 cols at 1280px+, 3 at 1024px, 2 on tablet, 2 on phone */
@@ -1043,6 +1103,10 @@ export function TradeShopView({
               )}
             </div>
           )}
+
+          <p className="m-0 pt-2 text-[12px] text-muted text-center">
+            Images are for illustration only. Colours and designs may vary slightly from the photographs shown.
+          </p>
         </section>
       </div>
 

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "c0000000-0000-0000-0000-000000000001",
+    "name": "80 Hook Display Stand",
+    "slug": "80-hook-display-stand",
+    "description": "A freestanding Bits N Bobs stand, delivered full of fast-selling lines.",
+    "image_path": "/images/stand.jpg",
+    "stand_unit_price_pence": 12000,
+    "fixed_price_pence": 55200,
+    "is_active": true,
+    "created_at": "2026-11-05T14:40:49.624296+00:00",
+    "updated_at": "2026-11-05T14:40:49.624296+00:00"
+  }
+]

@@ -5,14 +5,23 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { CloseIcon, ChevronDownIcon, ChevronUpIcon, FacebookIcon, TikTokIcon } from '@/components/ui/Icons';
 import { SITE_CONFIG } from '@/lib/config';
+import type { Category } from '@/lib/data/types';
 
 interface MenuDrawerProps {
   isOpen: boolean;
   onClose: () => void;
   triggerRef?: React.RefObject<HTMLButtonElement>;
+  categories?: Category[];
+  variant?: 'public' | 'trade';
 }
 
-export function MenuDrawer({ isOpen, onClose, triggerRef }: MenuDrawerProps) {
+export function MenuDrawer({
+  isOpen,
+  onClose,
+  triggerRef,
+  categories,
+  variant = 'public',
+}: MenuDrawerProps) {
   const [cosmeticsOpen, setCosmeticsOpen] = useState(true);
   const drawerRef = useRef<HTMLElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -70,15 +79,18 @@ export function MenuDrawer({ isOpen, onClose, triggerRef }: MenuDrawerProps) {
 
   if (!isOpen) return null;
 
-  const categories = [
-    'DIY',
-    'First aid',
-    'Hardware',
-    'Household',
-    'Kitchenware',
-    'Stationery',
-    'Party',
+  const shopBase = variant === 'trade' ? '/trade/shop' : '/shop';
+  const fallbackCategories: Array<{ slug: string; name: string }> = [
+    { slug: 'cosmetics', name: 'Cosmetics' },
+    { slug: 'diy', name: 'DIY' },
+    { slug: 'kitchenware', name: 'Kitchenware' },
+    { slug: 'party', name: 'Party' },
   ];
+  const visibleCategories = (categories && categories.length > 0 ? categories : fallbackCategories).filter(
+    (c) => c.slug !== 'cosmetics'
+  );
+  const hasCosmetics =
+    !categories || categories.length === 0 || categories.some((c) => c.slug === 'cosmetics');
 
   return (
     <div className="fixed inset-0 z-50 overflow-hidden">
@@ -129,85 +141,87 @@ export function MenuDrawer({ isOpen, onClose, triggerRef }: MenuDrawerProps) {
         </p>
 
         <Link
-          href="/shop"
+          href={shopBase}
           onClick={onClose}
           className="flex justify-between items-center py-[14px] border-b border-white/15 text-white hover:text-[#FFEC00] no-underline text-[19px] font-semibold transition-colors"
         >
           All products
         </Link>
 
-        {/* Expandable Cosmetics category */}
-        <div className="border-b border-white/15">
-          <div className="flex justify-between items-center py-[14px]">
-            <Link
-              href="/shop/cosmetics"
-              onClick={onClose}
-              className="text-[#FFEC00] no-underline text-[19px] font-bold"
-            >
-              Cosmetics
-            </Link>
-            <button
-              type="button"
-              onClick={() => setCosmeticsOpen(!cosmeticsOpen)}
-              aria-label={cosmeticsOpen ? 'Collapse Cosmetics' : 'Expand Cosmetics'}
-              className="p-1 text-[#FFEC00] hover:text-white"
-            >
-              {cosmeticsOpen ? (
-                <ChevronUpIcon size={20} />
-              ) : (
-                <ChevronDownIcon size={20} />
-              )}
-            </button>
-          </div>
-          {cosmeticsOpen && (
-            <div className="flex flex-col gap-[2px] pb-[14px] pl-4">
+        {/* Expandable Cosmetics category (only if non-empty) */}
+        {hasCosmetics && (
+          <div className="border-b border-white/15">
+            <div className="flex justify-between items-center py-[14px]">
               <Link
-                href="/shop/cosmetics?sub=nail-care"
+                href={`${shopBase}/cosmetics`}
                 onClick={onClose}
-                className="py-2 text-[#D6D4EE] hover:text-[#FFEC00] no-underline text-[16px] transition-colors"
+                className="text-[#FFEC00] no-underline text-[19px] font-bold"
               >
-                Nail care
+                Cosmetics
               </Link>
-              <Link
-                href="/shop/cosmetics?sub=hair-care"
-                onClick={onClose}
-                className="py-2 text-[#D6D4EE] hover:text-[#FFEC00] no-underline text-[16px] transition-colors"
+              <button
+                type="button"
+                onClick={() => setCosmeticsOpen(!cosmeticsOpen)}
+                aria-label={cosmeticsOpen ? 'Collapse Cosmetics' : 'Expand Cosmetics'}
+                className="p-1 text-[#FFEC00] hover:text-white"
               >
-                Hair care
-              </Link>
-              <Link
-                href="/shop/cosmetics?sub=combs-and-brushes"
-                onClick={onClose}
-                className="py-2 text-[#D6D4EE] hover:text-[#FFEC00] no-underline text-[16px] transition-colors"
-              >
-                Combs and brushes
-              </Link>
+                {cosmeticsOpen ? (
+                  <ChevronUpIcon size={20} />
+                ) : (
+                  <ChevronDownIcon size={20} />
+                )}
+              </button>
             </div>
-          )}
-        </div>
+            {cosmeticsOpen && (
+              <div className="flex flex-col gap-[2px] pb-[14px] pl-4">
+                <Link
+                  href={`${shopBase}/cosmetics?sub=nail-care`}
+                  onClick={onClose}
+                  className="py-2 text-[#D6D4EE] hover:text-[#FFEC00] no-underline text-[16px] transition-colors"
+                >
+                  Nail care
+                </Link>
+                <Link
+                  href={`${shopBase}/cosmetics?sub=hair-care`}
+                  onClick={onClose}
+                  className="py-2 text-[#D6D4EE] hover:text-[#FFEC00] no-underline text-[16px] transition-colors"
+                >
+                  Hair care
+                </Link>
+                <Link
+                  href={`${shopBase}/cosmetics?sub=combs-and-brushes`}
+                  onClick={onClose}
+                  className="py-2 text-[#D6D4EE] hover:text-[#FFEC00] no-underline text-[16px] transition-colors"
+                >
+                  Combs and brushes
+                </Link>
+              </div>
+            )}
+          </div>
+        )}
 
-        {/* Other categories */}
-        {categories.map((cat) => (
+        {/* Other non-empty categories */}
+        {visibleCategories.map((cat) => (
           <Link
-            key={cat}
-            href={`/shop/${cat.toLowerCase().replace(/\s+/g, '-')}`}
+            key={cat.slug}
+            href={`${shopBase}/${cat.slug}`}
             onClick={onClose}
             className="flex justify-between items-center py-[14px] border-b border-white/15 text-white hover:text-[#FFEC00] no-underline text-[19px] font-semibold transition-colors"
           >
-            <span>{cat}</span>
+            <span>{cat.name}</span>
             <ChevronDownIcon size={20} className="text-[#FFEC00]" />
           </Link>
         ))}
 
         <Link
-          href="/shop?tab=fresh"
+          href={`${shopBase}?tab=fresh`}
           onClick={onClose}
           className="py-3 border-b border-white/15 text-white hover:text-[#FFEC00] no-underline text-[17px] transition-colors"
         >
           New arrivals
         </Link>
         <Link
-          href="/shop?tab=offers"
+          href={`${shopBase}?tab=offers`}
           onClick={onClose}
           className="py-3 border-b border-white/15 text-white hover:text-[#FFEC00] no-underline text-[17px] transition-colors"
         >
@@ -219,14 +233,14 @@ export function MenuDrawer({ isOpen, onClose, triggerRef }: MenuDrawerProps) {
           For retailers
         </p>
         <Link
-          href="/trade/stands/80-hook-display-stand"
+          href="/trade/stands"
           onClick={onClose}
           className="py-3 border-b border-white/15 text-white hover:text-[#FFEC00] no-underline text-[17px] transition-colors"
         >
           Display stands
         </Link>
         <Link
-          href="/trade"
+          href="/trade?tab=login"
           onClick={onClose}
           className="py-3 border-b border-white/15 text-white hover:text-[#FFEC00] no-underline text-[17px] transition-colors"
         >
@@ -250,7 +264,7 @@ export function MenuDrawer({ isOpen, onClose, triggerRef }: MenuDrawerProps) {
         {/* Bottom CTA & Social Links */}
         <div className="mt-auto pt-6 flex flex-col gap-3">
           <Link
-            href="/trade"
+            href="/trade?tab=login"
             onClick={onClose}
             className="flex items-center justify-center h-[56px] rounded-full bg-[#FFEC00] text-[#14112E] hover:bg-[#ffe100] no-underline font-extrabold text-[17px] transition-colors"
           >

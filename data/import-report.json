@@ -1,0 +1,655 @@
+{
+  "mode": "DRY_RUN",
+  "created": [],
+  "skipped": [
+    {
+      "code": "567",
+      "name": "Wall plugs",
+      "reason": "Already exists or code conflict with existing \"Wall plugs\" (code 567)"
+    },
+    {
+      "code": "415",
+      "name": "Wax Crayons",
+      "reason": "Already exists or code conflict with existing \"Wax Crayons\" (code 415)"
+    },
+    {
+      "code": "536",
+      "name": "Bottle Cap Opener",
+      "reason": "Already exists or code conflict with existing \"Bottle Cap Opener\" (code 536)"
+    },
+    {
+      "code": "533",
+      "name": "Corkscrew",
+      "reason": "Already exists or code conflict with existing \"Corkscrew\" (code 533)"
+    },
+    {
+      "code": "584",
+      "name": "Replacement Knife Blades",
+      "reason": "Already exists or code conflict with existing \"Replacement Knife Blades\" (code 584)"
+    },
+    {
+      "code": "118",
+      "name": "Blue Cut Dressing",
+      "reason": "Already exists or code conflict with existing \"Blue Cut Dressing\" (code 118)"
+    },
+    {
+      "code": "117",
+      "name": "Rainbow plasters",
+      "reason": "Already exists or code conflict with existing \"Rainbow plasters\" (code 117)"
+    },
+    {
+      "code": "140",
+      "name": "Nail File Saphire",
+      "reason": "Already exists or code conflict with existing \"Nail File Saphire\" (code 140)"
+    },
+    {
+      "code": "567",
+      "name": "Wall plugs",
+      "reason": "Already exists or code conflict with existing \"Wall plugs\" (code 567)"
+    },
+    {
+      "code": "538",
+      "name": "Sink strainer",
+      "reason": "Already exists or code conflict with existing \"Sink strainer\" (code 538)"
+    },
+    {
+      "code": "539",
+      "name": "Bath Strainer",
+      "reason": "Already exists or code conflict with existing \"Bath Strainer\" (code 539)"
+    },
+    {
+      "code": "520",
+      "name": "MIXED TAP WASHER",
+      "reason": "Already exists or code conflict with existing \"MIXED TAP WASHER\" (code 520)"
+    },
+    {
+      "code": "579",
+      "name": "HOSE CLIPS",
+      "reason": "Already exists or code conflict with existing \"HOSE CLIPS\" (code 579)"
+    },
+    {
+      "code": "404",
+      "name": "STATIONARY SET",
+      "reason": "Already exists or code conflict with existing \"STATIONARY SET\" (code 404)"
+    },
+    {
+      "code": "416",
+      "name": "JUMBO MARKER",
+      "reason": "Already exists or code conflict with existing \"JUMBO MARKER\" (code 416)"
+    },
+    {
+      "code": "545",
+      "name": "32mm Padlock",
+      "reason": "Already exists or code conflict with existing \"32mm Padlock\" (code 545)"
+    },
+    {
+      "code": "546",
+      "name": "38mm Padlock",
+      "reason": "Already exists or code conflict with existing \"38mm Padlock\" (code 546)"
+    },
+    {
+      "code": "405",
+      "name": "Pens (Black & Blue)",
+      "reason": "Already exists or code conflict with existing \"Pens (Black & Blue)\" (code 405)"
+    },
+    {
+      "code": "457",
+      "name": "Cable Ties",
+      "reason": "Already exists or code conflict with existing \"Cable Ties\" (code 457)"
+    },
+    {
+      "code": "466",
+      "name": "Large Clear Glue",
+      "reason": "Already exists or code conflict with existing \"Large Clear Glue\" (code 466)"
+    },
+    {
+      "code": "507",
+      "name": "Plugs",
+      "reason": "Already exists or code conflict with existing \"Plugs\" (code 507)"
+    },
+    {
+      "code": "136",
+      "name": "Nail Glue",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "116",
+      "name": "Clinical-Quality Microporous Tape",
+      "reason": "Already exists or code conflict with existing \"Clinical-Quality Microporous Tape\" (code 116)"
+    },
+    {
+      "code": "234",
+      "name": "Nappy Pins",
+      "reason": "Already exists or code conflict with existing \"Nappy Pins\" (code 234)"
+    },
+    {
+      "code": "455",
+      "name": "Coloured PVC Electrical Tape",
+      "reason": "Already exists or code conflict with existing \"Coloured PVC Electrical Tape\" (code 455)"
+    },
+    {
+      "code": "454",
+      "name": "Black PVC Electrical Tape",
+      "reason": "Already exists or code conflict with existing \"Black PVC Electrical Tape\" (code 454)"
+    },
+    {
+      "code": "514",
+      "name": "SKY AERIAL PLUG",
+      "reason": "Already exists or code conflict with existing \"SKY AERIAL PLUG\" (code 514)"
+    },
+    {
+      "code": "544",
+      "name": "25mm Padlock",
+      "reason": "Already exists or code conflict with existing \"25mm Padlock\" (code 544)"
+    },
+    {
+      "code": "518",
+      "name": "Shaver Plug",
+      "reason": "Already exists or code conflict with existing \"Shaver Plug\" (code 518)"
+    },
+    {
+      "code": "512",
+      "name": "Travel Adaptor UK",
+      "reason": "Already exists or code conflict with existing \"Travel Adaptor UK\" (code 512)"
+    },
+    {
+      "code": "139",
+      "name": "False Nails",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "509",
+      "name": "Travel Plug",
+      "reason": "Already exists or code conflict with existing \"Travel Plug\" (code 509)"
+    },
+    {
+      "code": "593",
+      "name": "Curtain Tape Hooks",
+      "reason": "Already exists or code conflict with existing \"Curtain Tape Hooks\" (code 593)"
+    },
+    {
+      "code": "592",
+      "name": "Curtain Wire 6ft",
+      "reason": "Already exists or code conflict with existing \"Curtain Wire 6ft\" (code 592)"
+    },
+    {
+      "code": "591",
+      "name": "Curtain Hooks & Eyes Set",
+      "reason": "Already exists or code conflict with existing \"Curtain Hooks & Eyes Set\" (code 591)"
+    },
+    {
+      "code": "590",
+      "name": "Curtain Glides",
+      "reason": "Already exists or code conflict with existing \"Curtain Glides\" (code 590)"
+    },
+    {
+      "code": "585",
+      "name": "Chuck Key",
+      "reason": "Already exists or code conflict with existing \"Chuck Key\" (code 585)"
+    },
+    {
+      "code": "583",
+      "name": "Puncture Repair Kit",
+      "reason": "Already exists or code conflict with existing \"Puncture Repair Kit\" (code 583)"
+    },
+    {
+      "code": "582",
+      "name": "Utlity Knife",
+      "reason": "Already exists or code conflict with existing \"Utlity Knife\" (code 582)"
+    },
+    {
+      "code": "581",
+      "name": "Household Scissors",
+      "reason": "Already exists or code conflict with existing \"Household Scissors\" (code 581)"
+    },
+    {
+      "code": "569",
+      "name": "Cable Clips",
+      "reason": "Already exists or code conflict with existing \"Cable Clips\" (code 569)"
+    },
+    {
+      "code": "560",
+      "name": "Panel Pins",
+      "reason": "Already exists or code conflict with existing \"Panel Pins\" (code 560)"
+    },
+    {
+      "code": "555",
+      "name": "Black Carpet Tacks",
+      "reason": "Already exists or code conflict with existing \"Black Carpet Tacks\" (code 555)"
+    },
+    {
+      "code": "552",
+      "name": "Large Picture Hooks",
+      "reason": "Already exists or code conflict with existing \"Large Picture Hooks\" (code 552)"
+    },
+    {
+      "code": "551",
+      "name": "Small Picture Hooks",
+      "reason": "Already exists or code conflict with existing \"Small Picture Hooks\" (code 551)"
+    },
+    {
+      "code": "550",
+      "name": "Picture Pins",
+      "reason": "Already exists or code conflict with existing \"Picture Pins\" (code 550)"
+    },
+    {
+      "code": "547",
+      "name": "Paint Brushes",
+      "reason": "Already exists or code conflict with existing \"Paint Brushes\" (code 547)"
+    },
+    {
+      "code": "532",
+      "name": "Can Opener",
+      "reason": "Already exists or code conflict with existing \"Can Opener\" (code 532)"
+    },
+    {
+      "code": "530",
+      "name": "Waiter's Best Friend",
+      "reason": "Already exists or code conflict with existing \"Waiter's Best Friend\" (code 530)"
+    },
+    {
+      "code": "529",
+      "name": "Self Adhesive Hooks",
+      "reason": "Already exists or code conflict with existing \"Self Adhesive Hooks\" (code 529)"
+    },
+    {
+      "code": "527",
+      "name": "Oval Self Adhesive Hooks",
+      "reason": "Already exists or code conflict with existing \"Oval Self Adhesive Hooks\" (code 527)"
+    },
+    {
+      "code": "526",
+      "name": "White Self-Adhesive Hooks",
+      "reason": "Already exists or code conflict with existing \"White Self-Adhesive Hooks\" (code 526)"
+    },
+    {
+      "code": "524",
+      "name": "Pack of 3 Brass Cup Hooks",
+      "reason": "Already exists or code conflict with existing \"Pack of 3 Brass Cup Hooks\" (code 524)"
+    },
+    {
+      "code": "523",
+      "name": "White Plain Plastic Cup Hooks",
+      "reason": "Already exists or code conflict with existing \"White Plain Plastic Cup Hooks\" (code 523)"
+    },
+    {
+      "code": "521",
+      "name": "Sink Plug",
+      "reason": "Already exists or code conflict with existing \"Sink Plug\" (code 521)"
+    },
+    {
+      "code": "516",
+      "name": "TV Aerial Splitter",
+      "reason": "Already exists or code conflict with existing \"TV Aerial Splitter\" (code 516)"
+    },
+    {
+      "code": "515",
+      "name": "TV Aerial Plug",
+      "reason": "Already exists or code conflict with existing \"TV Aerial Plug\" (code 515)"
+    },
+    {
+      "code": "508",
+      "name": "Adaptor Plugs",
+      "reason": "Already exists or code conflict with existing \"Adaptor Plugs\" (code 508)"
+    },
+    {
+      "code": "505",
+      "name": "Radiator Key",
+      "reason": "Already exists or code conflict with existing \"Radiator Key\" (code 505)"
+    },
+    {
+      "code": "503",
+      "name": "Starter Switch",
+      "reason": "Already exists or code conflict with existing \"Starter Switch\" (code 503)"
+    },
+    {
+      "code": "502",
+      "name": "Fuse Wire",
+      "reason": "Already exists or code conflict with existing \"Fuse Wire\" (code 502)"
+    },
+    {
+      "code": "501",
+      "name": "Assorted Fuse",
+      "reason": "Already exists or code conflict with existing \"Assorted Fuse\" (code 501)"
+    },
+    {
+      "code": "500",
+      "name": "13amp Fuses",
+      "reason": "Already exists or code conflict with existing \"13amp Fuses\" (code 500)"
+    },
+    {
+      "code": "494",
+      "name": "Spiral Keyring",
+      "reason": "Already exists or code conflict with existing \"Spiral Keyring\" (code 494)"
+    },
+    {
+      "code": "467",
+      "name": "Blue Tack",
+      "reason": "Already exists or code conflict with existing \"Blue Tack\" (code 467)"
+    },
+    {
+      "code": "464",
+      "name": "Glue Sticks",
+      "reason": "Already exists or code conflict with existing \"Glue Sticks\" (code 464)"
+    },
+    {
+      "code": "463",
+      "name": "Superglue",
+      "reason": "Already exists or code conflict with existing \"Superglue\" (code 463)"
+    },
+    {
+      "code": "461",
+      "name": "Glue Pens",
+      "reason": "Already exists or code conflict with existing \"Glue Pens\" (code 461)"
+    },
+    {
+      "code": "459",
+      "name": "Double-Sided Tape",
+      "reason": "Already exists or code conflict with existing \"Double-Sided Tape\" (code 459)"
+    },
+    {
+      "code": "456",
+      "name": "String",
+      "reason": "Already exists or code conflict with existing \"String\" (code 456)"
+    },
+    {
+      "code": "453",
+      "name": "Self Adhesive Tabs",
+      "reason": "Already exists or code conflict with existing \"Self Adhesive Tabs\" (code 453)"
+    },
+    {
+      "code": "451",
+      "name": "Clear Tape",
+      "reason": "Already exists or code conflict with existing \"Clear Tape\" (code 451)"
+    },
+    {
+      "code": "450",
+      "name": "Large Clear Packing Tape",
+      "reason": "Already exists or code conflict with existing \"Large Clear Packing Tape\" (code 450)"
+    },
+    {
+      "code": "448",
+      "name": "Masking Tape",
+      "reason": "Already exists or code conflict with existing \"Masking Tape\" (code 448)"
+    },
+    {
+      "code": "441",
+      "name": "Drawing Pins",
+      "reason": "Already exists or code conflict with existing \"Drawing Pins\" (code 441)"
+    },
+    {
+      "code": "440",
+      "name": "Rubber Bands",
+      "reason": "Already exists or code conflict with existing \"Rubber Bands\" (code 440)"
+    },
+    {
+      "code": "439",
+      "name": "Playing Cards",
+      "reason": "Already exists or code conflict with existing \"Playing Cards\" (code 439)"
+    },
+    {
+      "code": "434",
+      "name": "Party Balloons",
+      "reason": "Already exists or code conflict with existing \"Party Balloons\" (code 434)"
+    },
+    {
+      "code": "432",
+      "name": "Birthday Candle Holders",
+      "reason": "Already exists or code conflict with existing \"Birthday Candle Holders\" (code 432)"
+    },
+    {
+      "code": "431",
+      "name": "Birthday Candles",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "421",
+      "name": "Erasers",
+      "reason": "Already exists or code conflict with existing \"Erasers\" (code 421)"
+    },
+    {
+      "code": "420",
+      "name": "Workman Pencils",
+      "reason": "Already exists or code conflict with existing \"Workman Pencils\" (code 420)"
+    },
+    {
+      "code": "414",
+      "name": "Coloured Chalks",
+      "reason": "Already exists or code conflict with existing \"Coloured Chalks\" (code 414)"
+    },
+    {
+      "code": "413",
+      "name": "White Chalks",
+      "reason": "Already exists or code conflict with existing \"White Chalks\" (code 413)"
+    },
+    {
+      "code": "407",
+      "name": "Permanent Markers",
+      "reason": "Already exists or code conflict with existing \"Permanent Markers\" (code 407)"
+    },
+    {
+      "code": "403",
+      "name": "Highlighter Pens",
+      "reason": "Already exists or code conflict with existing \"Highlighter Pens\" (code 403)"
+    },
+    {
+      "code": "401",
+      "name": "Felt Tip Pens (Thick)",
+      "reason": "Already exists or code conflict with existing \"Felt Tip Pens (Thick)\" (code 401)"
+    },
+    {
+      "code": "343",
+      "name": "Thin Pony Loops",
+      "reason": "Already exists or code conflict with existing \"Thin Pony Loops\" (code 343)"
+    },
+    {
+      "code": "342",
+      "name": "Thick Ponytail Loops",
+      "reason": "Already exists or code conflict with existing \"Thick Ponytail Loops\" (code 342)"
+    },
+    {
+      "code": "334",
+      "name": "Plain Sleepies",
+      "reason": "Already exists or code conflict with existing \"Plain Sleepies\" (code 334)"
+    },
+    {
+      "code": "321",
+      "name": "Hair grips",
+      "reason": "Already exists or code conflict with existing \"Hair Grips\" (code 321)"
+    },
+    {
+      "code": "313",
+      "name": "Radial Hair Brushes",
+      "reason": "Already exists or code conflict with existing \"Radial Hair Brushes\" (code 313)"
+    },
+    {
+      "code": "312",
+      "name": "Large Vent Brushes",
+      "reason": "Already exists or code conflict with existing \"Gents Comb\" (code 312)"
+    },
+    {
+      "code": "307",
+      "name": "Nit Combs",
+      "reason": "Already exists or code conflict with existing \"Nit Combs\" (code 307)"
+    },
+    {
+      "code": "304",
+      "name": "Handle Combs",
+      "reason": "Already exists or code conflict with existing \"Nail Glue\" (code 304)"
+    },
+    {
+      "code": "301",
+      "name": "Gents Combs",
+      "reason": "Already exists or code conflict with existing \"Stainless Steel Fingernail Clippers\" (code 301)"
+    },
+    {
+      "code": "256",
+      "name": "Velcro Strip",
+      "reason": "Already exists or code conflict with existing \"Velcro Strip\" (code 256)"
+    },
+    {
+      "code": "255",
+      "name": "No Sew Tape",
+      "reason": "Already exists or code conflict with existing \"No Sew Tape\" (code 255)"
+    },
+    {
+      "code": "253",
+      "name": "Cotton Tape",
+      "reason": "Already exists or code conflict with existing \"Cotton Tape\" (code 253)"
+    },
+    {
+      "code": "251",
+      "name": "Tape Measure",
+      "reason": "Already exists or code conflict with existing \"Tape Measure\" (code 251)"
+    },
+    {
+      "code": "250",
+      "name": "Wide Elastic",
+      "reason": "Already exists or code conflict with existing \"Wide Elastic\" (code 250)"
+    },
+    {
+      "code": "244",
+      "name": "Coloured Sewing Thread",
+      "reason": "Already exists or code conflict with existing \"Coloured Sewing Thread\" (code 244)"
+    },
+    {
+      "code": "243",
+      "name": "White Sewing Thread",
+      "reason": "Already exists or code conflict with existing \"White Sewing Thread\" (code 243)"
+    },
+    {
+      "code": "242",
+      "name": "Black Sewing Thread",
+      "reason": "Already exists or code conflict with existing \"Black Sewing Thread\" (code 242)"
+    },
+    {
+      "code": "241",
+      "name": "Sewing Needles Set",
+      "reason": "Already exists or code conflict with existing \"Sewing Needles Set\" (code 241)"
+    },
+    {
+      "code": "233",
+      "name": "Straight Pins",
+      "reason": "Already exists or code conflict with existing \"Straight Pins\" (code 233)"
+    },
+    {
+      "code": "232",
+      "name": "Safety Pins",
+      "reason": "Already exists or code conflict with existing \"Safety Pins\" (code 232)"
+    },
+    {
+      "code": "213",
+      "name": "White Laces",
+      "reason": "Already exists or code conflict with existing \"White Laces\" (code 213)"
+    },
+    {
+      "code": "212",
+      "name": "Brown Laces",
+      "reason": "Already exists or code conflict with existing \"Brown Laces\" (code 212)"
+    },
+    {
+      "code": "211",
+      "name": "Black Laces",
+      "reason": "Already exists or code conflict with existing \"Black Laces\" (code 211)"
+    },
+    {
+      "code": "142",
+      "name": "Cocktail Sticks",
+      "reason": "Already exists or code conflict with existing \"Cocktail Sticks\" (code 142)"
+    },
+    {
+      "code": "134",
+      "name": "Nail Scissors",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "132",
+      "name": "Stainless Steel Fingernail Clippers",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "131",
+      "name": "Pack of 5 Nail Emery Boards",
+      "reason": "Already exists or code conflict with existing \"Pack of 5 Nail Emery Boards\" (code 131)"
+    },
+    {
+      "code": "122",
+      "name": "Tweezers",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "114",
+      "name": "Fabric Plasters",
+      "reason": "Already exists or code conflict with existing \"Fabric Plasters\" (code 114)"
+    },
+    {
+      "code": "115",
+      "name": "Waterproof Dressings Plasters",
+      "reason": "Already exists or code conflict with existing \"Waterproof Dressings Plasters\" (code 115)"
+    },
+    {
+      "code": "113",
+      "name": "Wash proof Dressings Strip",
+      "reason": "Already exists or code conflict with existing \"Wash proof Dressings Strip\" (code 113)"
+    },
+    {
+      "code": "111",
+      "name": "Bandages 2 inch",
+      "reason": "Already exists or code conflict with existing \"Bandages 2 inch\" (code 111)"
+    },
+    {
+      "code": "101",
+      "name": "Orthodontic Baby Soothers",
+      "reason": "Already exists or code conflict with existing \"Orthodontic Baby Soothers\" (code 101)"
+    },
+    {
+      "code": "133",
+      "name": "Stainless Steel Toenail Clippers",
+      "reason": "Matches existing site product by name (skipped per approval)"
+    },
+    {
+      "code": "112",
+      "name": "Fabric Wash proof Dressings",
+      "reason": "Already exists or code conflict with existing \"Fabric Wash proof Dressings\" (code 112)"
+    },
+    {
+      "code": "105",
+      "name": "Baby Bottles",
+      "reason": "Already exists or code conflict with existing \"Baby Bottles\" (code 105)"
+    }
+  ],
+  "needsClientInput": [
+    {
+      "code": "(missing)",
+      "handle": "80-hook-display-stand",
+      "name": "80 Hook Display Stand",
+      "reason": "Missing code and/or RRP"
+    },
+    {
+      "code": "(missing)",
+      "handle": "small-paint-brush",
+      "name": "Small Paint brush",
+      "reason": "Missing code and/or RRP"
+    },
+    {
+      "code": "548",
+      "handle": "silver-screw-cup-hooks",
+      "name": "SILVER SCREW CUP HOOKS",
+      "reason": "Missing RRP"
+    },
+    {
+      "code": "(missing)",
+      "handle": "rack-of-40",
+      "name": "Rack of 60",
+      "reason": "Missing code and/or RRP"
+    },
+    {
+      "code": "(missing)",
+      "handle": "hooks",
+      "name": "Hooks",
+      "reason": "Missing code and/or RRP"
+    }
+  ],
+  "noImageFound": [],
+  "flaggedForReview": []
+}

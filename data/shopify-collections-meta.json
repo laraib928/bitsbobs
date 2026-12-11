@@ -1,0 +1,274 @@
+{
+  "collections": [
+    {
+      "id": 442286080296,
+      "title": "Cosmetics",
+      "handle": "cosmetics",
+      "description": "",
+      "published_at": "2023-03-06T18:58:01+00:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1732697096488,
+        "created_at": "2023-05-12T00:58:18+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/COSMETICS.jpg?v=1683938165",
+        "alt": ""
+      },
+      "products_count": 14
+    },
+    {
+      "id": 457587392808,
+      "title": "Diy",
+      "handle": "diy-1",
+      "description": "",
+      "published_at": "2023-07-24T14:01:54+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 2058713989506,
+        "created_at": "2025-02-04T12:18:17+00:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/IMG_1754.jpg?v=1738711927",
+        "alt": null
+      },
+      "products_count": 38
+    },
+    {
+      "id": 448914325800,
+      "title": "ELECTRICAL",
+      "handle": "electrical",
+      "description": "",
+      "published_at": "2023-05-10T13:33:22+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": null,
+      "products_count": 143
+    },
+    {
+      "id": 442286145832,
+      "title": "First Aid",
+      "handle": "first-aid",
+      "description": "",
+      "published_at": "2023-03-06T18:58:33+00:00",
+      "updated_at": "2026-09-20T12:24:50+01:00",
+      "image": {
+        "id": 1732696965416,
+        "created_at": "2023-05-12T00:25:53+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/FIRST-AID-KIT.jpg?v=1683850731",
+        "alt": ""
+      },
+      "products_count": 10
+    },
+    {
+      "id": 457586606376,
+      "title": "Haberdashery",
+      "handle": "haberdashery",
+      "description": "",
+      "published_at": "2023-07-24T13:49:11+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": null,
+      "products_count": 11
+    },
+    {
+      "id": 457586868520,
+      "title": "Hair Products",
+      "handle": "hair-products",
+      "description": "",
+      "published_at": "2023-07-24T13:54:08+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 2058715922818,
+        "created_at": "2025-02-04T14:38:19+00:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/hair-accessories.jpg?v=1738712693",
+        "alt": null
+      },
+      "products_count": 9
+    },
+    {
+      "id": 457588769064,
+      "title": "Hardware",
+      "handle": "hardware",
+      "description": "",
+      "published_at": "2023-07-24T14:26:44+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1734741360936,
+        "created_at": "2023-07-24T14:26:43+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/HARDWEAR.webp?v=1690205203",
+        "alt": null
+      },
+      "products_count": 37
+    },
+    {
+      "id": 441593495848,
+      "title": "Home page",
+      "handle": "frontpage",
+      "description": null,
+      "published_at": "2023-02-27T12:03:14+00:00",
+      "updated_at": "2026-09-29T12:11:37+01:00",
+      "image": null,
+      "products_count": 1
+    },
+    {
+      "id": 442285883688,
+      "title": "Household",
+      "handle": "household",
+      "description": "",
+      "published_at": "2023-03-06T18:54:30+00:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1732703027496,
+        "created_at": "2023-05-12T12:25:41+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/HOUSEHOLD.jpg?v=1738712181",
+        "alt": null
+      },
+      "products_count": 66
+    },
+    {
+      "id": 448913604904,
+      "title": "JEWELLERY",
+      "handle": "jewellery",
+      "description": "",
+      "published_at": "2023-05-10T13:29:42+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": null,
+      "products_count": 143
+    },
+    {
+      "id": 457587687720,
+      "title": "Kitchenware",
+      "handle": "kitchenware",
+      "description": "",
+      "published_at": "2023-07-24T14:06:33+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 2058715890050,
+        "created_at": "2025-02-04T14:33:52+00:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/kitchen-were.jpg?v=1738711391",
+        "alt": null
+      },
+      "products_count": 9
+    },
+    {
+      "id": 457586311464,
+      "title": "Laces",
+      "handle": "laces",
+      "description": "",
+      "published_at": "2023-07-24T13:43:14+01:00",
+      "updated_at": "2026-06-21T12:29:09+01:00",
+      "image": null,
+      "products_count": 6
+    },
+    {
+      "id": 457585983784,
+      "title": "Nursery",
+      "handle": "nursery",
+      "description": "",
+      "published_at": "2023-07-24T13:37:01+01:00",
+      "updated_at": "2026-06-21T12:29:09+01:00",
+      "image": null,
+      "products_count": 5
+    },
+    {
+      "id": 457587163432,
+      "title": "Party",
+      "handle": "party",
+      "description": "",
+      "published_at": "2023-07-24T13:58:30+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 2058715955586,
+        "created_at": "2025-02-04T14:47:49+00:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/party-cat-image.jpg?v=1738712946",
+        "alt": null
+      },
+      "products_count": 12
+    },
+    {
+      "id": 449111458088,
+      "title": "Shop All",
+      "handle": "shop",
+      "description": "",
+      "published_at": "2023-05-12T14:19:13+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1732703519016,
+        "created_at": "2023-05-12T14:22:12+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/BITS-N-BOBS-BANNER.jpg?v=1683942142",
+        "alt": ""
+      },
+      "products_count": 157
+    },
+    {
+      "id": 449159725352,
+      "title": "Shop All",
+      "handle": "diy",
+      "description": "",
+      "published_at": "2023-05-13T03:23:48+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1732713775400,
+        "created_at": "2023-05-13T03:23:47+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/SHOP-ALL-NEW.jpg?v=1683944628",
+        "alt": null
+      },
+      "products_count": 157
+    },
+    {
+      "id": 449149305128,
+      "title": "Special Offers",
+      "handle": "smart-collection",
+      "description": "",
+      "published_at": "2023-05-13T00:18:15+01:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1732709712168,
+        "created_at": "2023-05-13T00:18:14+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/SPECIAL-OFFERS-NEW.jpg?v=1702567542",
+        "alt": ""
+      },
+      "products_count": 143
+    },
+    {
+      "id": 689197744514,
+      "title": "Stands",
+      "handle": "stands",
+      "description": null,
+      "published_at": "2026-08-25T15:16:37+01:00",
+      "updated_at": "2026-08-28T13:09:27+01:00",
+      "image": {
+        "id": 2084449223042,
+        "created_at": "2026-08-25T15:16:34+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/bits-n-bobs-80-hook-stand.jpg?v=1787667397",
+        "alt": ""
+      },
+      "products_count": 1
+    },
+    {
+      "id": 442286047528,
+      "title": "Stationery",
+      "handle": "stationary",
+      "description": "",
+      "published_at": "2023-03-06T18:56:56+00:00",
+      "updated_at": "2026-11-25T12:38:52+00:00",
+      "image": {
+        "id": 1732696670504,
+        "created_at": "2023-05-11T23:43:14+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/depositphotos_218505008-stock-photo-top-view-flat-lay-workspace.webp?v=1683850690",
+        "alt": ""
+      },
+      "products_count": 19
+    },
+    {
+      "id": 442301350184,
+      "title": "Sweets",
+      "handle": "candy",
+      "description": "",
+      "published_at": "2023-03-06T22:21:16+00:00",
+      "updated_at": "2026-08-24T13:45:33+01:00",
+      "image": {
+        "id": 1732696441128,
+        "created_at": "2023-05-11T23:24:04+01:00",
+        "src": "https://cdn.shopify.com/s/files/1/0725/7453/3928/collections/PICK-AND-MIX-FOR-ALL-AGES.jpg?v=1683937446",
+        "alt": ""
+      },
+      "products_count": 0
+    }
+  ]
+}

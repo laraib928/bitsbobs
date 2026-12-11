@@ -1,0 +1,687 @@
+{
+  "hairgrips-321-x6": [
+    "cosmetics",
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "gents-combs-301-x6": [
+    "cosmetics",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "emery-boards-131-x6": [
+    "cosmetics",
+    "electrical",
+    "jewellery"
+  ],
+  "tweezers-122-x6": [
+    "cosmetics",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "fingernail-clippers-132-x6": [
+    "cosmetics",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "nail-glue-x6": [
+    "cosmetics",
+    "electrical",
+    "jewellery"
+  ],
+  "nit-combs-307-x6": [
+    "cosmetics",
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "nail-scissors-134-x6": [
+    "cosmetics",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "radial-hair-brushes-313-x6": [
+    "cosmetics",
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "false-nails-with-glue-138-x6": [
+    "cosmetics",
+    "electrical",
+    "jewellery"
+  ],
+  "toenail-clippers-133-x6": [
+    "cosmetics",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "handle-combs-304-x6": [
+    "cosmetics",
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "large-vent-brushes-312-x6": [
+    "cosmetics",
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "nail-file-saphire-140-x6": [
+    "cosmetics",
+    "electrical",
+    "jewellery"
+  ],
+  "cable-ties-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "assorted-fuses-501-x6": [
+    "diy-1",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "large-clear-tape-450-x6": [
+    "diy-1",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "double-sided-tape-459-x6": [
+    "diy-1",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "masking-tape-448-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "superglue-463-x-6": [
+    "diy-1",
+    "electrical",
+    "jewellery",
+    "party"
+  ],
+  "cable-clips-569-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "plugs-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "paint-brushes-547-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "curtain-hooks-and-eyes-591-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "13amp-fuses-500-x6": [
+    "diy-1",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "glue-sticks-464-x6": [
+    "diy-1",
+    "electrical",
+    "jewellery",
+    "party",
+    "stationary"
+  ],
+  "large-clear-glue-x6": [
+    "diy-1",
+    "electrical",
+    "jewellery",
+    "party"
+  ],
+  "puncture-repair-kit-583-x6": [
+    "diy-1",
+    "electrical",
+    "jewellery"
+  ],
+  "black-pvc-tape-x6": [
+    "diy-1",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "carpet-tacks-555-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "large-picture-hooks-552-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "brass-cup-hooks-524-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "curtain-wire-6ft-592-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "radiator-keys-505-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "fuse-wire-502-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "hose-clips": [
+    "diy-1",
+    "hardware"
+  ],
+  "small-picture-hooks-551-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "starter-switch-503-x6": [
+    "diy-1",
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "large-glue-pens-461-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery",
+    "party",
+    "stationary"
+  ],
+  "pvc-coloured-tape-x6": [
+    "diy-1",
+    "electrical",
+    "jewellery"
+  ],
+  "wall-plugs-567-x6": [
+    "diy-1",
+    "electrical",
+    "jewellery"
+  ],
+  "bath-strainer": [
+    "diy-1",
+    "hardware",
+    "household"
+  ],
+  "mixed-tap-washer": [
+    "diy-1",
+    "hardware"
+  ],
+  "curtain-tape-hooks-593-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "household",
+    "jewellery"
+  ],
+  "sink-plug-521-x6": [
+    "diy-1",
+    "electrical",
+    "jewellery"
+  ],
+  "sink-strainer": [
+    "diy-1",
+    "hardware",
+    "household",
+    "kitchenware"
+  ],
+  "wall-plugs": [
+    "diy-1",
+    "hardware"
+  ],
+  "plastic-cup-hooks-523-x6": [
+    "diy-1",
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "small-paint-brush": [
+    "diy-1",
+    "hardware"
+  ],
+  "silver-screw-cup-hooks": [
+    "diy-1"
+  ],
+  "party-balloons-434-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "party"
+  ],
+  "rubber-bands-440-x6": [
+    "electrical",
+    "jewellery"
+  ],
+  "permanent-markers-407-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "safety-pins-232-x6": [
+    "electrical",
+    "haberdashery",
+    "hair-products",
+    "jewellery"
+  ],
+  "household-scissors-581-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "stationary"
+  ],
+  "small-clear-tape-451-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "party",
+    "stationary"
+  ],
+  "playing-cards-439-x6": [
+    "electrical",
+    "jewellery",
+    "party"
+  ],
+  "sewing-needles-241-x6": [
+    "electrical",
+    "haberdashery",
+    "household",
+    "jewellery"
+  ],
+  "bandages-2-inch-111-x6": [
+    "electrical",
+    "first-aid",
+    "jewellery"
+  ],
+  "birthday-candles-431-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "party"
+  ],
+  "pony-loops-thick-342-x6": [
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "pens-blue-404": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "plain-sleepies-334-x6": [
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "sewing-thread-black-242-x6": [
+    "electrical",
+    "haberdashery",
+    "household",
+    "jewellery"
+  ],
+  "cocktail-sticks-142-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "baby-soothers-101-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "nursery"
+  ],
+  "adaptor-plugs-508-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "string-456-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "party"
+  ],
+  "birthday-candle-holders-432-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "party"
+  ],
+  "trimming-knife-582-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "can-opener-532-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "kitchenware"
+  ],
+  "drawing-pins-441-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "stationary"
+  ],
+  "pencils-420-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "highlighter-pens-403-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "tape-measure-251-x6": [
+    "electrical",
+    "haberdashery",
+    "household",
+    "jewellery"
+  ],
+  "sewing-thread-coloured-244-x6": [
+    "electrical",
+    "haberdashery",
+    "household",
+    "jewellery"
+  ],
+  "small-brass-padlock-544-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "oval-self-adhesive-hooks-527-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "blue-tack-467-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "boot-laces-black-211-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "laces"
+  ],
+  "microporous-tape-x6": [
+    "electrical",
+    "first-aid",
+    "jewellery"
+  ],
+  "panel-pins-560-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "corkscrew-533-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "kitchenware"
+  ],
+  "waiters-best-friend-530-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "kitchenware"
+  ],
+  "waterproof-dressings-strip-113-x6": [
+    "electrical",
+    "first-aid",
+    "jewellery"
+  ],
+  "fabric-dressings-strip-112-x6": [
+    "electrical",
+    "first-aid",
+    "jewellery"
+  ],
+  "baby-bottles-105-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "nursery"
+  ],
+  "bottle-cap-opener-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "kitchenware"
+  ],
+  "erasers-421-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "felt-tip-pens-thick-402-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "fabric-dressings-cut-114-x6": [
+    "electrical",
+    "first-aid",
+    "jewellery"
+  ],
+  "waterproof-dressings-cut-115-x6": [
+    "electrical",
+    "first-aid",
+    "jewellery"
+  ],
+  "curtain-glides-590-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "picture-pins-550-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "wax-crayons-415-x6": [
+    "electrical",
+    "jewellery",
+    "stationary"
+  ],
+  "coloured-chalks-414-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "stationary"
+  ],
+  "boot-laces-white-213-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "laces"
+  ],
+  "shaver-plug-518-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "travel-adaptor-uk-512-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "chuck-key-585-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "self-adhesive-hooks-526-x6": [
+    "electrical",
+    "hardware",
+    "jewellery",
+    "kitchenware"
+  ],
+  "white-chalks-413-x6": [
+    "electrical",
+    "jewellery"
+  ],
+  "no-sew-tape-255-x6": [
+    "electrical",
+    "haberdashery",
+    "household",
+    "jewellery"
+  ],
+  "sewing-thread-white-243-x6": [
+    "electrical",
+    "haberdashery",
+    "household",
+    "jewellery"
+  ],
+  "straight-pins-233-x6": [
+    "electrical",
+    "haberdashery",
+    "jewellery"
+  ],
+  "travel-plug-509-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "blades-584-x6": [
+    "electrical",
+    "hardware",
+    "jewellery"
+  ],
+  "self-adhesive-hooks-for-upvc-529-x6": [
+    "electrical",
+    "hardware",
+    "jewellery",
+    "kitchenware"
+  ],
+  "pony-loops-thin-343-x6": [
+    "electrical",
+    "hair-products",
+    "jewellery"
+  ],
+  "velcro-strip-256-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "boot-laces-brown-212-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "laces"
+  ],
+  "nappy-pins-x6": [
+    "electrical",
+    "jewellery",
+    "nursery"
+  ],
+  "sky-aerial-plug-514-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "tv-aerial-plug-516-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "tv-aerial-plug-515-x6": [
+    "electrical",
+    "household",
+    "jewellery"
+  ],
+  "keyring-spirals-494-x6": [
+    "electrical",
+    "household",
+    "jewellery",
+    "party"
+  ],
+  "self-adhesive-tabs-453-x6": [
+    "electrical",
+    "jewellery",
+    "kitchenware"
+  ],
+  "wide-elastic-250-x6": [
+    "electrical",
+    "haberdashery",
+    "jewellery"
+  ],
+  "blue-cut-dressing": [
+    "first-aid",
+    "kitchenware"
+  ],
+  "rainbow-plastyers": [
+    "first-aid"
+  ],
+  "hooks": [
+    "hardware"
+  ],
+  "brass-padlock-32mm": [
+    "hardware",
+    "household"
+  ],
+  "brass-padlock-38mm": [
+    "hardware"
+  ],
+  "cotton-tape-253": [
+    "household"
+  ],
+  "80-hook-display-stand": [
+    "stands"
+  ],
+  "jumbo-marker": [
+    "stationary"
+  ],
+  "stationary-set": [
+    "stationary"
+  ]
+}

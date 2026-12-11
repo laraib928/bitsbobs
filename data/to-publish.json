@@ -1,0 +1,842 @@
+[
+  {
+    "id": "ed31e687-4662-4361-8934-87f2f144ed8e",
+    "code": "101",
+    "name": "Orthodontic Baby Soothers",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "34e22957-dd94-4bc9-ac0d-e8d37bfd8708",
+    "code": "105",
+    "name": "Baby Bottles",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "87ae6a03-0d31-476a-bfa1-dc6a1889a556",
+    "code": "111",
+    "name": "Bandages 2 inch",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "06bd4291-c4c4-4751-8638-358b29fd92f4",
+    "code": "112",
+    "name": "Fabric Wash proof Dressings",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "1fc3c6c0-f263-4933-b936-73e18610038a",
+    "code": "113",
+    "name": "Wash proof Dressings Strip",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "9995c778-e6a1-45d7-807c-5d6099bdbb51",
+    "code": "114",
+    "name": "Fabric Plasters",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "2d360437-973b-43f1-923a-04bf69afe1eb",
+    "code": "115",
+    "name": "Waterproof Dressings Plasters",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "e1a11d30-ad64-419b-85c8-1bf81ecc2ae6",
+    "code": "116",
+    "name": "Clinical-Quality Microporous Tape",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "88396107-2dca-439d-ac88-88900d762a98",
+    "code": "117",
+    "name": "Rainbow plasters",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "1737575c-900f-46af-9dc5-2bf45031b89c",
+    "code": "118",
+    "name": "Blue Cut Dressing",
+    "categories": {
+      "name": "First aid"
+    }
+  },
+  {
+    "id": "7483a202-d3ce-40a0-9d4f-082d6170b614",
+    "code": "142",
+    "name": "Cocktail Sticks",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "c6f83367-1253-41d5-b70b-46aaed2cc6f1",
+    "code": "211",
+    "name": "Black Laces",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "7be7ea45-210c-4b73-9cb6-6ac4306fc289",
+    "code": "212",
+    "name": "Brown Laces",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "3dda8f27-06d5-4595-86e8-08f9376ecc57",
+    "code": "213",
+    "name": "White Laces",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "b6627378-4ac1-4b7f-811b-5b3a326925cd",
+    "code": "232",
+    "name": "Safety Pins",
+    "categories": {
+      "name": "Hair products"
+    }
+  },
+  {
+    "id": "b26fd3c1-e270-427c-9cf8-4a108cb8cfa5",
+    "code": "233",
+    "name": "Straight Pins",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "6af84b8e-7544-4e94-9ee7-9ee9f8ba66bb",
+    "code": "234",
+    "name": "Nappy Pins",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "c2c072f1-a8f1-4177-9e00-afd988a79e57",
+    "code": "241",
+    "name": "Sewing Needles Set",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "509f386f-3ff2-4d82-a64e-69dfba9925f6",
+    "code": "242",
+    "name": "Black Sewing Thread",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "30aa25ac-94fa-4345-82b8-e3e6741dde5e",
+    "code": "243",
+    "name": "White Sewing Thread",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "702fb807-1230-4c49-ac2a-1ad4a4329bfa",
+    "code": "244",
+    "name": "Coloured Sewing Thread",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "0caada64-bdb7-4ba6-bf7c-81e4245c4543",
+    "code": "250",
+    "name": "Wide Elastic",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "a4a788f1-e346-4cea-a080-689d136aea9a",
+    "code": "251",
+    "name": "Tape Measure",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "001204b9-1c7b-4dc3-ab27-cf650accc6a7",
+    "code": "253",
+    "name": "Cotton Tape",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "42f138b5-6d98-4bc3-a06b-a4ddde089340",
+    "code": "255",
+    "name": "No Sew Tape",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "c8f88e3e-c19e-4a62-964e-a932ac5518dc",
+    "code": "256",
+    "name": "Velcro Strip",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "86d14b76-ecd3-44f9-b4af-b8f3e77213ee",
+    "code": "334",
+    "name": "Plain Sleepies",
+    "categories": {
+      "name": "Hair products"
+    }
+  },
+  {
+    "id": "3b293bb5-d8a1-42c8-9ffa-e078a249f225",
+    "code": "342",
+    "name": "Thick Ponytail Loops",
+    "categories": {
+      "name": "Hair products"
+    }
+  },
+  {
+    "id": "028176c8-96ed-4193-a9a7-e0a38cc819de",
+    "code": "343",
+    "name": "Thin Pony Loops",
+    "categories": {
+      "name": "Hair products"
+    }
+  },
+  {
+    "id": "18c871e5-d339-4a9d-a6ed-99931f754bb1",
+    "code": "401",
+    "name": "Felt Tip Pens (Thick)",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "5824f748-2d94-4f98-a6d5-4b6dcb23feea",
+    "code": "403",
+    "name": "Highlighter Pens",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "8715134e-2b40-47c5-9266-f0a750570f42",
+    "code": "404",
+    "name": "STATIONARY SET",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "9b5f8b8d-fc4f-453d-a3cd-08d9d03cd8d8",
+    "code": "405",
+    "name": "Pens (Black & Blue)",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "cc07d6ab-1624-4694-a119-bf8bd5af475f",
+    "code": "407",
+    "name": "Permanent Markers",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "595c23e2-dc94-455e-b110-657239677e5b",
+    "code": "413",
+    "name": "White Chalks",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "a80e5cc4-d32e-4283-acd3-67323bb55796",
+    "code": "414",
+    "name": "Coloured Chalks",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "579317ac-ccb6-4df6-84e5-e425f39a58b1",
+    "code": "415",
+    "name": "Wax Crayons",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "ee057dcb-3c2b-4211-afad-4a3e4fdc8676",
+    "code": "416",
+    "name": "JUMBO MARKER",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "c2f725c3-1327-4cd7-8e25-5eb643230942",
+    "code": "420",
+    "name": "Workman Pencils",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "2e335736-6ce3-48b5-b401-9e8d270e5289",
+    "code": "421",
+    "name": "Erasers",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "38d39eec-b8ed-4bef-b3b7-f6816b9f45d4",
+    "code": "432",
+    "name": "Birthday Candle Holders",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "3ca4f97a-b4d5-4fe4-979b-40974067dd22",
+    "code": "434",
+    "name": "Party Balloons",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "badaffba-fa1f-4e86-9d90-c31ecddce6e1",
+    "code": "439",
+    "name": "Playing Cards",
+    "categories": {
+      "name": "Party"
+    }
+  },
+  {
+    "id": "6e474ef3-cbd7-4f70-96c1-f0ec604a49eb",
+    "code": "440",
+    "name": "Rubber Bands",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "2d5be416-b3ff-4a99-aea4-6a9a61e7c717",
+    "code": "441",
+    "name": "Drawing Pins",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "24cfbb84-42a9-4af2-a9d2-7c3cf79d75c2",
+    "code": "448",
+    "name": "Masking Tape",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "edde3d04-0520-48d6-9bd5-37aa6459585e",
+    "code": "450",
+    "name": "Large Clear Packing Tape",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "b3384ea2-3d43-416b-a7c7-13de782431c7",
+    "code": "451",
+    "name": "Clear Tape",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "d5059443-b25a-4b40-b967-9a42a7533782",
+    "code": "453",
+    "name": "Self Adhesive Tabs",
+    "categories": {
+      "name": "Kitchenware"
+    }
+  },
+  {
+    "id": "27708397-d623-4df2-a93e-d356975439ea",
+    "code": "454",
+    "name": "Black PVC Electrical Tape",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "38e6ef6c-c37e-4963-a03b-840648717371",
+    "code": "455",
+    "name": "Coloured PVC Electrical Tape",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "47c3b3e5-f0d1-4bd5-98d2-678be839e495",
+    "code": "456",
+    "name": "String",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "75e3bedd-9c0a-4abe-83e7-1871c8f82b7f",
+    "code": "457",
+    "name": "Cable Ties",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "73f38cc1-88d6-463e-a5dc-c56a48822d26",
+    "code": "459",
+    "name": "Double-Sided Tape",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "fe5cb936-edfc-45e5-8729-3fe6d4e3b33d",
+    "code": "461",
+    "name": "Glue Pens",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "63e654e4-acc1-4cfa-9e55-d48bdd5e7c6d",
+    "code": "463",
+    "name": "Superglue",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "4c62c2aa-d155-4fe8-8965-a7165f662db0",
+    "code": "464",
+    "name": "Glue Sticks",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "1af3333a-8f5e-4143-9643-ecfc522d07d2",
+    "code": "466",
+    "name": "Large Clear Glue",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "61b3b23f-fe7e-4b70-ac17-11c4e3a71bef",
+    "code": "467",
+    "name": "Blue Tack",
+    "categories": {
+      "name": "Stationery"
+    }
+  },
+  {
+    "id": "138d242f-d5ed-4aa7-a8af-31939fde6aa9",
+    "code": "494",
+    "name": "Spiral Keyring",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "62c1a6d8-0773-4831-91d8-daac6d375268",
+    "code": "500",
+    "name": "13amp Fuses",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "9a35fa73-d029-49cf-b7ee-d59990fafab1",
+    "code": "501",
+    "name": "Assorted Fuse",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "3afc0b1c-070c-44b6-9280-785d22f887c3",
+    "code": "502",
+    "name": "Fuse Wire",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "5db44d73-f76b-4f3f-88de-732d6064a097",
+    "code": "503",
+    "name": "Starter Switch",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "7b2197fe-be54-4cab-a894-677318554d8c",
+    "code": "505",
+    "name": "Radiator Key",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "f15f500d-7238-45c1-8fdc-7dbd432ce233",
+    "code": "507",
+    "name": "Plugs",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "f12bbef0-8f18-4409-a9ef-087e7b41e077",
+    "code": "508",
+    "name": "Adaptor Plugs",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "db006b5a-68ad-4092-974c-dc0dfbcb8c18",
+    "code": "509",
+    "name": "Travel Plug",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "687fb444-4c2a-4fbc-aa4e-0d12b5235564",
+    "code": "512",
+    "name": "Travel Adaptor UK",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "400c5981-0171-4596-a2c9-dbace758670f",
+    "code": "514",
+    "name": "SKY AERIAL PLUG",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "f1a4d97c-5548-4beb-9557-428dbd2941f2",
+    "code": "515",
+    "name": "TV Aerial Plug",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "79d19d8c-ce68-4fb2-b375-ae65103115ac",
+    "code": "516",
+    "name": "TV Aerial Splitter",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "1f6f0bc6-0601-40ab-a5a1-e8a2603408d0",
+    "code": "518",
+    "name": "Shaver Plug",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "dc88cc9f-4eaa-4060-be79-f42116e2d030",
+    "code": "520",
+    "name": "MIXED TAP WASHER",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "ef188b35-8a0e-4c5a-9b7a-18001fd3fd17",
+    "code": "521",
+    "name": "Sink Plug",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "977ec4a6-665f-49af-8e90-94b0a3779897",
+    "code": "523",
+    "name": "White Plain Plastic Cup Hooks",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "1faa0fa3-c044-42f2-a79f-af25bacdb38a",
+    "code": "524",
+    "name": "Pack of 3 Brass Cup Hooks",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "1bd33616-52d3-49bf-ac01-89764834dadb",
+    "code": "526",
+    "name": "White Self-Adhesive Hooks",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "a41990d5-f57d-4a15-b13e-175f0a2686e1",
+    "code": "527",
+    "name": "Oval Self Adhesive Hooks",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "91b84aab-626d-46f3-a3d7-22f32abe0563",
+    "code": "529",
+    "name": "Self Adhesive Hooks",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "a70b6c06-1ec1-4e0f-acaa-57e20d26c2df",
+    "code": "532",
+    "name": "Can Opener",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "7354e5ce-ac7a-4d18-96b8-b50b029a6f6a",
+    "code": "533",
+    "name": "Corkscrew",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "ca797be5-7711-4a6a-a9bb-dd7b1bd4ab3f",
+    "code": "536",
+    "name": "Bottle Cap Opener",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "eba1a345-d7f1-4b4c-8693-fd3af98cb8fb",
+    "code": "538",
+    "name": "Sink strainer",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "776dda59-f3f7-4e76-9f26-17746d4c376b",
+    "code": "539",
+    "name": "Bath Strainer",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "931a5103-6209-45c9-ab15-513b283da872",
+    "code": "544",
+    "name": "25mm Padlock",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "88907e6c-3329-4b10-abce-1c1bde1dc0a3",
+    "code": "545",
+    "name": "32mm Padlock",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "349989d6-574b-450d-8574-c22764d6d6e9",
+    "code": "546",
+    "name": "38mm Padlock",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "e845058d-c9f7-4af4-9e79-700295846371",
+    "code": "547",
+    "name": "Paint Brushes",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "937a5fbd-27db-479f-8561-e682e91b4e0a",
+    "code": "550",
+    "name": "Picture Pins",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "895d1ab6-d2c9-485c-bc56-91e37d2d5503",
+    "code": "551",
+    "name": "Small Picture Hooks",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "c42785af-2794-4bdf-ac26-b3fac53913d3",
+    "code": "552",
+    "name": "Large Picture Hooks",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "4bc7e9a5-993c-47cc-be75-cbddb97fd7e8",
+    "code": "555",
+    "name": "Black Carpet Tacks",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "907bd2ec-1149-446f-a529-17ee59b5daec",
+    "code": "560",
+    "name": "Panel Pins",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "6242f03b-a52d-4638-bd61-57889aa50183",
+    "code": "569",
+    "name": "Cable Clips",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "6291a275-b465-4d59-8fb3-208621985ca5",
+    "code": "579",
+    "name": "HOSE CLIPS",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "7eb7f443-1383-433c-a70e-7413b663beb3",
+    "code": "581",
+    "name": "Household Scissors",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "7c598626-7370-41bd-a5f9-1b9448109ad7",
+    "code": "582",
+    "name": "Utlity Knife",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "2b1be0d0-2ffc-4b5b-9f8f-c96ac1a12dae",
+    "code": "583",
+    "name": "Puncture Repair Kit",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "5184b494-3062-4d69-b4cb-310261eae545",
+    "code": "584",
+    "name": "Replacement Knife Blades",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "88f68b6e-addb-4a34-9c09-11710c84f37c",
+    "code": "585",
+    "name": "Chuck Key",
+    "categories": {
+      "name": "Hardware"
+    }
+  },
+  {
+    "id": "05422671-9217-4053-9b0c-e14552114be8",
+    "code": "590",
+    "name": "Curtain Glides",
+    "categories": {
+      "name": "Household"
+    }
+  },
+  {
+    "id": "8b45a017-af59-4220-abd1-77ade4b667dc",
+    "code": "591",
+    "name": "Curtain Hooks & Eyes Set",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "f29dccd7-6d71-48da-ba3d-41c4a8f2da02",
+    "code": "592",
+    "name": "Curtain Wire 6ft",
+    "categories": {
+      "name": "DIY"
+    }
+  },
+  {
+    "id": "80d560aa-fbfa-431e-9367-383d07232afe",
+    "code": "593",
+    "name": "Curtain Tape Hooks",
+    "categories": {
+      "name": "DIY"
+    }
+  }
+]

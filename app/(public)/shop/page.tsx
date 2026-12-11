@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import { getPublicShopData } from '@/lib/data/trade';
 import { TradeShopView } from '@/components/trade/TradeShopView';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata: Metadata = {
   title: 'Shop All Products | Bits N Bobs',
   description:
@@ -23,6 +25,7 @@ export default async function ShopPage({ searchParams }: ShopPageProps) {
     <TradeShopView
       initialData={shopData}
       initialQuery={searchParams.q || ''}
+      initialTab={searchParams.tab}
       mode="retail"
     />
   );

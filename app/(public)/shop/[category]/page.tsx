@@ -4,12 +4,16 @@ import type { Metadata } from 'next';
 import { getPublicShopData } from '@/lib/data/trade';
 import { TradeShopView } from '@/components/trade/TradeShopView';
 
+export const dynamic = 'force-dynamic';
+
 interface CategoryPageProps {
   params: {
     category: string;
   };
   searchParams: {
     q?: string;
+    sub?: string;
+    tab?: string;
   };
 }
 
@@ -44,6 +48,8 @@ export default async function CategoryPage({
     <TradeShopView
       initialData={shopData}
       initialQuery={searchParams.q || ''}
+      initialTab={searchParams.tab}
+      initialSub={searchParams.sub}
       mode="retail"
     />
   );

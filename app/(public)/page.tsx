@@ -2,13 +2,15 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { getCategories, getProducts } from '@/lib/data';
+import { getCategories, getNonEmptyCategories, getProducts } from '@/lib/data';
 import { StockistLogos } from '@/components/ui/StockistLogos';
 import { CategoryCard } from '@/components/ui/CategoryCard';
+import { ShopByCategoryGrid } from '@/components/home/ShopByCategoryGrid';
 import { FeaturedTabs } from '@/components/ui/FeaturedTabs';
+import { ScrollingProductsStrip } from '@/components/ui/ScrollingProductsStrip';
 import { SEARCH_SYNONYMS } from '@/lib/search';
 
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: "Bits 'N' Bobs | UK Supplier of Convenience Products",
@@ -151,15 +153,18 @@ function ProductPyramid({ className = '' }: { className?: string }) {
 }
 
 export default async function HomePage() {
-  const categories = await getCategories();
-  const allProducts = await getProducts();
+  const [nonEmptyCategories, allCategories, allProducts] = await Promise.all([
+    getNonEmptyCategories({ channel: 'public' }),
+    getCategories(),
+    getProducts(),
+  ]);
 
   const bestSellers = allProducts.filter((p) => p.flags.bestSeller);
   const newArrivals = allProducts.filter((p) => p.flags.newArrival);
   const specialOffers = allProducts.filter((p) => p.flags.specialOffer);
 
-  // 6 primary categories for the home grid
-  const homeCategories = categories.slice(0, 6);
+  // All non-empty top-level categories for the home grid (falls back to all if none matched)
+  const homeCategories = nonEmptyCategories.length > 0 ? nonEmptyCategories : allCategories;
 
   return (
     <div className="w-full">
@@ -195,7 +200,7 @@ export default async function HomePage() {
                 Shop now
               </Link>
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="w-full md:w-auto inline-flex items-center justify-center h-[52px] md:h-[58px] px-2 sm:px-[30px] rounded-full border-2 border-white hover:bg-white hover:text-navy-deep text-white no-underline font-bold text-[14px] sm:text-[17px] min-h-[44px] transition-colors text-center whitespace-nowrap"
               >
                 Become a stockist
@@ -274,6 +279,9 @@ export default async function HomePage() {
 
       {/* 3. Stockists Section */}
       <StockistLogos />
+
+      {/* 3b. Horizontally Scrolling Products Strip */}
+      <ScrollingProductsStrip products={allProducts} />
 
       {/* 4. "Everyday Bits N Bobs you can count on" (4 Coloured Benefit Cards) */}
       <section id="why" className="bg-white py-12 sm:py-[72px]">
@@ -378,7 +386,7 @@ export default async function HomePage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <Link
-                  href="/trade"
+                  href="/trade?tab=login"
                   className="inline-flex items-center justify-center h-[52px] px-8 rounded-full bg-brand-yellow hover:bg-[#ffe100] text-ink no-underline font-extrabold text-[15px] sm:text-[16px] transition-colors text-center shadow-sm"
                 >
                   Become a stockist
@@ -422,12 +430,8 @@ export default async function HomePage() {
             </Link>
           </div>
 
-          {/* 6 category cards with light tint colours */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
-            {homeCategories.map((c) => (
-              <CategoryCard key={c.id} category={c} />
-            ))}
-          </div>
+          {/* Category cards with light tint colours + See more toggle */}
+          <ShopByCategoryGrid categories={homeCategories} />
         </div>
       </section>
 

@@ -13,6 +13,25 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: '/become-a-stockist',
+        destination: '/trade?tab=login',
+        statusCode: 301,
+      },
+      {
+        source: '/stockist',
+        destination: '/trade?tab=login',
+        statusCode: 301,
+      },
+      {
+        source: '/stockists',
+        destination: '/trade?tab=login',
+        statusCode: 301,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

@@ -16,13 +16,15 @@ import { formatMoney } from '@/lib/money';
 import { SITE_CONFIG } from '@/lib/config';
 import { signOutAction } from '@/lib/actions/auth';
 import type { TradeProfile } from '@/lib/data/trade';
+import type { Category } from '@/lib/data/types';
 
 interface HeaderProps {
   variant?: 'public' | 'trade';
   tradeProfile?: TradeProfile | null;
+  categories?: Category[];
 }
 
-export function Header({ variant = 'public', tradeProfile }: HeaderProps) {
+export function Header({ variant = 'public', tradeProfile, categories }: HeaderProps) {
   const isTrade = variant === 'trade';
   const router = useRouter();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -127,7 +129,7 @@ export function Header({ variant = 'public', tradeProfile }: HeaderProps) {
               </Link>
             ) : (
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 aria-label="Trade login"
                 className="h-[58px] rounded-[14px] bg-[#312682] hover:bg-[#251c68] text-white no-underline flex flex-col items-center justify-center gap-1 transition-colors active:scale-95"
               >
@@ -312,7 +314,7 @@ export function Header({ variant = 'public', tradeProfile }: HeaderProps) {
                         <span>My account</span>
                       </Link>
                       <Link
-                        href="/trade/account#orders"
+                        href="/trade/account/orders"
                         onClick={() => setIsAccountOpen(false)}
                         className="flex items-center gap-2.5 px-3 py-2 text-[14px] font-semibold text-ink hover:bg-surface rounded-xl no-underline transition-colors"
                       >
@@ -362,7 +364,7 @@ export function Header({ variant = 'public', tradeProfile }: HeaderProps) {
               <>
                 {/* Trade Login Button: Icon only below 768px (md), with label on desktop */}
                 <Link
-                  href="/trade"
+                  href="/trade?tab=login"
                   aria-label="Trade login"
                   title="Trade login"
                   className="flex items-center justify-center md:gap-2 w-11 h-11 min-w-[44px] min-h-[44px] md:w-auto md:h-[50px] md:px-[18px] rounded-full bg-brand-navy hover:bg-[#251c68] text-white no-underline font-bold text-[15px] transition-colors"
@@ -407,6 +409,8 @@ export function Header({ variant = 'public', tradeProfile }: HeaderProps) {
         isOpen={isMenuOpen}
         onClose={() => setIsMenuOpen(false)}
         triggerRef={menuButtonRef}
+        categories={categories}
+        variant={variant}
       />
     </>
   );

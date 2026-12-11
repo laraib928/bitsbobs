@@ -151,9 +151,18 @@ export function ProductPublicView({
             {product.description}
           </p>
 
-          <p className="m-0 flex items-center gap-2 text-[16px] font-bold text-success">
-            <span aria-hidden="true" className="w-2.5 h-2.5 rounded-full bg-success flex-none" />
-            In stock, ready to send
+          <p
+            className={`m-0 flex items-center gap-2 text-[16px] font-bold ${
+              product.stockPacks > 0 ? 'text-success' : 'text-danger'
+            }`}
+          >
+            <span
+              aria-hidden="true"
+              className={`w-2.5 h-2.5 rounded-full flex-none ${
+                product.stockPacks > 0 ? 'bg-success' : 'bg-danger'
+              }`}
+            />
+            {product.stockPacks > 0 ? 'In stock, ready to send' : 'Out of stock'}
           </p>
 
           {/* Stepper + Add to Basket */}
@@ -161,9 +170,10 @@ export function ProductPublicView({
             <div className="grid grid-cols-[52px_64px_52px] h-[58px] border border-field-border rounded-full overflow-hidden bg-white">
               <button
                 type="button"
+                disabled={product.stockPacks <= 0}
                 onClick={() => setQuantity(Math.max(1, quantity - 1))}
                 aria-label="Remove one"
-                className="border-0 bg-transparent text-[22px] font-bold text-brand-navy hover:bg-surface cursor-pointer flex items-center justify-center"
+                className="border-0 bg-transparent text-[22px] font-bold text-brand-navy hover:bg-surface cursor-pointer flex items-center justify-center disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 −
               </button>
@@ -172,28 +182,31 @@ export function ProductPublicView({
                 <input
                   type="number"
                   min="1"
+                  disabled={product.stockPacks <= 0}
                   value={quantity}
                   onChange={(e) =>
                     setQuantity(Math.max(1, parseInt(e.target.value, 10) || 1))
                   }
-                  className="w-full border-0 text-center font-sans font-bold text-[18px] text-ink outline-none"
+                  className="w-full border-0 text-center font-sans font-bold text-[18px] text-ink outline-none disabled:bg-surface disabled:text-muted"
                 />
               </label>
               <button
                 type="button"
+                disabled={product.stockPacks <= 0}
                 onClick={() => setQuantity(quantity + 1)}
                 aria-label="Add one"
-                className="border-0 bg-transparent text-[22px] font-bold text-brand-navy hover:bg-surface cursor-pointer flex items-center justify-center"
+                className="border-0 bg-transparent text-[22px] font-bold text-brand-navy hover:bg-surface cursor-pointer flex items-center justify-center disabled:opacity-40 disabled:cursor-not-allowed"
               >
                 +
               </button>
             </div>
             <button
               type="button"
+              disabled={product.stockPacks <= 0}
               onClick={handleAddToBasket}
-              className="flex-1 basis-[220px] flex items-center justify-center h-[58px] rounded-full bg-brand-red hover:bg-[#c9000b] text-white no-underline font-extrabold text-[18px] border-0 cursor-pointer shadow-sm transition-colors"
+              className="flex-1 basis-[220px] flex items-center justify-center h-[58px] rounded-full bg-brand-red hover:bg-[#c9000b] text-white no-underline font-extrabold text-[18px] border-0 cursor-pointer shadow-sm transition-colors disabled:bg-muted disabled:cursor-not-allowed"
             >
-              Add to basket
+              {product.stockPacks > 0 ? 'Add to basket' : 'Out of stock'}
             </button>
           </div>
 
@@ -218,13 +231,13 @@ export function ProductPublicView({
             </span>
             <span className="flex gap-3.5 font-bold text-[15px]">
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="text-brand-navy hover:text-brand-red no-underline transition-colors"
               >
                 Trade login
               </Link>
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="text-brand-navy hover:text-brand-red no-underline transition-colors"
               >
                 Become a stockist
@@ -355,6 +368,10 @@ export function ProductPublicView({
           ))}
         </div>
       </section>
+
+      <p className="m-0 text-[12px] text-muted text-center">
+        Images are for illustration only. Colours and designs may vary slightly from the photographs shown.
+      </p>
     </main>
   );
 }

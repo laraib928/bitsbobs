@@ -1,3 +1,4 @@
+import { unstable_noStore as noStore } from 'next/cache';
 import { createClient } from '@supabase/supabase-js';
 import {
   CATEGORIES,
@@ -83,6 +84,7 @@ export async function getProducts(options?: {
   flag?: 'bestSeller' | 'newArrival' | 'specialOffer';
   tradeOnly?: boolean;
 }): Promise<Product[]> {
+  noStore();
   const supabase = getSupabase();
   if (supabase) {
     try {
@@ -173,6 +175,7 @@ export async function getProduct(slug: string): Promise<Product | undefined> {
 }
 
 export async function getCategories(): Promise<Category[]> {
+  noStore();
   const supabase = getSupabase();
   if (supabase) {
     try {
@@ -207,6 +210,33 @@ export async function getCategories(): Promise<Category[]> {
 export async function getCategory(slug: string): Promise<Category | undefined> {
   const allCategories = await getCategories();
   return allCategories.find((c) => c.slug === slug || c.id === slug);
+}
+
+/**
+ * Returns only active categories that have at least one matching active product.
+ * Used to automatically hide empty categories from menus and homepage grids.
+ */
+export async function getNonEmptyCategories(options?: {
+  channel?: 'public' | 'trade';
+}): Promise<Category[]> {
+  const [allCategories, allProducts] = await Promise.all([
+    getCategories(),
+    getProducts(),
+  ]);
+
+  const channelProducts = allProducts.filter((p) =>
+    options?.channel === 'trade' ? p.visibleToTrade !== false : p.visibleToPublic !== false
+  );
+
+  return allCategories.filter((cat) => {
+    const subIds = cat.subCategoryIds || [];
+    return channelProducts.some(
+      (p) =>
+        p.categoryId === cat.id ||
+        p.categoryId === cat.slug ||
+        subIds.includes(p.categoryId)
+    );
+  });
 }
 
 export async function getStands(): Promise<Stand[]> {

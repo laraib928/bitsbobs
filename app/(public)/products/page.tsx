@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import { getPublicShopData } from '@/lib/data/trade';
 import { TradeShopView } from '@/components/trade/TradeShopView';
 
+export const dynamic = 'force-dynamic';
+
 export const metadata: Metadata = {
   title: 'All Products | Bits N Bobs',
   description:

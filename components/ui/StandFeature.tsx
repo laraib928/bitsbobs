@@ -51,7 +51,7 @@ export function StandFeature() {
               <p className="m-0 text-[14px] sm:text-[15px] text-[#B9B5E0]">
                 Trade price shown after{' '}
                 <Link
-                  href="/trade"
+                  href="/trade?tab=login"
                   className="text-brand-yellow hover:underline font-bold"
                 >
                   trade login
@@ -103,13 +103,13 @@ export function StandFeature() {
 
             <div className="flex flex-col sm:flex-row gap-3 w-full mt-auto pt-4">
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="w-full sm:w-auto inline-flex items-center justify-center h-[52px] sm:h-[54px] px-[26px] rounded-full bg-brand-red hover:bg-[#c9000b] text-white no-underline font-extrabold text-[15px] sm:text-[16px] min-h-[44px] transition-colors text-center"
               >
                 Become a stockist
               </Link>
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="w-full sm:w-auto inline-flex items-center justify-center h-[52px] sm:h-[54px] px-[26px] rounded-full border-2 border-white hover:bg-white hover:text-navy-deep text-white no-underline font-bold text-[15px] sm:text-[16px] min-h-[44px] transition-colors text-center"
               >
                 Trade login

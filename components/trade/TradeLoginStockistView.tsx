@@ -10,7 +10,7 @@ import {
   forgotPasswordAction,
 } from '@/lib/actions/auth';
 import { EyeIcon, EyeOffIcon } from '@/components/ui/Icons';
-import { lookupPostcode } from '@/lib/lookupPostcode';
+import { findUkAddresses, type AddressLookupOption } from '@/lib/lookupPostcode';
 
 interface TradeLoginStockistViewProps {
   isLookupConfigured?: boolean;
@@ -57,6 +57,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
   const [tradingTown, setTradingTown] = useState('');
   const [isSearchingTrading, setIsSearchingTrading] = useState(false);
   const [tradingLookupError, setTradingLookupError] = useState<string | null>(null);
+  const [tradingAddressOptions, setTradingAddressOptions] = useState<AddressLookupOption[]>([]);
 
   // Delivery address state
   const [deliveryPostcode, setDeliveryPostcode] = useState('');
@@ -66,6 +67,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
   const [deliveryTown, setDeliveryTown] = useState('');
   const [isSearchingDelivery, setIsSearchingDelivery] = useState(false);
   const [deliveryLookupError, setDeliveryLookupError] = useState<string | null>(null);
+  const [deliveryAddressOptions, setDeliveryAddressOptions] = useState<AddressLookupOption[]>([]);
 
   // Password fields
   const [registerPassword, setRegisterPassword] = useState('');
@@ -78,8 +80,11 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
   const [registerSubmitted, setRegisterSubmitted] = useState(false);
 
   useEffect(() => {
-    if (searchParams.get('tab') === 'login') {
+    const tab = searchParams.get('tab');
+    if (tab === 'login') {
       setActiveTab('login');
+    } else if (tab === 'register') {
+      setActiveTab('register');
     }
   }, [searchParams]);
 
@@ -90,18 +95,19 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
       return;
     }
     setTradingLookupError(null);
+    setTradingAddressOptions([]);
     setIsSearchingTrading(true);
     try {
-      const result = await lookupPostcode(pc);
-      if (!result) {
-        setTradingLookupError('Invalid postcode. Please check and try again.');
+      const result = await findUkAddresses(pc);
+      if (!result.success) {
+        setTradingLookupError(result.error || 'Invalid postcode. Please check and try again.');
       } else {
-        setTradingPostcode(result.postcode);
-        if (result.city) {
-          setTradingTown(result.city);
-        }
-        if (result.county && !tradingAddressLine3) {
-          setTradingAddressLine3(result.county);
+        if (result.postcode) setTradingPostcode(result.postcode);
+        if (result.addresses.length > 0) {
+          setTradingAddressOptions(result.addresses);
+        } else {
+          if (result.city) setTradingTown(result.city);
+          if (result.county && !tradingAddressLine3) setTradingAddressLine3(result.county);
         }
       }
     } catch {
@@ -118,18 +124,19 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
       return;
     }
     setDeliveryLookupError(null);
+    setDeliveryAddressOptions([]);
     setIsSearchingDelivery(true);
     try {
-      const result = await lookupPostcode(pc);
-      if (!result) {
-        setDeliveryLookupError('Invalid postcode. Please check and try again.');
+      const result = await findUkAddresses(pc);
+      if (!result.success) {
+        setDeliveryLookupError(result.error || 'Invalid postcode. Please check and try again.');
       } else {
-        setDeliveryPostcode(result.postcode);
-        if (result.city) {
-          setDeliveryTown(result.city);
-        }
-        if (result.county && !deliveryAddressLine3) {
-          setDeliveryAddressLine3(result.county);
+        if (result.postcode) setDeliveryPostcode(result.postcode);
+        if (result.addresses.length > 0) {
+          setDeliveryAddressOptions(result.addresses);
+        } else {
+          if (result.city) setDeliveryTown(result.city);
+          if (result.county && !deliveryAddressLine3) setDeliveryAddressLine3(result.county);
         }
       }
     } catch {
@@ -782,10 +789,39 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                       disabled={isSearchingTrading || !tradingPostcode.trim()}
                       className="h-12 px-4 rounded-[10px] bg-brand-navy hover:bg-[#231b64] text-white font-sans font-bold text-[14px] cursor-pointer shadow-sm transition-colors disabled:opacity-50 whitespace-nowrap"
                     >
-                      {isSearchingTrading ? 'Finding...' : 'Find postcode'}
+                      {isSearchingTrading ? 'Finding...' : 'Find address'}
                     </button>
                   </div>
                 </div>
+
+                {tradingAddressOptions.length > 0 && (
+                  <div className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                    <label htmlFor="trading-address-select">Select trading address</label>
+                    <select
+                      id="trading-address-select"
+                      defaultValue=""
+                      onChange={(e) => {
+                        const sel = tradingAddressOptions.find((a) => a.id === e.target.value);
+                        if (!sel) return;
+                        setTradingAddressLine1(sel.line1);
+                        setTradingAddressLine2(sel.line2);
+                        setTradingAddressLine3(sel.county);
+                        setTradingTown(sel.town);
+                        setTradingPostcode(sel.postcode);
+                      }}
+                      className="h-12 border border-brand-navy rounded-[10px] px-3.5 text-[14px] text-ink bg-[#F8F8FC] outline-none"
+                    >
+                      <option value="" disabled>
+                        Choose an address ({tradingAddressOptions.length} found)...
+                      </option>
+                      {tradingAddressOptions.map((opt) => (
+                        <option key={opt.id} value={opt.id}>
+                          {opt.label}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                )}
 
                 {tradingLookupError && (
                   <div className="col-span-full p-3 rounded-xl bg-amber-50 border border-amber-200 text-[#78350F] text-[13px] flex items-start justify-between gap-2 shadow-xs">
@@ -987,10 +1023,39 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                             disabled={isSearchingDelivery || !deliveryPostcode.trim()}
                             className="h-12 px-4 rounded-[10px] bg-brand-navy hover:bg-[#231b64] text-white font-sans font-bold text-[14px] cursor-pointer shadow-sm transition-colors disabled:opacity-50 whitespace-nowrap"
                           >
-                            {isSearchingDelivery ? 'Finding...' : 'Find postcode'}
+                            {isSearchingDelivery ? 'Finding...' : 'Find address'}
                           </button>
                         </div>
                       </div>
+
+                      {deliveryAddressOptions.length > 0 && (
+                        <div className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                          <label htmlFor="delivery-address-select">Select delivery address</label>
+                          <select
+                            id="delivery-address-select"
+                            defaultValue=""
+                            onChange={(e) => {
+                              const sel = deliveryAddressOptions.find((a) => a.id === e.target.value);
+                              if (!sel) return;
+                              setDeliveryAddressLine1(sel.line1);
+                              setDeliveryAddressLine2(sel.line2);
+                              setDeliveryAddressLine3(sel.county);
+                              setDeliveryTown(sel.town);
+                              setDeliveryPostcode(sel.postcode);
+                            }}
+                            className="h-12 border border-brand-navy rounded-[10px] px-3.5 text-[14px] text-ink bg-[#F8F8FC] outline-none"
+                          >
+                            <option value="" disabled>
+                              Choose an address ({deliveryAddressOptions.length} found)...
+                            </option>
+                            {deliveryAddressOptions.map((opt) => (
+                              <option key={opt.id} value={opt.id}>
+                                {opt.label}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      )}
 
                       {deliveryLookupError && (
                         <div className="col-span-full p-3 rounded-xl bg-amber-50 border border-amber-200 text-[#78350F] text-[13px] flex items-start justify-between gap-2 shadow-xs">

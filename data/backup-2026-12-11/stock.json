@@ -1,0 +1,870 @@
+[
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000006",
+    "packs_in_stock": 20,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000007",
+    "packs_in_stock": 30,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000008",
+    "packs_in_stock": 22,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000009",
+    "packs_in_stock": 35,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000010",
+    "packs_in_stock": 28,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000011",
+    "packs_in_stock": 14,
+    "low_stock_at": 15,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000012",
+    "packs_in_stock": 40,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000013",
+    "packs_in_stock": 32,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000014",
+    "packs_in_stock": 9,
+    "low_stock_at": 15,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000015",
+    "packs_in_stock": 26,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000016",
+    "packs_in_stock": 19,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000017",
+    "packs_in_stock": 24,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000018",
+    "packs_in_stock": 30,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-05T14:40:49.21382+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000005",
+    "packs_in_stock": 12,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-08T11:59:10.436644+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000001",
+    "packs_in_stock": 11,
+    "low_stock_at": 20,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-13T20:13:30.726926+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000004",
+    "packs_in_stock": 7,
+    "low_stock_at": 15,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-13T20:13:30.726926+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000003",
+    "packs_in_stock": 20,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-13T20:13:30.726926+00:00"
+  },
+  {
+    "product_id": "b0000000-0000-0000-0000-000000000002",
+    "packs_in_stock": 22,
+    "low_stock_at": 10,
+    "created_at": "2026-11-05T14:40:49.21382+00:00",
+    "updated_at": "2026-11-13T20:13:30.726926+00:00"
+  },
+  {
+    "product_id": "1230505f-aa70-4f27-8c0c-a58395791af1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:49:50.439786+00:00",
+    "updated_at": "2026-12-09T16:49:50.439786+00:00"
+  },
+  {
+    "product_id": "579317ac-ccb6-4df6-84e5-e425f39a58b1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:49:52.114264+00:00",
+    "updated_at": "2026-12-09T16:49:52.114264+00:00"
+  },
+  {
+    "product_id": "ca797be5-7711-4a6a-a9bb-dd7b1bd4ab3f",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:49:53.705783+00:00",
+    "updated_at": "2026-12-09T16:49:53.705783+00:00"
+  },
+  {
+    "product_id": "7354e5ce-ac7a-4d18-96b8-b50b029a6f6a",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:49:55.445172+00:00",
+    "updated_at": "2026-12-09T16:49:55.445172+00:00"
+  },
+  {
+    "product_id": "5184b494-3062-4d69-b4cb-310261eae545",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:49:56.981051+00:00",
+    "updated_at": "2026-12-09T16:49:56.981051+00:00"
+  },
+  {
+    "product_id": "1737575c-900f-46af-9dc5-2bf45031b89c",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:49:58.589211+00:00",
+    "updated_at": "2026-12-09T16:49:58.589211+00:00"
+  },
+  {
+    "product_id": "88396107-2dca-439d-ac88-88900d762a98",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:00.194252+00:00",
+    "updated_at": "2026-12-09T16:50:00.194252+00:00"
+  },
+  {
+    "product_id": "eba1a345-d7f1-4b4c-8693-fd3af98cb8fb",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:03.373333+00:00",
+    "updated_at": "2026-12-09T16:50:03.373333+00:00"
+  },
+  {
+    "product_id": "776dda59-f3f7-4e76-9f26-17746d4c376b",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:04.970468+00:00",
+    "updated_at": "2026-12-09T16:50:04.970468+00:00"
+  },
+  {
+    "product_id": "dc88cc9f-4eaa-4060-be79-f42116e2d030",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:06.541927+00:00",
+    "updated_at": "2026-12-09T16:50:06.541927+00:00"
+  },
+  {
+    "product_id": "6291a275-b465-4d59-8fb3-208621985ca5",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:08.057188+00:00",
+    "updated_at": "2026-12-09T16:50:08.057188+00:00"
+  },
+  {
+    "product_id": "8715134e-2b40-47c5-9266-f0a750570f42",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:09.763248+00:00",
+    "updated_at": "2026-12-09T16:50:09.763248+00:00"
+  },
+  {
+    "product_id": "ee057dcb-3c2b-4211-afad-4a3e4fdc8676",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:11.455317+00:00",
+    "updated_at": "2026-12-09T16:50:11.455317+00:00"
+  },
+  {
+    "product_id": "88907e6c-3329-4b10-abce-1c1bde1dc0a3",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:13.36507+00:00",
+    "updated_at": "2026-12-09T16:50:13.36507+00:00"
+  },
+  {
+    "product_id": "349989d6-574b-450d-8574-c22764d6d6e9",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:15.133168+00:00",
+    "updated_at": "2026-12-09T16:50:15.133168+00:00"
+  },
+  {
+    "product_id": "9b5f8b8d-fc4f-453d-a3cd-08d9d03cd8d8",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:16.59553+00:00",
+    "updated_at": "2026-12-09T16:50:16.59553+00:00"
+  },
+  {
+    "product_id": "75e3bedd-9c0a-4abe-83e7-1871c8f82b7f",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:18.330083+00:00",
+    "updated_at": "2026-12-09T16:50:18.330083+00:00"
+  },
+  {
+    "product_id": "1af3333a-8f5e-4143-9643-ecfc522d07d2",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:20.152908+00:00",
+    "updated_at": "2026-12-09T16:50:20.152908+00:00"
+  },
+  {
+    "product_id": "f15f500d-7238-45c1-8fdc-7dbd432ce233",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:21.701228+00:00",
+    "updated_at": "2026-12-09T16:50:21.701228+00:00"
+  },
+  {
+    "product_id": "e1a11d30-ad64-419b-85c8-1bf81ecc2ae6",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:23.925744+00:00",
+    "updated_at": "2026-12-09T16:50:23.925744+00:00"
+  },
+  {
+    "product_id": "6af84b8e-7544-4e94-9ee7-9ee9f8ba66bb",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:25.698064+00:00",
+    "updated_at": "2026-12-09T16:50:25.698064+00:00"
+  },
+  {
+    "product_id": "38e6ef6c-c37e-4963-a03b-840648717371",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:27.196859+00:00",
+    "updated_at": "2026-12-09T16:50:27.196859+00:00"
+  },
+  {
+    "product_id": "27708397-d623-4df2-a93e-d356975439ea",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:29.198677+00:00",
+    "updated_at": "2026-12-09T16:50:29.198677+00:00"
+  },
+  {
+    "product_id": "400c5981-0171-4596-a2c9-dbace758670f",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:31.169362+00:00",
+    "updated_at": "2026-12-09T16:50:31.169362+00:00"
+  },
+  {
+    "product_id": "931a5103-6209-45c9-ab15-513b283da872",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:32.878009+00:00",
+    "updated_at": "2026-12-09T16:50:32.878009+00:00"
+  },
+  {
+    "product_id": "1f6f0bc6-0601-40ab-a5a1-e8a2603408d0",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:34.825464+00:00",
+    "updated_at": "2026-12-09T16:50:34.825464+00:00"
+  },
+  {
+    "product_id": "687fb444-4c2a-4fbc-aa4e-0d12b5235564",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:36.467213+00:00",
+    "updated_at": "2026-12-09T16:50:36.467213+00:00"
+  },
+  {
+    "product_id": "db006b5a-68ad-4092-974c-dc0dfbcb8c18",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:38.224525+00:00",
+    "updated_at": "2026-12-09T16:50:38.224525+00:00"
+  },
+  {
+    "product_id": "80d560aa-fbfa-431e-9367-383d07232afe",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:39.859048+00:00",
+    "updated_at": "2026-12-09T16:50:39.859048+00:00"
+  },
+  {
+    "product_id": "f29dccd7-6d71-48da-ba3d-41c4a8f2da02",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:41.562594+00:00",
+    "updated_at": "2026-12-09T16:50:41.562594+00:00"
+  },
+  {
+    "product_id": "8b45a017-af59-4220-abd1-77ade4b667dc",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:43.631999+00:00",
+    "updated_at": "2026-12-09T16:50:43.631999+00:00"
+  },
+  {
+    "product_id": "05422671-9217-4053-9b0c-e14552114be8",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:45.430527+00:00",
+    "updated_at": "2026-12-09T16:50:45.430527+00:00"
+  },
+  {
+    "product_id": "88f68b6e-addb-4a34-9c09-11710c84f37c",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:47.044567+00:00",
+    "updated_at": "2026-12-09T16:50:47.044567+00:00"
+  },
+  {
+    "product_id": "2b1be0d0-2ffc-4b5b-9f8f-c96ac1a12dae",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:48.585671+00:00",
+    "updated_at": "2026-12-09T16:50:48.585671+00:00"
+  },
+  {
+    "product_id": "7c598626-7370-41bd-a5f9-1b9448109ad7",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:50.233054+00:00",
+    "updated_at": "2026-12-09T16:50:50.233054+00:00"
+  },
+  {
+    "product_id": "7eb7f443-1383-433c-a70e-7413b663beb3",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:51.865978+00:00",
+    "updated_at": "2026-12-09T16:50:51.865978+00:00"
+  },
+  {
+    "product_id": "6242f03b-a52d-4638-bd61-57889aa50183",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:53.618027+00:00",
+    "updated_at": "2026-12-09T16:50:53.618027+00:00"
+  },
+  {
+    "product_id": "907bd2ec-1149-446f-a529-17ee59b5daec",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:55.252262+00:00",
+    "updated_at": "2026-12-09T16:50:55.252262+00:00"
+  },
+  {
+    "product_id": "4bc7e9a5-993c-47cc-be75-cbddb97fd7e8",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:56.825126+00:00",
+    "updated_at": "2026-12-09T16:50:56.825126+00:00"
+  },
+  {
+    "product_id": "c42785af-2794-4bdf-ac26-b3fac53913d3",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:50:58.771952+00:00",
+    "updated_at": "2026-12-09T16:50:58.771952+00:00"
+  },
+  {
+    "product_id": "895d1ab6-d2c9-485c-bc56-91e37d2d5503",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:00.384171+00:00",
+    "updated_at": "2026-12-09T16:51:00.384171+00:00"
+  },
+  {
+    "product_id": "937a5fbd-27db-479f-8561-e682e91b4e0a",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:02.147826+00:00",
+    "updated_at": "2026-12-09T16:51:02.147826+00:00"
+  },
+  {
+    "product_id": "e845058d-c9f7-4af4-9e79-700295846371",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:04.216858+00:00",
+    "updated_at": "2026-12-09T16:51:04.216858+00:00"
+  },
+  {
+    "product_id": "a70b6c06-1ec1-4e0f-acaa-57e20d26c2df",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:05.817703+00:00",
+    "updated_at": "2026-12-09T16:51:05.817703+00:00"
+  },
+  {
+    "product_id": "91b84aab-626d-46f3-a3d7-22f32abe0563",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:08.832063+00:00",
+    "updated_at": "2026-12-09T16:51:08.832063+00:00"
+  },
+  {
+    "product_id": "a41990d5-f57d-4a15-b13e-175f0a2686e1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:10.620659+00:00",
+    "updated_at": "2026-12-09T16:51:10.620659+00:00"
+  },
+  {
+    "product_id": "1bd33616-52d3-49bf-ac01-89764834dadb",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:12.327709+00:00",
+    "updated_at": "2026-12-09T16:51:12.327709+00:00"
+  },
+  {
+    "product_id": "1faa0fa3-c044-42f2-a79f-af25bacdb38a",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:13.882297+00:00",
+    "updated_at": "2026-12-09T16:51:13.882297+00:00"
+  },
+  {
+    "product_id": "977ec4a6-665f-49af-8e90-94b0a3779897",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:15.581636+00:00",
+    "updated_at": "2026-12-09T16:51:15.581636+00:00"
+  },
+  {
+    "product_id": "ef188b35-8a0e-4c5a-9b7a-18001fd3fd17",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:17.134527+00:00",
+    "updated_at": "2026-12-09T16:51:17.134527+00:00"
+  },
+  {
+    "product_id": "79d19d8c-ce68-4fb2-b375-ae65103115ac",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:18.802148+00:00",
+    "updated_at": "2026-12-09T16:51:18.802148+00:00"
+  },
+  {
+    "product_id": "f1a4d97c-5548-4beb-9557-428dbd2941f2",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:20.563172+00:00",
+    "updated_at": "2026-12-09T16:51:20.563172+00:00"
+  },
+  {
+    "product_id": "f12bbef0-8f18-4409-a9ef-087e7b41e077",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:22.083209+00:00",
+    "updated_at": "2026-12-09T16:51:22.083209+00:00"
+  },
+  {
+    "product_id": "7b2197fe-be54-4cab-a894-677318554d8c",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:23.600185+00:00",
+    "updated_at": "2026-12-09T16:51:23.600185+00:00"
+  },
+  {
+    "product_id": "5db44d73-f76b-4f3f-88de-732d6064a097",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:25.304389+00:00",
+    "updated_at": "2026-12-09T16:51:25.304389+00:00"
+  },
+  {
+    "product_id": "3afc0b1c-070c-44b6-9280-785d22f887c3",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:26.988752+00:00",
+    "updated_at": "2026-12-09T16:51:26.988752+00:00"
+  },
+  {
+    "product_id": "9a35fa73-d029-49cf-b7ee-d59990fafab1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:28.547889+00:00",
+    "updated_at": "2026-12-09T16:51:28.547889+00:00"
+  },
+  {
+    "product_id": "62c1a6d8-0773-4831-91d8-daac6d375268",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:30.187593+00:00",
+    "updated_at": "2026-12-09T16:51:30.187593+00:00"
+  },
+  {
+    "product_id": "138d242f-d5ed-4aa7-a8af-31939fde6aa9",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:31.758724+00:00",
+    "updated_at": "2026-12-09T16:51:31.758724+00:00"
+  },
+  {
+    "product_id": "61b3b23f-fe7e-4b70-ac17-11c4e3a71bef",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:33.391739+00:00",
+    "updated_at": "2026-12-09T16:51:33.391739+00:00"
+  },
+  {
+    "product_id": "4c62c2aa-d155-4fe8-8965-a7165f662db0",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:35.081273+00:00",
+    "updated_at": "2026-12-09T16:51:35.081273+00:00"
+  },
+  {
+    "product_id": "63e654e4-acc1-4cfa-9e55-d48bdd5e7c6d",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:37.020125+00:00",
+    "updated_at": "2026-12-09T16:51:37.020125+00:00"
+  },
+  {
+    "product_id": "fe5cb936-edfc-45e5-8729-3fe6d4e3b33d",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:38.739204+00:00",
+    "updated_at": "2026-12-09T16:51:38.739204+00:00"
+  },
+  {
+    "product_id": "73f38cc1-88d6-463e-a5dc-c56a48822d26",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:40.412198+00:00",
+    "updated_at": "2026-12-09T16:51:40.412198+00:00"
+  },
+  {
+    "product_id": "47c3b3e5-f0d1-4bd5-98d2-678be839e495",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:42.238631+00:00",
+    "updated_at": "2026-12-09T16:51:42.238631+00:00"
+  },
+  {
+    "product_id": "d5059443-b25a-4b40-b967-9a42a7533782",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:43.948417+00:00",
+    "updated_at": "2026-12-09T16:51:43.948417+00:00"
+  },
+  {
+    "product_id": "b3384ea2-3d43-416b-a7c7-13de782431c7",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:45.819318+00:00",
+    "updated_at": "2026-12-09T16:51:45.819318+00:00"
+  },
+  {
+    "product_id": "edde3d04-0520-48d6-9bd5-37aa6459585e",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:47.435585+00:00",
+    "updated_at": "2026-12-09T16:51:47.435585+00:00"
+  },
+  {
+    "product_id": "24cfbb84-42a9-4af2-a9d2-7c3cf79d75c2",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:49.167494+00:00",
+    "updated_at": "2026-12-09T16:51:49.167494+00:00"
+  },
+  {
+    "product_id": "2d5be416-b3ff-4a99-aea4-6a9a61e7c717",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:50.785053+00:00",
+    "updated_at": "2026-12-09T16:51:50.785053+00:00"
+  },
+  {
+    "product_id": "6e474ef3-cbd7-4f70-96c1-f0ec604a49eb",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:52.39939+00:00",
+    "updated_at": "2026-12-09T16:51:52.39939+00:00"
+  },
+  {
+    "product_id": "badaffba-fa1f-4e86-9d90-c31ecddce6e1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:54.282625+00:00",
+    "updated_at": "2026-12-09T16:51:54.282625+00:00"
+  },
+  {
+    "product_id": "3ca4f97a-b4d5-4fe4-979b-40974067dd22",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:56.047966+00:00",
+    "updated_at": "2026-12-09T16:51:56.047966+00:00"
+  },
+  {
+    "product_id": "38d39eec-b8ed-4bef-b3b7-f6816b9f45d4",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:57.564127+00:00",
+    "updated_at": "2026-12-09T16:51:57.564127+00:00"
+  },
+  {
+    "product_id": "2e335736-6ce3-48b5-b401-9e8d270e5289",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:51:59.270218+00:00",
+    "updated_at": "2026-12-09T16:51:59.270218+00:00"
+  },
+  {
+    "product_id": "c2f725c3-1327-4cd7-8e25-5eb643230942",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:01.264542+00:00",
+    "updated_at": "2026-12-09T16:52:01.264542+00:00"
+  },
+  {
+    "product_id": "a80e5cc4-d32e-4283-acd3-67323bb55796",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:04.279254+00:00",
+    "updated_at": "2026-12-09T16:52:04.279254+00:00"
+  },
+  {
+    "product_id": "595c23e2-dc94-455e-b110-657239677e5b",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:06.428628+00:00",
+    "updated_at": "2026-12-09T16:52:06.428628+00:00"
+  },
+  {
+    "product_id": "cc07d6ab-1624-4694-a119-bf8bd5af475f",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:08.134012+00:00",
+    "updated_at": "2026-12-09T16:52:08.134012+00:00"
+  },
+  {
+    "product_id": "5824f748-2d94-4f98-a6d5-4b6dcb23feea",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:09.641215+00:00",
+    "updated_at": "2026-12-09T16:52:09.641215+00:00"
+  },
+  {
+    "product_id": "18c871e5-d339-4a9d-a6ed-99931f754bb1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:11.599234+00:00",
+    "updated_at": "2026-12-09T16:52:11.599234+00:00"
+  },
+  {
+    "product_id": "028176c8-96ed-4193-a9a7-e0a38cc819de",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:13.210848+00:00",
+    "updated_at": "2026-12-09T16:52:13.210848+00:00"
+  },
+  {
+    "product_id": "3b293bb5-d8a1-42c8-9ffa-e078a249f225",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:14.750073+00:00",
+    "updated_at": "2026-12-09T16:52:14.750073+00:00"
+  },
+  {
+    "product_id": "86d14b76-ecd3-44f9-b4af-b8f3e77213ee",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:16.493866+00:00",
+    "updated_at": "2026-12-09T16:52:16.493866+00:00"
+  },
+  {
+    "product_id": "c8f88e3e-c19e-4a62-964e-a932ac5518dc",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:19.927261+00:00",
+    "updated_at": "2026-12-09T16:52:19.927261+00:00"
+  },
+  {
+    "product_id": "42f138b5-6d98-4bc3-a06b-a4ddde089340",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:21.900566+00:00",
+    "updated_at": "2026-12-09T16:52:21.900566+00:00"
+  },
+  {
+    "product_id": "001204b9-1c7b-4dc3-ab27-cf650accc6a7",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:23.500381+00:00",
+    "updated_at": "2026-12-09T16:52:23.500381+00:00"
+  },
+  {
+    "product_id": "a4a788f1-e346-4cea-a080-689d136aea9a",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:25.135087+00:00",
+    "updated_at": "2026-12-09T16:52:25.135087+00:00"
+  },
+  {
+    "product_id": "0caada64-bdb7-4ba6-bf7c-81e4245c4543",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:26.820768+00:00",
+    "updated_at": "2026-12-09T16:52:26.820768+00:00"
+  },
+  {
+    "product_id": "702fb807-1230-4c49-ac2a-1ad4a4329bfa",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:28.396713+00:00",
+    "updated_at": "2026-12-09T16:52:28.396713+00:00"
+  },
+  {
+    "product_id": "30aa25ac-94fa-4345-82b8-e3e6741dde5e",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:29.918097+00:00",
+    "updated_at": "2026-12-09T16:52:29.918097+00:00"
+  },
+  {
+    "product_id": "509f386f-3ff2-4d82-a64e-69dfba9925f6",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:31.557635+00:00",
+    "updated_at": "2026-12-09T16:52:31.557635+00:00"
+  },
+  {
+    "product_id": "c2c072f1-a8f1-4177-9e00-afd988a79e57",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:33.206205+00:00",
+    "updated_at": "2026-12-09T16:52:33.206205+00:00"
+  },
+  {
+    "product_id": "b26fd3c1-e270-427c-9cf8-4a108cb8cfa5",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:34.881691+00:00",
+    "updated_at": "2026-12-09T16:52:34.881691+00:00"
+  },
+  {
+    "product_id": "b6627378-4ac1-4b7f-811b-5b3a326925cd",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:36.330431+00:00",
+    "updated_at": "2026-12-09T16:52:36.330431+00:00"
+  },
+  {
+    "product_id": "3dda8f27-06d5-4595-86e8-08f9376ecc57",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:38.018307+00:00",
+    "updated_at": "2026-12-09T16:52:38.018307+00:00"
+  },
+  {
+    "product_id": "7be7ea45-210c-4b73-9cb6-6ac4306fc289",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:39.574199+00:00",
+    "updated_at": "2026-12-09T16:52:39.574199+00:00"
+  },
+  {
+    "product_id": "c6f83367-1253-41d5-b70b-46aaed2cc6f1",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:41.222745+00:00",
+    "updated_at": "2026-12-09T16:52:41.222745+00:00"
+  },
+  {
+    "product_id": "7483a202-d3ce-40a0-9d4f-082d6170b614",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:42.795721+00:00",
+    "updated_at": "2026-12-09T16:52:42.795721+00:00"
+  },
+  {
+    "product_id": "9995c778-e6a1-45d7-807c-5d6099bdbb51",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:45.401199+00:00",
+    "updated_at": "2026-12-09T16:52:45.401199+00:00"
+  },
+  {
+    "product_id": "2d360437-973b-43f1-923a-04bf69afe1eb",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:47.202183+00:00",
+    "updated_at": "2026-12-09T16:52:47.202183+00:00"
+  },
+  {
+    "product_id": "1fc3c6c0-f263-4933-b936-73e18610038a",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:48.763883+00:00",
+    "updated_at": "2026-12-09T16:52:48.763883+00:00"
+  },
+  {
+    "product_id": "87ae6a03-0d31-476a-bfa1-dc6a1889a556",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:50.275071+00:00",
+    "updated_at": "2026-12-09T16:52:50.275071+00:00"
+  },
+  {
+    "product_id": "ed31e687-4662-4361-8934-87f2f144ed8e",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:51.817551+00:00",
+    "updated_at": "2026-12-09T16:52:51.817551+00:00"
+  },
+  {
+    "product_id": "06bd4291-c4c4-4751-8638-358b29fd92f4",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:53.317309+00:00",
+    "updated_at": "2026-12-09T16:52:53.317309+00:00"
+  },
+  {
+    "product_id": "34e22957-dd94-4bc9-ac0d-e8d37bfd8708",
+    "packs_in_stock": 0,
+    "low_stock_at": 10,
+    "created_at": "2026-12-09T16:52:55.051773+00:00",
+    "updated_at": "2026-12-09T16:52:55.051773+00:00"
+  }
+]

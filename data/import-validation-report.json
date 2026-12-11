@@ -1,0 +1,724 @@
+{
+  "total": 128,
+  "existingCodesOnSite": [
+    "321",
+    "307",
+    "309",
+    "314",
+    "302",
+    "318",
+    "305",
+    "308",
+    "335",
+    "340",
+    "304",
+    "312",
+    "303",
+    "306",
+    "301",
+    "317",
+    "315",
+    "341"
+  ],
+  "matchedExistingCodes": [
+    {
+      "code": "321",
+      "siteName": "Hair Grips",
+      "shopifyName": "Hair grips",
+      "shopifyHandle": "hairgrips-321-x6"
+    },
+    {
+      "code": "307",
+      "siteName": "Nit Combs",
+      "shopifyName": "Nit Combs",
+      "shopifyHandle": "nit-combs-307-x6"
+    },
+    {
+      "code": "304",
+      "siteName": "Nail Glue",
+      "shopifyName": "Handle Combs",
+      "shopifyHandle": "handle-combs-304-x6"
+    },
+    {
+      "code": "312",
+      "siteName": "Gents Comb",
+      "shopifyName": "Large Vent Brushes",
+      "shopifyHandle": "large-vent-brushes-312-x6"
+    },
+    {
+      "code": "301",
+      "siteName": "Stainless Steel Fingernail Clippers",
+      "shopifyName": "Gents Combs",
+      "shopifyHandle": "gents-combs-301-x6"
+    }
+  ],
+  "conflicts": [
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "309",
+        "name": "Nail Scissors",
+        "slug": "nail-scissors"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "314",
+        "name": "Birthday Candles",
+        "slug": "birthday-candles"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "302",
+        "name": "False Nails",
+        "slug": "false-nails"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "318",
+        "name": "Large Vent Brush",
+        "slug": "large-vent-brush"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "305",
+        "name": "Nail File Sapphire",
+        "slug": "nail-file-sapphire"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "308",
+        "name": "Stainless Steel Toenail Clippers",
+        "slug": "stainless-steel-toenail-clippers"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "335",
+        "name": "Paint Brush",
+        "slug": "paint-brush"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "340",
+        "name": "Waiter's Friend Opener",
+        "slug": "waiters-friend-opener"
+      },
+      "shopify": null
+    },
+    {
+      "type": "same_code_different_name",
+      "existing": {
+        "code": "304",
+        "name": "Nail Glue",
+        "slug": "nail-glue"
+      },
+      "shopify": {
+        "code": "304",
+        "name": "Handle Combs",
+        "slug": "handle-combs",
+        "handle": "handle-combs-304-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|hair-products|jewellery",
+        "trade_pack_price": "4.38",
+        "retail_price": "1.29",
+        "units_per_pack": 6,
+        "description": "RRP:£1.29 Comes in packs of 6 per Quantity Our Handle Comb is designed with precision and functionality in mind. The comb features a sturdy handle, providing a comfortable and secure grip during use. This allows for better control and maneuverability, making it easy to style and detangle your hair with precision.The comb itself is crafted with fine teeth that glide smoothly through your hair untangling knots.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/HANDLE-COMB_eaa7cbe7-2214-4c15-88fd-76ee92447b13.jpg?v=1741306046",
+        "in_stock": "true",
+        "existing_match": "yes",
+        "sku_raw": "SKU: 304"
+      }
+    },
+    {
+      "type": "same_code_different_name",
+      "existing": {
+        "code": "312",
+        "name": "Gents Comb",
+        "slug": "gents-comb"
+      },
+      "shopify": {
+        "code": "312",
+        "name": "Large Vent Brushes",
+        "slug": "large-vent-brushes",
+        "handle": "large-vent-brushes-312-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|hair-products|jewellery",
+        "trade_pack_price": "6.72",
+        "retail_price": "1.99",
+        "units_per_pack": 6,
+        "description": "RRP:£1.99 for one pack Comes in packs of 6 per Quantity Our Large Vent Brush is specifically designed to detangle and style your hair with ease. The brush features a combination of wide-spaced bristles and vents.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/VENT-BRUSH.jpg?v=1686226337",
+        "in_stock": "true",
+        "existing_match": "yes",
+        "sku_raw": "312"
+      }
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "303",
+        "name": "Nail Emery Boards, pack of 5",
+        "slug": "nail-emery-boards-pack-of-5"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "306",
+        "name": "Tweezers",
+        "slug": "tweezers"
+      },
+      "shopify": null
+    },
+    {
+      "type": "same_code_different_name",
+      "existing": {
+        "code": "301",
+        "name": "Stainless Steel Fingernail Clippers",
+        "slug": "stainless-steel-fingernail-clippers"
+      },
+      "shopify": {
+        "code": "301",
+        "name": "Gents Combs",
+        "slug": "gents-combs",
+        "handle": "gents-combs-301-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|household|jewellery",
+        "trade_pack_price": "4.02",
+        "retail_price": "1.19",
+        "units_per_pack": 6,
+        "description": "RRP:£1.19 for one pack Comes in packs of 6 per Quantity Our Gents Comb is crafted with precision and care, using high-quality materials to ensure durability and functionality. Its compact and portable design makes it easy to carry in your pocket or grooming kit, allowing for convenient touch-ups throughout the day. The fine teeth of the comb are specifically designed to glide smoothly through the hair, providing effortless detangling and styling.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/GENTS-COMB_d6c155e3-3c6c-498c-ab23-cf8a425dbcb0.jpg?v=1790595308",
+        "in_stock": "true",
+        "existing_match": "yes",
+        "sku_raw": "SKU: 301"
+      }
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "317",
+        "name": "Radial Hair Brush",
+        "slug": "radial-hair-brush"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "315",
+        "name": "Handle Comb",
+        "slug": "handle-comb"
+      },
+      "shopify": null
+    },
+    {
+      "type": "existing_code_not_on_shopify",
+      "existing": {
+        "code": "341",
+        "name": "Potato Peeler",
+        "slug": "potato-peeler"
+      },
+      "shopify": null
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "309",
+        "name": "Nail Scissors",
+        "slug": "nail-scissors"
+      },
+      "shopify": {
+        "code": "134",
+        "name": "Nail Scissors",
+        "slug": "nail-scissors-2",
+        "handle": "nail-scissors-134-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|household|jewellery",
+        "trade_pack_price": "8.35",
+        "retail_price": "2.49",
+        "units_per_pack": 6,
+        "description": "RRP:£2.49 for one pack Comes in packs of 6 per Quantity Our Nail Scissors are crafted from high-quality stainless steel, ensuring durability and long-lasting performance. The sharp and curved blades are designed to cut through nails smoothly and with precision, allowing you to achieve the desired nail shape and length. The ergonomic design of our Nail Scissors provides a comfortable grip, offering optimal control and reducing hand fatigue during use. The compact size makes them convenient for both home and travel use, fitting easily into your grooming kit or purse.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/NAIL-SCISSORS_9fa32e01-fbad-43a8-9c4b-5634ce7e807a.jpg?v=1790595787",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 134"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "314",
+        "name": "Birthday Candles",
+        "slug": "birthday-candles"
+      },
+      "shopify": {
+        "code": "431",
+        "name": "Birthday Candles",
+        "slug": "birthday-candles-2",
+        "handle": "birthday-candles-431-x6",
+        "category": "Party",
+        "category_source": "party",
+        "category_needs_decision": "no",
+        "collections": "electrical|household|jewellery|party",
+        "trade_pack_price": "4.38",
+        "retail_price": "1.29",
+        "units_per_pack": 6,
+        "description": "RRP:£1.29 for one pack Sold In packs of 6 per Quantity Pack of 24 Candles : Perfect for a variety of cake designs. Multicolor Cake Candles : Assorted colors for a vibrant touch. Bulk Birthday Candle Set : Convenient for multiple celebrations. Colorful Cake Candles : Add a festive look to your cakes.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/BIRTHDAY-CANDLES_46fbd3fd-4c6b-4d1d-b7d1-34df3df472c5.jpg?v=1788873163",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 431"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "302",
+        "name": "False Nails",
+        "slug": "false-nails"
+      },
+      "shopify": {
+        "code": "139",
+        "name": "False Nails",
+        "slug": "false-nails-with-glue-138",
+        "handle": "false-nails-with-glue-138-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|jewellery",
+        "trade_pack_price": "16.68",
+        "retail_price": "3.99",
+        "units_per_pack": 6,
+        "description": "RRP: £3.99 Comes in Packs of 6 Artificial Nails with Adhesive : Achieve stunning extensions effortlessly. Press-On Nails with Glue : Convenient, secure, and ready for glam. All-in-One Kit : Flawless manicures with included adhesive. Nail Extension Tips with Bond : Salon-worthy nails made easy. Easy Application : Professional results with glue-on nail tips.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/FALSE-NAILS.jpg?v=1739273032",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 139"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "318",
+        "name": "Large Vent Brush",
+        "slug": "large-vent-brush"
+      },
+      "shopify": {
+        "code": "312",
+        "name": "Large Vent Brushes",
+        "slug": "large-vent-brushes",
+        "handle": "large-vent-brushes-312-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|hair-products|jewellery",
+        "trade_pack_price": "6.72",
+        "retail_price": "1.99",
+        "units_per_pack": 6,
+        "description": "RRP:£1.99 for one pack Comes in packs of 6 per Quantity Our Large Vent Brush is specifically designed to detangle and style your hair with ease. The brush features a combination of wide-spaced bristles and vents.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/VENT-BRUSH.jpg?v=1686226337",
+        "in_stock": "true",
+        "existing_match": "yes",
+        "sku_raw": "312"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "308",
+        "name": "Stainless Steel Toenail Clippers",
+        "slug": "stainless-steel-toenail-clippers"
+      },
+      "shopify": {
+        "code": "133",
+        "name": "Stainless Steel Toenail Clippers",
+        "slug": "toenail-clippers",
+        "handle": "toenail-clippers-133-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|household|jewellery",
+        "trade_pack_price": "7.74",
+        "retail_price": "2.29",
+        "units_per_pack": 6,
+        "description": "RRP: £2.29 Packs of 6 per Quantity Precision Toenail Clippers : For accurate and clean trimming. Long-Handle : Ideal for those who prefer extended reach. Heavy-Duty Toenail Clippers : Built to tackle even the toughest nails with ease. Stainless Steel Construction : Durable and rust-resistant. Curved Blade : Comfortable and precise nail cutting.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/BLACK-TEO-NAIL-CLIPPER.jpg?v=1739192694",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 133"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "335",
+        "name": "Paint Brush",
+        "slug": "paint-brush"
+      },
+      "shopify": {
+        "code": "",
+        "name": "Small Paint brush",
+        "slug": "small-paint-brush",
+        "handle": "small-paint-brush",
+        "category": "DIY",
+        "category_source": "diy-1",
+        "category_needs_decision": "no",
+        "collections": "diy-1|hardware",
+        "trade_pack_price": "4.02",
+        "retail_price": "1.19",
+        "units_per_pack": 6,
+        "description": "RRP: £1.19 Supplied in Packs of 6 2-Piece Paint Brush Set – 1\" & 1.5\" Paint Brushes for Decorating & DIY A practical and fast-selling addition to any DIY, decorating, and hardware range, this 2-Piece Paint Brush Set includes two versatile brush sizes – 1 inch and 1.5 inch – making it ideal for a wide range of painting and decorating tasks. Perfect for applying emulsion, gloss, varnish, wood stain, and other coatings, these brushes are suitable for both professional decorators and DIY enthusiasts. Designed for convenience and value, each pack contains the two most commonly used brush sizes for detailed work, edging, touch-ups, and smaller painting projects. The attractive retail packaging makes them easy to merchandise on peg displays, shelving, and promotional stands. Ideal for hardware stores, DIY shops, discount retailers, builders' merchants, garden centres, and home improvement stores. Key Features: • Includes 2 paint brushes per pack • Contains 1\" and 1.5\" brush sizes • Suitable for emulsion, gloss, varnish, and wood stain • Ideal for decorating, DIY projects, and home improvements • Perfect for detailed painting and cutting-in work • Comfortable handles for easy application • Great value decorating essential • Attractive retail-ready packaging • Supplied in packs of 6 • Strong repeat-purchase product for DIY customers Wholesale DIY & Decorating Supplies Stock up on this essential 2-Piece Paint Brush Set and offer your customers a reliable decorating solution at an affordable price. A popular choice for home improvement projects, painting jobs, and general maintenance work, making it a valuable addition to any DIY and decorating range. Perfect for retailers looking to expand their paint accessories, decorating tools, and home improvement categories.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/bits-n-bobs-paint-brush-Best-Paint-Brush-Synthetic-Paint-Brush-Natural-Bristle-Paint-Brush-Professional-Paint-Brush-small-paint-brush.jpg?v=1738969473",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": ""
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "335",
+        "name": "Paint Brush",
+        "slug": "paint-brush"
+      },
+      "shopify": {
+        "code": "547",
+        "name": "Paint Brushes",
+        "slug": "paint-brushes",
+        "handle": "paint-brushes-547-x6",
+        "category": "DIY",
+        "category_source": "diy-1",
+        "category_needs_decision": "no",
+        "collections": "diy-1|electrical|hardware|jewellery",
+        "trade_pack_price": "4.02",
+        "retail_price": "1.19",
+        "units_per_pack": 6,
+        "description": "RRP:£1.19 Comes In Packs of 6 Our Paint Brush is a high-quality brush designed to provide smooth and even paint application on various surfaces. With its fine bristles and ergonomic handle, it offers exceptional control and comfort, making it a reliable choice for both professionals and DIY enthusiasts.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/bits-n-bobs-paint-brush-Best-Paint-Brush-Synthetic-Paint-Brush-Natural-Bristle-Paint-Brush-Professional-Paint-Brush.jpg?v=1738969280",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "547"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "304",
+        "name": "Nail Glue",
+        "slug": "nail-glue"
+      },
+      "shopify": {
+        "code": "136",
+        "name": "Nail Glue",
+        "slug": "nail-glue-2",
+        "handle": "nail-glue-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|jewellery",
+        "trade_pack_price": "6.72",
+        "retail_price": "1.99",
+        "units_per_pack": 6,
+        "description": "RRP: £1.99 Supplied in Packs of 6 Nail Glue – Strong Fast-Bonding Adhesive for Nails, Tips & Repairs A fast-selling beauty and personal care essential, this Nail Glue is designed for strong, long-lasting adhesion of false nails, nail tips, and nail repairs. Ideal for both professional nail technicians and at-home users, it provides a reliable bond for quick nail applications and touch-ups. Formulated for strong hold and quick drying performance, this nail glue ensures secure application while helping maintain a clean, professional finish. Perfect for use with acrylic nails, press-on nails, nail extensions, and small nail repairs, it is a must-have item in any beauty, cosmetic, or personal care range. Compact and retail-ready, this product is ideal for beauty displays, cosmetic aisles, and impulse purchase sections. A popular everyday essential with strong repeat sales potential across the beauty market. Ideal for beauty stores, cosmetic retailers, discount shops, pharmacies, salons, convenience stores, and general retailers. Key Features: • Strong fast-bonding nail adhesive • Ideal for false nails, tips, and nail repairs • Quick-drying formula for efficient application • Suitable for professional and home use • Helps secure acrylic and press-on nails • Long-lasting hold for everyday wear • Easy-to-use applicator design • Essential beauty and nail care product • Retail-ready packaging for display stands • Supplied in packs of 6 • High-demand beauty and cosmetic item Wholesale Beauty & Nail Care Supplies Stock this Nail Glue as a reliable and essential product for nail application and repair. A proven fast-moving beauty item with consistent demand across cosmetic, salon, and personal care categories. Perfect for expanding your nail care, beauty accessories, and cosmetics product range.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/NAIL-GLUE_3275eafb-98e1-4ab4-8e87-c6eb53509eb1.jpg?v=1788954072",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 136"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "312",
+        "name": "Gents Comb",
+        "slug": "gents-comb"
+      },
+      "shopify": {
+        "code": "301",
+        "name": "Gents Combs",
+        "slug": "gents-combs",
+        "handle": "gents-combs-301-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|household|jewellery",
+        "trade_pack_price": "4.02",
+        "retail_price": "1.19",
+        "units_per_pack": 6,
+        "description": "RRP:£1.19 for one pack Comes in packs of 6 per Quantity Our Gents Comb is crafted with precision and care, using high-quality materials to ensure durability and functionality. Its compact and portable design makes it easy to carry in your pocket or grooming kit, allowing for convenient touch-ups throughout the day. The fine teeth of the comb are specifically designed to glide smoothly through the hair, providing effortless detangling and styling.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/GENTS-COMB_d6c155e3-3c6c-498c-ab23-cf8a425dbcb0.jpg?v=1790595308",
+        "in_stock": "true",
+        "existing_match": "yes",
+        "sku_raw": "SKU: 301"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "306",
+        "name": "Tweezers",
+        "slug": "tweezers"
+      },
+      "shopify": {
+        "code": "122",
+        "name": "Tweezers",
+        "slug": "tweezers-2",
+        "handle": "tweezers-122-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|household|jewellery",
+        "trade_pack_price": "5.04",
+        "retail_price": "1.49",
+        "units_per_pack": 6,
+        "description": "RRP:£1.49 for one Tweezers Comes in packs of 6 per Quantity Precision for Accuracy : Ideal for delicate tasks. Stainless Steel Durability : Resistant to rust, easy to clean. Slant Tip for Shaping : Perfect for eyebrow grooming. Pointed for Fine Hairs : Great for ingrown hair removal. Versatile Flat Tips : Ideal for various grooming needs.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/BITS-N-BOBS-TWEEZER.jpg?v=1739195187",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 122"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "301",
+        "name": "Stainless Steel Fingernail Clippers",
+        "slug": "stainless-steel-fingernail-clippers"
+      },
+      "shopify": {
+        "code": "132",
+        "name": "Stainless Steel Fingernail Clippers",
+        "slug": "fingernail-clippers",
+        "handle": "fingernail-clippers-132-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|household|jewellery",
+        "trade_pack_price": "6.72",
+        "retail_price": "1.79",
+        "units_per_pack": 6,
+        "description": "RRP:£1.79 for one pack Comes in packs of 6 per Quantity. Precision Finger Nail Clippers : Achieve accurate and clean nail trimming. Stainless Steel Construction : Durable and resistant to rust for long-lasting use. Compact and Portable : Convenient for on-the-go nail maintenance. Curved Blade Nail Clippers : Comfortable and precise nail cutting for your convenience. Safety Lock Feature : Keeps the clippers securely closed when not in use..",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/BITS-N-BOBS-FINGER-NAIL-CLIPPER_96592243-315c-4f4f-a07f-eb085bd7397c.jpg?v=1739194213",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 132"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "317",
+        "name": "Radial Hair Brush",
+        "slug": "radial-hair-brush"
+      },
+      "shopify": {
+        "code": "313",
+        "name": "Radial Hair Brushes",
+        "slug": "radial-hair-brushes",
+        "handle": "radial-hair-brushes-313-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|hair-products|jewellery",
+        "trade_pack_price": "6.72",
+        "retail_price": "1.99",
+        "units_per_pack": 6,
+        "description": "RRP:£1.99 for one pack Comes in packs of 6 per Quantity Our Radial Hair Brush is specially designed with a cylindrical barrel and a combination of bristles that work together to create a polished and salon-worthy look. The barrel's size can vary, allowing for different styling effects and hair lengths. Crafted with high-quality materials, our Radial Hair Brush offers durability and long-lasting performance. The bristles are typically made of natural boar or nylon, providing a gentle yet effective brushing experience.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/RADIAL-BRUSH.jpg?v=1741305859",
+        "in_stock": "true",
+        "existing_match": "no",
+        "sku_raw": "SKU: 313"
+      }
+    },
+    {
+      "type": "same_name_different_code",
+      "existing": {
+        "code": "315",
+        "name": "Handle Comb",
+        "slug": "handle-comb"
+      },
+      "shopify": {
+        "code": "304",
+        "name": "Handle Combs",
+        "slug": "handle-combs",
+        "handle": "handle-combs-304-x6",
+        "category": "Cosmetics",
+        "category_source": "cosmetics",
+        "category_needs_decision": "no",
+        "collections": "cosmetics|electrical|hair-products|jewellery",
+        "trade_pack_price": "4.38",
+        "retail_price": "1.29",
+        "units_per_pack": 6,
+        "description": "RRP:£1.29 Comes in packs of 6 per Quantity Our Handle Comb is designed with precision and functionality in mind. The comb features a sturdy handle, providing a comfortable and secure grip during use. This allows for better control and maneuverability, making it easy to style and detangle your hair with precision.The comb itself is crafted with fine teeth that glide smoothly through your hair untangling knots.",
+        "image_url": "https://cdn.shopify.com/s/files/1/0725/7453/3928/files/HANDLE-COMB_eaa7cbe7-2214-4c15-88fd-76ee92447b13.jpg?v=1741306046",
+        "in_stock": "true",
+        "existing_match": "yes",
+        "sku_raw": "SKU: 304"
+      }
+    }
+  ],
+  "missingCodes": [
+    {
+      "handle": "80-hook-display-stand",
+      "name": "80 Hook Display Stand",
+      "sku": ""
+    },
+    {
+      "handle": "small-paint-brush",
+      "name": "Small Paint brush",
+      "sku": ""
+    },
+    {
+      "handle": "hooks",
+      "name": "Hooks",
+      "sku": ""
+    }
+  ],
+  "missingRrp": [
+    {
+      "handle": "80-hook-display-stand",
+      "name": "80 Hook Display Stand",
+      "code": ""
+    },
+    {
+      "handle": "rack-of-40",
+      "name": "Rack of 60",
+      "code": "40"
+    },
+    {
+      "handle": "hooks",
+      "name": "Hooks",
+      "code": ""
+    }
+  ],
+  "missingImage": [
+    {
+      "handle": "rack-of-40",
+      "name": "Rack of 60",
+      "code": "40"
+    }
+  ],
+  "duplicateCodes": [
+    {
+      "code": "567",
+      "products": [
+        {
+          "handle": "wall-plugs-567-x6",
+          "name": "Wall plugs"
+        },
+        {
+          "handle": "wall-plugs",
+          "name": "Wall plugs"
+        }
+      ]
+    }
+  ],
+  "oddPrices": [
+    {
+      "handle": "rack-of-40",
+      "name": "Rack of 60",
+      "code": "40",
+      "trade_pack_price": "400.00",
+      "retail_price": ""
+    }
+  ],
+  "categoryNeedsDecision": [
+    "stands",
+    "electrical",
+    "haberdashery"
+  ],
+  "categoryNeedsDecisionProducts": [
+    {
+      "handle": "80-hook-display-stand",
+      "code": "",
+      "name": "80 Hook Display Stand",
+      "category": "stands",
+      "collections": "stands"
+    },
+    {
+      "handle": "rack-of-40",
+      "code": "40",
+      "name": "Rack of 60",
+      "category": "",
+      "collections": ""
+    },
+    {
+      "handle": "nappy-pins-x6",
+      "code": "234",
+      "name": "Nappy Pins",
+      "category": "electrical",
+      "collections": "electrical|jewellery|nursery"
+    },
+    {
+      "handle": "rubber-bands-440-x6",
+      "code": "440",
+      "name": "Rubber Bands",
+      "category": "electrical",
+      "collections": "electrical|jewellery"
+    },
+    {
+      "handle": "white-chalks-413-x6",
+      "code": "413",
+      "name": "White Chalks",
+      "category": "electrical",
+      "collections": "electrical|jewellery"
+    },
+    {
+      "handle": "wide-elastic-250-x6",
+      "code": "250",
+      "name": "Wide Elastic",
+      "category": "haberdashery",
+      "collections": "electrical|haberdashery|jewellery"
+    },
+    {
+      "handle": "straight-pins-233-x6",
+      "code": "233",
+      "name": "Straight Pins",
+      "category": "haberdashery",
+      "collections": "electrical|haberdashery|jewellery"
+    }
+  ],
+  "siteCategories": [
+    "Cosmetics",
+    "Household",
+    "DIY",
+    "Kitchenware",
+    "Hair Products",
+    "Party",
+    "First Aid",
+    "Hardware",
+    "Stationery"
+  ],
+  "importCandidates": 123,
+  "skipExisting": 5
+}

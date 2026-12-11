@@ -1,3 +1,4 @@
+import { unstable_noStore as noStore } from 'next/cache';
 import { createClient, createAdminClient } from '@/lib/supabase/server';
 import { calculateTradeProfit, formatMoney } from '@/lib/money';
 import { CATEGORIES, PRODUCTS } from './mock-data';
@@ -67,6 +68,7 @@ function getInitials(name: string): string {
  * Fetch all data required for the trade shop pages
  */
 export async function getTradeShopData(categorySlug = 'all'): Promise<TradeShopData> {
+  noStore();
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const isConfigured = supabaseUrl && !supabaseUrl.includes('placeholder');
 
@@ -416,6 +418,7 @@ export async function getTradeShopData(categorySlug = 'all'): Promise<TradeShopD
  * Fetch catalog data for public retail shop pages
  */
 export async function getPublicShopData(categorySlug?: string): Promise<TradeShopData> {
+  noStore();
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const isConfigured = supabaseUrl && !supabaseUrl.includes('placeholder');
 

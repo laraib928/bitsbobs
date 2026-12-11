@@ -62,13 +62,13 @@ export function Footer() {
           {/* Trade links: 1 col on phone */}
           <div className="col-span-1 flex flex-col gap-2.5 text-[15px]">
             <strong className="text-white font-bold">Trade</strong>
-            <Link href="/trade" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            <Link href="/trade?tab=login" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Trade login
             </Link>
-            <Link href="/trade" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            <Link href="/trade?tab=login" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Become a stockist
             </Link>
-            <Link href="/trade/stands/80-hook-display-stand" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            <Link href="/trade/stands" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Display stands
             </Link>
           </div>
@@ -76,22 +76,22 @@ export function Footer() {
           {/* Help links: 1 col on phone */}
           <div className="col-span-1 flex flex-col gap-2.5 text-[15px]">
             <strong className="text-white font-bold">Help</strong>
-            <a href="#" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            <Link href="/delivery" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Delivery
-            </a>
-            <a href="#" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            </Link>
+            <Link href="/returns" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Returns
-            </a>
-            <a href="#" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            </Link>
+            <Link href="/privacy-policy" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Privacy policy
-            </a>
-            <a href="#" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
+            </Link>
+            <Link href="/terms" className="text-[#D6D4EE] hover:text-[#FFEC00] no-underline transition-colors py-1">
               Terms
-            </a>
+            </Link>
           </div>
 
           {/* Talk to us: 1 col on phone */}
-          <div className="col-span-1 flex flex-col gap-2.5 text-[15px]">
+          <div id="talk" className="col-span-1 flex flex-col gap-2.5 text-[15px]">
             <strong className="text-white font-bold">Talk to us</strong>
             <a
               href={SITE_CONFIG.telLink}
@@ -117,10 +117,15 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom copyright line */}
-        <p className="m-0 pt-6 border-t border-[#2E2A52] text-[13px] text-[#A9A6C8]">
-          © 2026 Bits &apos;N&apos; Bobs. Company no. {SITE_CONFIG.placeholders.companyNumber}. VAT no. {SITE_CONFIG.placeholders.vatNumber}.
-        </p>
+        {/* Bottom copyright line & illustrative images notice */}
+        <div className="pt-6 border-t border-[#2E2A52] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[13px] text-[#A9A6C8]">
+          <p className="m-0">
+            © 2026 Bits &apos;N&apos; Bobs. Company no. {SITE_CONFIG.placeholders.companyNumber}. VAT no. {SITE_CONFIG.placeholders.vatNumber}.
+          </p>
+          <p className="m-0 text-[12px] text-[#A9A6C8]/90">
+            Images are for illustration only. Colours and designs may vary slightly from the photographs shown.
+          </p>
+        </div>
       </div>
     </footer>
   );

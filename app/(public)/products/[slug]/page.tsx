@@ -4,6 +4,8 @@ import type { Metadata } from 'next';
 import { getProduct, getProducts, getCategories } from '@/lib/data';
 import { ProductPublicView } from '@/components/product/ProductPublicView';
 
+export const dynamic = 'force-dynamic';
+
 interface ProductPageProps {
   params: {
     slug: string;

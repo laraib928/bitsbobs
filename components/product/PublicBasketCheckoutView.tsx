@@ -732,14 +732,14 @@ function CheckoutForm() {
             <div className="border-t border-line pt-3.5 text-[14px] text-text-2 text-center">
               Buying for a shop?{' '}
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="font-bold text-brand-navy hover:underline"
               >
                 Trade login
               </Link>{' '}
               or{' '}
               <Link
-                href="/trade"
+                href="/trade?tab=login"
                 className="font-bold text-brand-navy hover:underline"
               >
                 become a stockist

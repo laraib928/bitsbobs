@@ -18,6 +18,9 @@ const TINT_MAP: Record<string, { bg: string; border: string }> = {
   kitchenware: { bg: 'bg-[#F0FDF4]', border: 'border-[#BBF7D0]' },
   'hair-products': { bg: 'bg-[#F5F3FF]', border: 'border-[#DDD6FE]' },
   party: { bg: 'bg-[#FDF4FF]', border: 'border-[#F5D0FE]' },
+  'first-aid': { bg: 'bg-[#FEF2F2]', border: 'border-[#FECACA]' },
+  hardware: { bg: 'bg-[#FFF7ED]', border: 'border-[#FED7AA]' },
+  stationery: { bg: 'bg-[#ECFEFF]', border: 'border-[#A5F3FC]' },
 };
 
 const DEFAULT_TINTS = [
