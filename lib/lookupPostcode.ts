@@ -1,3 +1,5 @@
+import { resolvePostcodeFields } from '@/lib/data/uk-county-map';
+
 export interface PostcodeData {
   postcode: string;
   city: string;
@@ -56,12 +58,7 @@ export async function lookupPostcode(rawPostcode: string): Promise<PostcodeData 
     }
 
     const result = data.result;
-    return {
-      postcode: result.postcode || rawPostcode.trim().toUpperCase(),
-      city: result.admin_district || '',
-      county: result.admin_county || result.region || '',
-      country: result.country || 'United Kingdom',
-    };
+    return resolvePostcodeFields(result, rawPostcode.trim().toUpperCase());
   } catch (error) {
     console.warn('Postcode lookup failed or timed out:', error);
     return null;

@@ -11,6 +11,7 @@ import {
 } from '@/lib/actions/auth';
 import { EyeIcon, EyeOffIcon } from '@/components/ui/Icons';
 import { findUkAddresses, type AddressLookupOption } from '@/lib/lookupPostcode';
+import { usePostcodeLookup } from '@/lib/hooks/usePostcodeLookup';
 
 interface TradeLoginStockistViewProps {
   isLookupConfigured?: boolean;
@@ -55,9 +56,8 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
   const [tradingAddressLine2, setTradingAddressLine2] = useState('');
   const [tradingAddressLine3, setTradingAddressLine3] = useState('');
   const [tradingTown, setTradingTown] = useState('');
-  const [isSearchingTrading, setIsSearchingTrading] = useState(false);
-  const [tradingLookupError, setTradingLookupError] = useState<string | null>(null);
   const [tradingAddressOptions, setTradingAddressOptions] = useState<AddressLookupOption[]>([]);
+  const [isSearchingTradingDropdown, setIsSearchingTradingDropdown] = useState(false);
 
   // Delivery address state
   const [deliveryPostcode, setDeliveryPostcode] = useState('');
@@ -65,9 +65,40 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
   const [deliveryAddressLine2, setDeliveryAddressLine2] = useState('');
   const [deliveryAddressLine3, setDeliveryAddressLine3] = useState('');
   const [deliveryTown, setDeliveryTown] = useState('');
-  const [isSearchingDelivery, setIsSearchingDelivery] = useState(false);
-  const [deliveryLookupError, setDeliveryLookupError] = useState<string | null>(null);
   const [deliveryAddressOptions, setDeliveryAddressOptions] = useState<AddressLookupOption[]>([]);
+  const [isSearchingDeliveryDropdown, setIsSearchingDeliveryDropdown] = useState(false);
+
+  const {
+    isLookingUp: isAutoLookingUpTrading,
+    lookupError: tradingLookupError,
+    setLookupError: setTradingLookupError,
+    handleBlur: handleTradingPostcodeBlur,
+  } = usePostcodeLookup({
+    postcode: tradingPostcode,
+    onSuccess: (result) => {
+      setTradingPostcode(result.postcode);
+      setTradingTown(result.city);
+      setTradingAddressLine3(result.county);
+    },
+  });
+
+  const {
+    isLookingUp: isAutoLookingUpDelivery,
+    lookupError: deliveryLookupError,
+    setLookupError: setDeliveryLookupError,
+    handleBlur: handleDeliveryPostcodeBlur,
+  } = usePostcodeLookup({
+    postcode: deliveryPostcode,
+    disabled: sameDelivery,
+    onSuccess: (result) => {
+      setDeliveryPostcode(result.postcode);
+      setDeliveryTown(result.city);
+      setDeliveryAddressLine3(result.county);
+    },
+  });
+
+  const isSearchingTrading = isSearchingTradingDropdown || isAutoLookingUpTrading;
+  const isSearchingDelivery = isSearchingDeliveryDropdown || isAutoLookingUpDelivery;
 
   // Password fields
   const [registerPassword, setRegisterPassword] = useState('');
@@ -96,7 +127,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
     }
     setTradingLookupError(null);
     setTradingAddressOptions([]);
-    setIsSearchingTrading(true);
+    setIsSearchingTradingDropdown(true);
     try {
       const result = await findUkAddresses(pc);
       if (!result.success) {
@@ -107,13 +138,13 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
           setTradingAddressOptions(result.addresses);
         } else {
           if (result.city) setTradingTown(result.city);
-          if (result.county && !tradingAddressLine3) setTradingAddressLine3(result.county);
+          if (result.county) setTradingAddressLine3(result.county);
         }
       }
     } catch {
       setTradingLookupError('Invalid postcode. Please check and try again.');
     } finally {
-      setIsSearchingTrading(false);
+      setIsSearchingTradingDropdown(false);
     }
   };
 
@@ -125,7 +156,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
     }
     setDeliveryLookupError(null);
     setDeliveryAddressOptions([]);
-    setIsSearchingDelivery(true);
+    setIsSearchingDeliveryDropdown(true);
     try {
       const result = await findUkAddresses(pc);
       if (!result.success) {
@@ -136,13 +167,13 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
           setDeliveryAddressOptions(result.addresses);
         } else {
           if (result.city) setDeliveryTown(result.city);
-          if (result.county && !deliveryAddressLine3) setDeliveryAddressLine3(result.county);
+          if (result.county) setDeliveryAddressLine3(result.county);
         }
       }
     } catch {
       setDeliveryLookupError('Invalid postcode. Please check and try again.');
     } finally {
-      setIsSearchingDelivery(false);
+      setIsSearchingDeliveryDropdown(false);
     }
   };
 
@@ -775,6 +806,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                         setTradingPostcode(e.target.value.toUpperCase());
                         setTradingLookupError(null);
                       }}
+                      onBlur={handleTradingPostcodeBlur}
                       onKeyDown={(e) => {
                         if (e.key === 'Enter') {
                           e.preventDefault();
@@ -1009,6 +1041,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                               setDeliveryPostcode(e.target.value.toUpperCase());
                               setDeliveryLookupError(null);
                             }}
+                            onBlur={handleDeliveryPostcodeBlur}
                             onKeyDown={(e) => {
                               if (e.key === 'Enter') {
                                 e.preventDefault();

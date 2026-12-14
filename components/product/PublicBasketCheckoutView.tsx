@@ -15,7 +15,7 @@ import { formatMoney } from '@/lib/money';
 import { LockIcon } from '@/components/ui/Icons';
 import { getDeliveryFee } from '@/lib/delivery';
 import { getStripePromise } from '@/lib/stripe-client';
-import { lookupPostcode } from '@/lib/lookupPostcode';
+import { usePostcodeLookup } from '@/lib/hooks/usePostcodeLookup';
 
 const ukPostcodeRegex = /^[A-Z]{1,2}\d[A-Z\d]? ?\d[A-Z]{2}$/i;
 
@@ -71,45 +71,29 @@ function CheckoutForm() {
   const [phone, setPhone] = useState('');
   const [billingSame, setBillingSame] = useState(true);
 
-  // Postcode lookup state
-  const [isSearchingPostcode, setIsSearchingPostcode] = useState(false);
-  const [lookupError, setLookupError] = useState<string | null>(null);
-
   // UI state
   const [isProcessing, setIsProcessing] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
+  const {
+    isLookingUp: isSearchingPostcode,
+    lookupError,
+    setLookupError,
+    handleBlur: handlePostcodeBlur,
+    triggerLookup: handlePostcodeLookup,
+  } = usePostcodeLookup({
+    postcode,
+    disabled: isProcessing,
+    onSuccess: (result) => {
+      setPostcode(result.postcode);
+      setCity(result.city);
+      setCounty(result.county);
+    },
+  });
+
   const deliveryFee = getDeliveryFee(subtotalPence);
   const totalPence = subtotalPence + deliveryFee;
   const subtotalFormatted = formatMoney(subtotalPence, { allowPenceOnly: true });
-
-  const handlePostcodeLookup = async () => {
-    const pc = postcode.trim();
-    if (!pc) {
-      setLookupError('Please enter a UK postcode.');
-      return;
-    }
-    setLookupError(null);
-    setIsSearchingPostcode(true);
-    try {
-      const result = await lookupPostcode(pc);
-      if (!result) {
-        setLookupError('Invalid postcode. Please check and try again.');
-      } else {
-        setPostcode(result.postcode);
-        if (result.city) {
-          setCity(result.city);
-        }
-        if (result.county) {
-          setCounty(result.county);
-        }
-      }
-    } catch {
-      setLookupError('Invalid postcode. Please check and try again.');
-    } finally {
-      setIsSearchingPostcode(false);
-    }
-  };
 
   const handlePay = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -528,6 +512,7 @@ function CheckoutForm() {
                       setPostcode(e.target.value.toUpperCase());
                       setLookupError(null);
                     }}
+                    onBlur={handlePostcodeBlur}
                     onKeyDown={(e) => {
                       if (e.key === 'Enter') {
                         e.preventDefault();

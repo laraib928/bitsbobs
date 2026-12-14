@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { RetailerAccountProfile } from '@/lib/data/trade-account';
 import { updateAccountAddressesAction } from '@/lib/actions/trade-account';
+import { usePostcodeLookup } from '@/lib/hooks/usePostcodeLookup';
 
 interface RetailerAddressesViewProps {
   profile: RetailerAccountProfile | null;
@@ -39,6 +40,36 @@ export function RetailerAddressesView({ profile }: RetailerAddressesViewProps) {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [success, setSuccess] = useState(false);
+
+  const {
+    isLookingUp: isLookingUpTrading,
+    lookupError: tradingLookupError,
+    setLookupError: setTradingLookupError,
+    handleBlur: handleTradingPostcodeBlur,
+    triggerLookup: handleTradingLookup,
+  } = usePostcodeLookup({
+    postcode: tradingPostcode,
+    disabled: isLoading,
+    onSuccess: (result) => {
+      setTradingPostcode(result.postcode);
+      if (result.city) setTradingTown(result.city);
+    },
+  });
+
+  const {
+    isLookingUp: isLookingUpDelivery,
+    lookupError: deliveryLookupError,
+    setLookupError: setDeliveryLookupError,
+    handleBlur: handleDeliveryPostcodeBlur,
+    triggerLookup: handleDeliveryLookup,
+  } = usePostcodeLookup({
+    postcode: deliveryPostcode,
+    disabled: isLoading || sameDelivery,
+    onSuccess: (result) => {
+      setDeliveryPostcode(result.postcode);
+      if (result.city) setDeliveryTown(result.city);
+    },
+  });
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -138,17 +169,48 @@ export function RetailerAddressesView({ profile }: RetailerAddressesViewProps) {
                 />
               </label>
 
-              <label className="flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                Postcode
-                <input
-                  type="text"
-                  required
-                  value={tradingPostcode}
-                  onChange={(e) => setTradingPostcode(e.target.value)}
-                  placeholder="M8 8EP"
-                  className="h-12 border border-field-border rounded-xl px-3.5 text-[15px] bg-white outline-none focus:border-brand-navy"
-                />
-              </label>
+              <div className="flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                <div className="flex items-center justify-between gap-2 flex-wrap">
+                  <label htmlFor="account-trading-postcode">Postcode</label>
+                  <span className="text-[12px] font-normal text-muted">
+                    Enter your postcode to auto-fill town/city
+                  </span>
+                </div>
+                <div className="flex gap-2">
+                  <input
+                    id="account-trading-postcode"
+                    type="text"
+                    required
+                    value={tradingPostcode}
+                    onChange={(e) => {
+                      setTradingPostcode(e.target.value.toUpperCase());
+                      setTradingLookupError(null);
+                    }}
+                    onBlur={handleTradingPostcodeBlur}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') {
+                        e.preventDefault();
+                        handleTradingLookup();
+                      }
+                    }}
+                    placeholder="M8 8EP"
+                    className="flex-1 h-12 border border-field-border rounded-xl px-3.5 text-[15px] bg-white outline-none focus:border-brand-navy uppercase placeholder:normal-case"
+                  />
+                  <button
+                    type="button"
+                    onClick={handleTradingLookup}
+                    disabled={isLoading || isLookingUpTrading || !tradingPostcode.trim()}
+                    className="h-12 px-4 rounded-xl bg-brand-navy hover:bg-[#231b64] text-white font-bold text-[14px] cursor-pointer transition-colors disabled:opacity-50 whitespace-nowrap"
+                  >
+                    {isLookingUpTrading ? 'Finding...' : 'Find'}
+                  </button>
+                </div>
+                {tradingLookupError && (
+                  <p className="m-0 text-[12px] font-normal text-amber-800">
+                    {tradingLookupError}
+                  </p>
+                )}
+              </div>
             </div>
           </div>
 
@@ -205,17 +267,48 @@ export function RetailerAddressesView({ profile }: RetailerAddressesViewProps) {
                     />
                   </label>
 
-                  <label className="flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                    Delivery Postcode
-                    <input
-                      type="text"
-                      required={!sameDelivery}
-                      value={deliveryPostcode}
-                      onChange={(e) => setDeliveryPostcode(e.target.value)}
-                      placeholder="Postcode"
-                      className="h-12 border border-field-border rounded-xl px-3.5 text-[15px] bg-white outline-none focus:border-brand-navy"
-                    />
-                  </label>
+                  <div className="flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                    <div className="flex items-center justify-between gap-2 flex-wrap">
+                      <label htmlFor="account-delivery-postcode">Delivery Postcode</label>
+                      <span className="text-[12px] font-normal text-muted">
+                        Auto-fills town/city
+                      </span>
+                    </div>
+                    <div className="flex gap-2">
+                      <input
+                        id="account-delivery-postcode"
+                        type="text"
+                        required={!sameDelivery}
+                        value={deliveryPostcode}
+                        onChange={(e) => {
+                          setDeliveryPostcode(e.target.value.toUpperCase());
+                          setDeliveryLookupError(null);
+                        }}
+                        onBlur={handleDeliveryPostcodeBlur}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter') {
+                            e.preventDefault();
+                            handleDeliveryLookup();
+                          }
+                        }}
+                        placeholder="Postcode"
+                        className="flex-1 h-12 border border-field-border rounded-xl px-3.5 text-[15px] bg-white outline-none focus:border-brand-navy uppercase placeholder:normal-case"
+                      />
+                      <button
+                        type="button"
+                        onClick={handleDeliveryLookup}
+                        disabled={isLoading || isLookingUpDelivery || !deliveryPostcode.trim()}
+                        className="h-12 px-4 rounded-xl bg-brand-navy hover:bg-[#231b64] text-white font-bold text-[14px] cursor-pointer transition-colors disabled:opacity-50 whitespace-nowrap"
+                      >
+                        {isLookingUpDelivery ? 'Finding...' : 'Find'}
+                      </button>
+                    </div>
+                    {deliveryLookupError && (
+                      <p className="m-0 text-[12px] font-normal text-amber-800">
+                        {deliveryLookupError}
+                      </p>
+                    )}
+                  </div>
                 </div>
               </div>
             )}

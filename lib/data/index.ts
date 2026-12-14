@@ -58,7 +58,7 @@ function mapDbProduct(p: any): Product {
     shortLine: p.short_line || p.name,
     description: p.description || '',
     features: p.features || [],
-    images: images.length > 0 ? images : ['/images/false-nails.jpg'],
+    images,
     retailPricePence: p.retail_price_pence,
     wholesalePackPricePence: tradePrice?.wholesale_pack_price_pence || 332,
     offerPricePence: p.offer_price_pence || undefined,
@@ -138,7 +138,11 @@ export async function getProducts(options?: {
   return list;
 }
 
-export async function getProduct(slug: string): Promise<Product | undefined> {
+export async function getProduct(
+  slug: string,
+  options?: { includeInactive?: boolean }
+): Promise<Product | undefined> {
+  noStore();
   const supabase = getSupabase();
   if (supabase) {
     try {
@@ -156,6 +160,10 @@ export async function getProduct(slug: string): Promise<Product | undefined> {
           product_videos (*)
         `);
 
+      if (!options?.includeInactive) {
+        query = query.eq('is_active', true);
+      }
+
       if (isUuid) {
         query = query.or(`id.eq.${slug},slug.eq.${slug}`);
       } else {
@@ -165,6 +173,9 @@ export async function getProduct(slug: string): Promise<Product | undefined> {
       const { data: dbProd, error } = await query.maybeSingle();
       if (!error && dbProd) {
         return mapDbProduct(dbProd);
+      }
+      if (!error && !dbProd) {
+        return undefined;
       }
     } catch (e) {
       console.warn('Could not fetch product from Supabase:', e);
