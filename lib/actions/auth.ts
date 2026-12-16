@@ -3,6 +3,7 @@
 import { redirect } from 'next/navigation';
 import { headers } from 'next/headers';
 import { createClient } from '@/lib/supabase/server';
+import { sendAdminTradeRegistrationNotification } from '@/lib/email/sendAdminTradeRegistration';
 import {
   tradeSignUpSchema,
   tradeSignInSchema,
@@ -73,7 +74,7 @@ export async function tradeSignUpAction(input: TradeSignUpInput): Promise<AuthAc
     .filter(Boolean)
     .join('\n');
 
-  const { error } = await supabase.auth.signUp({
+  const { data: authData, error } = await supabase.auth.signUp({
     email: data.email,
     password: data.password,
     options: {
@@ -97,6 +98,30 @@ export async function tradeSignUpAction(input: TradeSignUpInput): Promise<AuthAc
       return { error: 'An account with this email address already exists. Please log in.' };
     }
     return { error: error.message };
+  }
+
+  // Send admin notification with signed Approve/Reject links (never fails registration)
+  if (authData.user?.id) {
+    try {
+      await sendAdminTradeRegistrationNotification({
+        profileId: authData.user.id,
+        businessName: data.businessName,
+        contactName: data.contactName,
+        email: data.email,
+        telephone: data.telephone,
+        businessType: data.businessType,
+        tradingAddress: tradingAddressJson.address,
+        deliveryAddress: data.sameDelivery
+          ? 'Same as trading address'
+          : deliveryAddressJson?.address || '',
+        symbolGroup: data.symbolGroup || undefined,
+        vatNumber: data.vatNumber || undefined,
+        companyNumber: data.companyNumber || undefined,
+        notes: fullNotes || undefined,
+      });
+    } catch (emailErr) {
+      console.error('[Auth] Failed to send admin trade registration email:', emailErr);
+    }
   }
 
   return { success: true };

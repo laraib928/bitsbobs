@@ -81,14 +81,31 @@ export function Header({ variant = 'public', tradeProfile, categories }: HeaderP
   return (
     <>
       <header className="bg-white border-b border-line sticky top-0 z-40">
-        {/* Mobile Header (below 768px / md): Option B layout */}
-        <div className="md:hidden px-3 sm:px-4 py-2.5 flex flex-col gap-2">
-          {/* Row 1: Logo centred on its own row */}
-          <div className="flex justify-center items-center py-1">
+        {/* Mobile Header (below 768px / md): Curved navy top + full-width search + full-width Trade Login pill */}
+        <div className="md:hidden flex flex-col bg-white">
+          {/* Row 1: Curved navy left with logo + white right with basket & square navy menu button */}
+          <div className="relative w-full h-[64px] bg-white flex items-center justify-between overflow-hidden">
+            {/* Curved navy backdrop */}
+            <div className="absolute inset-0 pointer-events-none flex" aria-hidden="true">
+              <div className="bg-[#14112E] h-full w-[44%] min-w-[144px]" />
+              <svg
+                viewBox="0 0 120 64"
+                preserveAspectRatio="none"
+                className="h-full w-14 sm:w-16 -ml-px text-[#14112E] shrink-0"
+              >
+                <path
+                  d="M0,0 L120,0 L120,8 C74,8 60,64 10,64 L0,64 Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <div className="flex-1 h-2 bg-[#14112E]" />
+            </div>
+
+            {/* Logo */}
             <Link
               href="/"
               aria-label="Bits N Bobs home"
-              className="inline-block"
+              className="relative z-10 pl-3 py-2 inline-flex items-center shrink-0"
             >
               <Image
                 src="/images/logo.png"
@@ -96,123 +113,101 @@ export function Header({ variant = 'public', tradeProfile, categories }: HeaderP
                 width={160}
                 height={48}
                 priority
-                className="h-10 w-auto block"
+                className="h-9 xs:h-10 w-auto block"
               />
             </Link>
+
+            {/* Right controls: Basket with live count + Square navy menu button */}
+            <div className="relative z-10 pr-2.5 pt-2 flex items-center gap-1 shrink-0">
+              <Link
+                href={isTrade ? '/trade/checkout' : '/basket'}
+                aria-label={
+                  isTrade
+                    ? `Basket, ${totalPacks} packs`
+                    : `Basket, ${publicItemCount} items`
+                }
+                className="relative w-11 h-11 min-w-[44px] min-h-[44px] flex items-center justify-center text-[#14112E] hover:opacity-80 transition-opacity overflow-visible"
+              >
+                <BasketIcon size={23} />
+                {(isTrade ? totalPacks : publicItemCount) > 0 && (
+                  <span className="absolute top-0.5 right-0.5 min-w-[19px] h-[19px] px-1 rounded-full bg-[#E30512] text-white text-[11px] font-extrabold flex items-center justify-center leading-none shadow-xs">
+                    {isTrade ? totalPacks : publicItemCount}
+                  </span>
+                )}
+              </Link>
+
+              <button
+                ref={menuButtonRef}
+                type="button"
+                onClick={() => setIsMenuOpen(true)}
+                aria-label="Open menu"
+                aria-expanded={isMenuOpen}
+                className="w-11 h-11 min-w-[44px] min-h-[44px] rounded-[10px] bg-[#14112E] hover:bg-[#1D1650] text-white flex items-center justify-center border-0 cursor-pointer transition-colors shadow-xs"
+              >
+                <MenuIcon size={22} className="text-white" />
+              </button>
+            </div>
           </div>
 
-          {/* Row 2: 4 equal buttons across full width */}
-          <div className="grid grid-cols-4 gap-2 w-full">
-            {/* 1. Search (light grey, opens search) */}
-            <button
-              type="button"
-              onClick={() => setIsMobileSearchOpen((prev) => !prev)}
-              aria-label={isMobileSearchOpen ? 'Close search' : 'Open search'}
-              aria-expanded={isMobileSearchOpen}
-              className="h-[58px] rounded-[14px] bg-[#F1F2F6] hover:bg-[#E5E7EB] text-ink flex flex-col items-center justify-center gap-1 border-0 cursor-pointer transition-colors active:scale-95"
+          {/* Row 2 & 3: Full-width search bar + Full-width Trade Login pill */}
+          <div className="px-3 pt-1.5 pb-3 flex flex-col gap-2.5 bg-white">
+            <form
+              onSubmit={handleSearch}
+              className="w-full flex items-center gap-2.5 bg-white border border-[#D5D8E2] rounded-full h-11 px-4 focus-within:border-[#1D1650] transition-colors"
             >
-              <SearchIcon size={20} className="text-ink" />
-              <span className="text-[12px] font-bold leading-tight text-ink">Search</span>
-            </button>
+              <SearchIcon size={18} className="text-[#14112E] flex-none" />
+              <label
+                htmlFor={isTrade ? 'mobile-trade-search' : 'mobile-public-search'}
+                className="sr-only"
+              >
+                Search products
+              </label>
+              <input
+                id={isTrade ? 'mobile-trade-search' : 'mobile-public-search'}
+                type="search"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={
+                  isTrade
+                    ? 'Search over 300 products or code...'
+                    : 'Search over 300 products...'
+                }
+                className="flex-1 border-0 bg-transparent font-sans text-[15px] text-ink placeholder:text-[#6B7280] outline-none min-w-0"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  aria-label="Clear search"
+                  className="text-muted hover:text-ink text-sm p-1 cursor-pointer border-0 bg-transparent"
+                >
+                  ✕
+                </button>
+              )}
+            </form>
 
-            {/* 2. Trade login (navy #312682) */}
             {isTrade ? (
               <Link
                 href="/trade/account"
                 aria-label="Trade account"
-                className="h-[58px] rounded-[14px] bg-[#312682] hover:bg-[#251c68] text-white no-underline flex flex-col items-center justify-center gap-1 transition-colors active:scale-95"
+                className="w-full h-11 min-h-[44px] rounded-full bg-[#1D1650] hover:bg-[#14112E] text-white no-underline font-bold text-[15px] flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
-                <span className="w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center font-bold text-[11px]">
+                <span className="w-6 h-6 rounded-full bg-white/20 text-white flex items-center justify-center font-bold text-[11px]">
                   {initials}
                 </span>
-                <span className="text-[12px] font-bold leading-tight text-white">Account</span>
+                <span className="truncate max-w-[220px]">Trade Account · {businessName}</span>
               </Link>
             ) : (
               <Link
                 href="/trade?tab=login"
-                aria-label="Trade login"
-                className="h-[58px] rounded-[14px] bg-[#312682] hover:bg-[#251c68] text-white no-underline flex flex-col items-center justify-center gap-1 transition-colors active:scale-95"
+                aria-label="Trade Login"
+                className="w-full h-11 min-h-[44px] rounded-full bg-[#1D1650] hover:bg-[#14112E] text-white no-underline font-bold text-[15px] flex items-center justify-center gap-2 transition-colors shadow-xs"
               >
-                <LockIcon size={18} className="text-white" />
-                <span className="text-[12px] font-bold leading-tight text-white">Trade login</span>
+                <LockIcon size={17} className="text-white" />
+                <span>Trade Login</span>
               </Link>
             )}
-
-            {/* 3. Basket (light grey, red count badge) */}
-            <Link
-              href={isTrade ? '/trade/checkout' : '/basket'}
-              aria-label={
-                isTrade
-                  ? `Basket, ${totalPacks} packs`
-                  : `Basket, ${publicItemCount} items`
-              }
-              className="relative h-[58px] rounded-[14px] bg-[#F1F2F6] hover:bg-[#E5E7EB] text-ink no-underline flex flex-col items-center justify-center gap-1 transition-colors active:scale-95"
-            >
-              <BasketIcon size={20} className="text-ink" />
-              {(isTrade ? totalPacks : publicItemCount) > 0 && (
-                <span className="absolute top-1.5 right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-[#E30512] text-white text-[11px] font-extrabold flex items-center justify-center leading-none">
-                  {isTrade ? totalPacks : publicItemCount}
-                </span>
-              )}
-              <span className="text-[12px] font-bold leading-tight text-ink">Basket</span>
-            </Link>
-
-            {/* 4. Menu (red #E30512) */}
-            <button
-              ref={menuButtonRef}
-              type="button"
-              onClick={() => setIsMenuOpen(true)}
-              aria-label="Open menu"
-              aria-expanded={isMenuOpen}
-              className="h-[58px] rounded-[14px] bg-[#E30512] hover:bg-[#c9000b] text-white flex flex-col items-center justify-center gap-1 border-0 cursor-pointer transition-colors active:scale-95"
-            >
-              <MenuIcon size={20} className="text-white" />
-              <span className="text-[12px] font-bold leading-tight text-white">Menu</span>
-            </button>
           </div>
-
-          {/* Expandable Mobile Search input */}
-          {isMobileSearchOpen && (
-            <div className="w-full pt-1">
-              <form
-                onSubmit={handleSearch}
-                className={`w-full flex items-center gap-2.5 bg-[#F1F2F6] border border-line ${
-                  isTrade ? 'rounded-[10px] h-11 px-3.5' : 'rounded-full h-11 px-4'
-                }`}
-              >
-                <SearchIcon size={20} className="text-muted flex-none" />
-                <label
-                  htmlFor={isTrade ? 'mobile-trade-search' : 'mobile-public-search'}
-                  className="sr-only"
-                >
-                  Search products
-                </label>
-                <input
-                  id={isTrade ? 'mobile-trade-search' : 'mobile-public-search'}
-                  type="search"
-                  autoFocus
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder={
-                    isTrade
-                      ? 'Search over 300 products or type a product code'
-                      : 'Search over 300 products…'
-                  }
-                  className="flex-1 border-0 bg-transparent font-sans text-[15px] text-ink outline-none min-w-0"
-                />
-                {searchQuery && (
-                  <button
-                    type="button"
-                    onClick={() => setSearchQuery('')}
-                    aria-label="Clear search"
-                    className="text-muted hover:text-ink text-sm p-1 cursor-pointer"
-                  >
-                    ✕
-                  </button>
-                )}
-              </form>
-            </div>
-          )}
         </div>
 
         {/* Desktop / Tablet Header (768px / md and up): Unchanged */}
@@ -236,9 +231,8 @@ export function Header({ variant = 'public', tradeProfile, categories }: HeaderP
           {/* Desktop Search Form */}
           <form
             onSubmit={handleSearch}
-            className={`flex flex-1 basis-[320px] items-center gap-2.5 bg-surface border border-line ${
-              isTrade ? 'rounded-[10px] h-12 px-3.5' : 'rounded-full h-[50px] px-[18px]'
-            }`}
+            className={`flex flex-1 basis-[320px] items-center gap-2.5 bg-surface border border-line ${isTrade ? 'rounded-[10px] h-12 px-3.5' : 'rounded-full h-[50px] px-[18px]'
+              }`}
           >
             <SearchIcon size={20} className="text-muted flex-none" />
             <label htmlFor={isTrade ? 'trade-search' : 'public-search'} className="sr-only">
@@ -283,9 +277,8 @@ export function Header({ variant = 'public', tradeProfile, categories }: HeaderP
                       </span>
                     </div>
                     <svg
-                      className={`w-4 h-4 text-muted transition-transform duration-200 hidden sm:block ${
-                        isAccountOpen ? 'rotate-180' : ''
-                      }`}
+                      className={`w-4 h-4 text-muted transition-transform duration-200 hidden sm:block ${isAccountOpen ? 'rotate-180' : ''
+                        }`}
                       fill="none"
                       stroke="currentColor"
                       viewBox="0 0 24 24"

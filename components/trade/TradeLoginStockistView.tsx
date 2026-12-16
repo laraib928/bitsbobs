@@ -319,147 +319,156 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
   };
 
   return (
-    <div className="font-sans text-ink w-full flex flex-col lg:flex-row min-h-screen">
-      {/* Left: Brand panel (solid navy #1D1650, stretches full height to footer, 45% width on desktop) */}
-      <aside className="w-full lg:w-[45%] flex-none bg-[#1D1650] text-white p-6 sm:p-10 lg:p-12 box-border flex flex-col gap-6 self-stretch">
-        {/* 1. Logo */}
-        <Link href="/" aria-label="Bits N Bobs home" className="self-start">
-          <Image
-            src="/images/logo.png"
-            alt="Bits 'N' Bobs"
-            width={170}
-            height={52}
-            className="h-10 sm:h-[52px] w-auto block"
-            priority
-          />
-        </Link>
+    <div className="bg-[#F4F5FA] min-h-screen py-3 sm:py-6 lg:py-10 px-2.5 sm:px-6 lg:px-8 font-sans text-ink">
+      <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-[42%_58%] gap-4 sm:gap-5 lg:gap-6 items-stretch">
+        {/* Left: Brand panel (navy #1D1650, rounded card matching reference) */}
+        <aside className="bg-[#1D1650] text-white rounded-[18px] sm:rounded-[22px] p-5 sm:p-7 lg:p-10 flex flex-col gap-4 sm:gap-5 shadow-md relative overflow-hidden">
+          {/* 1. Logo (desktop) */}
+          <Link href="/" aria-label="Bits N Bobs home" className="hidden lg:inline-block self-start">
+            <Image
+              src="/images/logo.png"
+              alt="Bits 'N' Bobs"
+              width={160}
+              height={48}
+              className="h-11 w-auto block"
+              priority
+            />
+          </Link>
 
-        {/* 2. Heading "For retailers and wholesale" (44px) */}
-        <h1 className="m-0 text-[32px] sm:text-[44px] leading-[1.08] font-extrabold font-stretch-112 text-white">
-          For retailers and wholesale
-        </h1>
+          {/* 2. Heading "For retailers and wholesale" with yellow highlight */}
+          <h1 className="m-0 text-[28px] sm:text-[36px] lg:text-[42px] leading-[1.06] font-extrabold font-stretch-112 text-white tracking-[-0.01em]">
+            For retailers{' '}
+            <span className="block text-brand-yellow">and wholesale</span>
+          </h1>
 
-        {/* 3. Paragraph 18px pure white, line-height 1.6 */}
-        <p className="m-0 text-[18px] leading-[1.6] text-white">
-          For convenience stores, corner shops, CTNs, post offices and
-          independent retailers. Apply once, we approve your account, then you
-          see trade prices.
-        </p>
+          {/* 3. Subtext */}
+          <p className="m-0 text-[14px] sm:text-[16px] leading-[1.5] text-white/90">
+            For convenience stores, corner shops, CTNs, post offices and
+            independent retailers.
+          </p>
 
-        {/* 4. The 3 tick points: 17px white, line-height 1.6, bigger yellow ticks (28px) */}
-        <ul className="m-0 p-0 list-none flex flex-col gap-3.5">
-          <li className="flex gap-3.5 items-center text-[17px] text-white leading-[1.6]">
-            <span
-              aria-hidden="true"
-              className="w-[28px] h-[28px] min-w-[28px] rounded-full bg-brand-yellow text-ink flex items-center justify-center font-black text-[15px] flex-none shadow-sm"
-            >
-              ✓
-            </span>
-            <span>Trade prices</span>
-          </li>
-          <li className="flex gap-3.5 items-center text-[17px] text-white leading-[1.6]">
-            <span
-              aria-hidden="true"
-              className="w-[28px] h-[28px] min-w-[28px] rounded-full bg-brand-yellow text-ink flex items-center justify-center font-black text-[15px] flex-none shadow-sm"
-            >
-              ✓
-            </span>
-            <span>All products sold in trade packs of 6</span>
-          </li>
-          <li className="flex gap-3.5 items-center text-[17px] text-white leading-[1.6]">
-            <span
-              aria-hidden="true"
-              className="w-[28px] h-[28px] min-w-[28px] rounded-full bg-brand-yellow text-ink flex items-center justify-center font-black text-[15px] flex-none shadow-sm"
-            >
-              ✓
-            </span>
-            <span>Free delivery on orders of £150 or more</span>
-          </li>
-        </ul>
+          {/* 4. 3 yellow tick points */}
+          <ul className="m-0 p-0 list-none flex flex-col gap-2.5 sm:gap-3">
+            <li className="flex gap-2.5 sm:gap-3 items-center text-[14px] sm:text-[16px] text-white leading-snug font-semibold">
+              <span
+                aria-hidden="true"
+                className="w-6 h-6 min-w-[24px] rounded-full bg-brand-yellow text-ink flex items-center justify-center font-black text-[13px] flex-none"
+              >
+                ✓
+              </span>
+              <span>Trade prices</span>
+            </li>
+            <li className="flex gap-2.5 sm:gap-3 items-center text-[14px] sm:text-[16px] text-white leading-snug font-semibold">
+              <span
+                aria-hidden="true"
+                className="w-6 h-6 min-w-[24px] rounded-full bg-brand-yellow text-ink flex items-center justify-center font-black text-[13px] flex-none"
+              >
+                ✓
+              </span>
+              <span>All products sold in trade packs of 6</span>
+            </li>
+            <li className="flex gap-2.5 sm:gap-3 items-center text-[14px] sm:text-[16px] text-white leading-snug font-semibold">
+              <span
+                aria-hidden="true"
+                className="w-6 h-6 min-w-[24px] rounded-full bg-brand-yellow text-ink flex items-center justify-center font-black text-[13px] flex-none"
+              >
+                ✓
+              </span>
+              <span>Free delivery on orders of £150 or more</span>
+            </li>
+          </ul>
 
-        {/* 5. Stand photo (full aspect ratio 1217/1292, not cropped, 100% width of panel, rounded) */}
-        <figure className="m-0 w-full rounded-[20px] overflow-hidden leading-none shadow-2xl bg-white/5 border border-white/10">
-          <Image
-            src="/images/stand.jpg"
-            alt="A Bits N Bobs display stand full of hanging packs in a shop"
-            width={1217}
-            height={1292}
-            sizes="(max-width: 1024px) 100vw, 560px"
-            style={{
-              width: '100%',
-              height: 'auto',
-              aspectRatio: '1217 / 1292',
-            }}
-            className="block w-full h-auto object-contain rounded-[20px]"
-            priority
-          />
-        </figure>
-
-        {/* 6. The 3 short steps: 17px white, line-height 1.6 */}
-        <ol className="m-0 p-0 list-none flex flex-col gap-3">
-          <li className="flex items-center gap-3.5 text-[17px] text-white leading-[1.6]">
-            <span className="text-[20px] font-extrabold text-brand-yellow font-stretch-112 flex-none w-7">
-              01
-            </span>
-            <span className="font-bold">Become a stockist</span>
-          </li>
-          <li className="flex items-center gap-3.5 text-[17px] text-white leading-[1.6]">
-            <span className="text-[20px] font-extrabold text-brand-yellow font-stretch-112 flex-none w-7">
-              02
-            </span>
-            <span className="font-bold">Order a fully stocked stand</span>
-          </li>
-          <li className="flex items-center gap-3.5 text-[17px] text-white leading-[1.6]">
-            <span className="text-[20px] font-extrabold text-brand-yellow font-stretch-112 flex-none w-7">
-              03
-            </span>
-            <span className="font-bold">Reorder packs of 6</span>
-          </li>
-        </ol>
-      </aside>
-
-      {/* Right: Tabbed Forms (55% width on desktop, centred form with max-width 560px) */}
-      <main className="w-full lg:w-[55%] flex-1 p-6 sm:p-10 lg:p-14 box-border flex justify-center items-start bg-white min-w-0">
-        <div className="w-full max-w-[560px] flex flex-col gap-7">
-          {/* Tab buttons */}
-          <div
-            role="tablist"
-            aria-label="Account"
-            className="grid grid-cols-2 bg-surface rounded-xl p-1"
-          >
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'login'}
-              onClick={() => {
-                setActiveTab('login');
-                setShowForgot(false);
+          {/* 5. Stand photo */}
+          <figure className="m-0 w-full rounded-[14px] sm:rounded-[16px] overflow-hidden leading-none shadow-xl bg-white/5 border border-white/10">
+            <Image
+              src="/images/stand.jpg"
+              alt="A Bits N Bobs display stand full of hanging packs in a shop"
+              width={1217}
+              height={1292}
+              sizes="(max-width: 1024px) 100vw, 480px"
+              style={{
+                width: '100%',
+                height: 'auto',
+                aspectRatio: '1217 / 1292',
               }}
-              className={`h-[46px] border-0 rounded-[10px] font-sans font-bold text-[16px] cursor-pointer transition-all ${
-                activeTab === 'login'
-                  ? 'bg-white text-navy-deep shadow-sm'
-                  : 'bg-transparent text-muted hover:text-ink'
-              }`}
+              className="block w-full h-auto object-cover rounded-[14px] sm:rounded-[16px]"
+              priority
+            />
+          </figure>
+
+          {/* 6. 3 numbered steps */}
+          <ol className="m-0 p-0 list-none flex flex-col gap-2 sm:gap-2.5 pt-0.5">
+            <li className="flex items-center gap-2.5 sm:gap-3 text-[14px] sm:text-[16px] text-white leading-snug">
+              <span className="w-6 h-6 rounded-full bg-brand-yellow text-ink text-[12px] font-extrabold flex items-center justify-center flex-none">
+                01
+              </span>
+              <span className="font-bold">Become a stockist</span>
+            </li>
+            <li className="flex items-center gap-2.5 sm:gap-3 text-[14px] sm:text-[16px] text-white leading-snug">
+              <span className="w-6 h-6 rounded-full bg-brand-yellow text-ink text-[12px] font-extrabold flex items-center justify-center flex-none">
+                02
+              </span>
+              <span className="font-bold">Order a fully stocked stand</span>
+            </li>
+            <li className="flex items-center gap-2.5 sm:gap-3 text-[14px] sm:text-[16px] text-white leading-snug">
+              <span className="w-6 h-6 rounded-full bg-brand-yellow text-ink text-[12px] font-extrabold flex items-center justify-center flex-none">
+                03
+              </span>
+              <span className="font-bold">Reorder packs of 6</span>
+            </li>
+          </ol>
+        </aside>
+
+        {/* Right: White Rounded Form Card */}
+        <main className="bg-white rounded-[18px] sm:rounded-[22px] border border-line/80 shadow-sm p-4 sm:p-7 lg:p-10 flex flex-col justify-between min-w-0">
+          <div className="w-full flex flex-col gap-5 sm:gap-6">
+            {/* Segmented Tab Switcher (solid navy active pill matching reference) */}
+            <div
+              role="tablist"
+              aria-label="Account"
+              className="grid grid-cols-2 bg-[#F3F4F8] rounded-xl p-1 border border-line/60 max-w-[460px] mx-auto w-full"
             >
-              Trade login
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'register'}
-              onClick={() => {
-                setActiveTab('register');
-                setShowForgot(false);
-              }}
-              className={`h-[46px] border-0 rounded-[10px] font-sans font-bold text-[16px] cursor-pointer transition-all ${
-                activeTab === 'register'
-                  ? 'bg-white text-navy-deep shadow-sm'
-                  : 'bg-transparent text-muted hover:text-ink'
-              }`}
-            >
-              Become a stockist
-            </button>
-          </div>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === 'login'}
+                onClick={() => {
+                  setActiveTab('login');
+                  setShowForgot(false);
+                }}
+                className={`h-11 px-2 border-0 rounded-[9px] font-sans font-bold text-[12px] sm:text-[15px] cursor-pointer transition-all flex items-center justify-center gap-1.5 whitespace-nowrap ${
+                  activeTab === 'login'
+                    ? 'bg-[#1D1650] text-white shadow-sm'
+                    : 'bg-transparent text-ink hover:text-navy-deep'
+                }`}
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" className="shrink-0" aria-hidden="true">
+                  <rect x="4" y="10" width="16" height="11" rx="2" />
+                  <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+                </svg>
+                <span>Trade Login</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === 'register'}
+                onClick={() => {
+                  setActiveTab('register');
+                  setShowForgot(false);
+                }}
+                className={`h-11 px-2 border-0 rounded-[9px] font-sans font-bold text-[12px] sm:text-[15px] cursor-pointer transition-all flex items-center justify-center gap-1.5 whitespace-nowrap ${
+                  activeTab === 'register'
+                    ? 'bg-[#1D1650] text-white shadow-sm'
+                    : 'bg-transparent text-ink hover:text-navy-deep'
+                }`}
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" className="shrink-0" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+                <span>Become a Stockist</span>
+              </button>
+            </div>
 
           {showForgot ? (
             /* Forgot Password Sub-View */
@@ -665,11 +674,11 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
           ) : (
             /* Become a Stockist Tab */
             <>
-              <div>
-                <h2 className="m-0 text-[32px] font-extrabold font-stretch-108 text-navy-deep">
+              <div className="text-center lg:text-left">
+                <h2 className="m-0 text-[24px] sm:text-[30px] lg:text-[32px] font-extrabold font-stretch-108 text-navy-deep leading-tight">
                   Tell us about your shop
                 </h2>
-                <p className="mt-2 mb-0 text-[16px] text-muted">
+                <p className="mt-1.5 mb-0 text-[14px] sm:text-[15px] text-muted">
                   We check every application and email you as soon as your account
                   is approved.
                 </p>
@@ -683,143 +692,194 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
 
               <form
                 onSubmit={handleRegister}
-                className="grid grid-cols-1 sm:grid-cols-2 gap-4"
+                className="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4"
               >
-                {/* 1. Store name */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                {/* 1. Store name (left) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
                   Store name
-                  <input
-                    type="text"
-                    required
-                    name="organization"
-                    autoComplete="organization"
-                    placeholder="Station Road Convenience"
-                    value={businessName}
-                    onChange={(e) => setBusinessName(e.target.value)}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
-                </label>
-
-                {/* 2. Full name */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                  Full name
-                  <input
-                    type="text"
-                    required
-                    name="name"
-                    autoComplete="name"
-                    placeholder="First and last name"
-                    value={contactName}
-                    onChange={(e) => setContactName(e.target.value)}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
-                </label>
-
-                {/* 3. Address line 1 */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                  Address line 1
-                  <input
-                    type="text"
-                    required
-                    name="address-line1"
-                    autoComplete="address-line1"
-                    placeholder="Building name, shop number, or street"
-                    value={tradingAddressLine1}
-                    onChange={(e) => {
-                      setTradingAddressLine1(e.target.value);
-                      if (tradingLookupError) setTradingLookupError(null);
-                    }}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
-                </label>
-
-                {/* 4. Address line 2 (optional) */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                  Address line 2 (optional)
-                  <input
-                    type="text"
-                    name="address-line2"
-                    autoComplete="address-line2"
-                    placeholder="Unit, suite, floor, etc."
-                    value={tradingAddressLine2}
-                    onChange={(e) => {
-                      setTradingAddressLine2(e.target.value);
-                      if (tradingLookupError) setTradingLookupError(null);
-                    }}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
-                </label>
-
-                {/* 5. Address line 3 (optional) */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                  Address line 3 (optional)
-                  <input
-                    type="text"
-                    name="address-line3"
-                    autoComplete="address-line3"
-                    placeholder="Area, district or estate"
-                    value={tradingAddressLine3}
-                    onChange={(e) => {
-                      setTradingAddressLine3(e.target.value);
-                      if (tradingLookupError) setTradingLookupError(null);
-                    }}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
-                </label>
-
-                {/* 6. Town or city */}
-                <label className="flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                  Town or city
-                  <input
-                    type="text"
-                    required
-                    name="address-level2"
-                    autoComplete="address-level2"
-                    placeholder="e.g. Manchester"
-                    value={tradingTown}
-                    onChange={(e) => {
-                      setTradingTown(e.target.value);
-                      if (tradingLookupError) setTradingLookupError(null);
-                    }}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
-                </label>
-
-                {/* 7. Postcode with Find postcode lookup */}
-                <div className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
-                  <div className="flex items-center justify-between gap-2 flex-wrap">
-                    <label htmlFor="trading-postcode">Postcode</label>
-                    <span className="text-[12px] font-normal text-muted">
-                      Enter your postcode to auto-fill city and county
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M3 9l2-5h14l2 5" />
+                        <path d="M3 9v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9" />
+                        <path d="M9 21V13h6v8" />
+                      </svg>
                     </span>
-                  </div>
-                  <div className="flex gap-2">
                     <input
-                      id="trading-postcode"
                       type="text"
-                      name="postal-code"
-                      autoComplete="postal-code"
                       required
-                      placeholder="e.g. M1 1AE"
-                      value={tradingPostcode}
-                      onChange={(e) => {
-                        setTradingPostcode(e.target.value.toUpperCase());
-                        setTradingLookupError(null);
-                      }}
-                      onBlur={handleTradingPostcodeBlur}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter') {
-                          e.preventDefault();
-                          handleTradingLookup();
-                        }
-                      }}
-                      className="flex-1 h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy uppercase placeholder:normal-case"
+                      name="organization"
+                      autoComplete="organization"
+                      placeholder="Station Road Convenience"
+                      value={businessName}
+                      onChange={(e) => setBusinessName(e.target.value)}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
                     />
+                  </div>
+                </label>
+
+                {/* 2. Full name (right) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
+                  Full name
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                      </svg>
+                    </span>
+                    <input
+                      type="text"
+                      required
+                      name="name"
+                      autoComplete="name"
+                      placeholder="First and last name"
+                      value={contactName}
+                      onChange={(e) => setContactName(e.target.value)}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
+                </label>
+
+                {/* 3. Address line 1 (left) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
+                  Address line 1
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <input
+                      type="text"
+                      required
+                      name="address-line1"
+                      autoComplete="address-line1"
+                      placeholder="Building name, shop number, or street"
+                      value={tradingAddressLine1}
+                      onChange={(e) => {
+                        setTradingAddressLine1(e.target.value);
+                        if (tradingLookupError) setTradingLookupError(null);
+                      }}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
+                </label>
+
+                {/* 4. Address line 2 (right) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
+                  Address line 2 (optional)
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M3 10.5L12 3l9 7.5V21H3V10.5z" />
+                      </svg>
+                    </span>
+                    <input
+                      type="text"
+                      name="address-line2"
+                      autoComplete="address-line2"
+                      placeholder="Unit, suite, floor, etc."
+                      value={tradingAddressLine2}
+                      onChange={(e) => {
+                        setTradingAddressLine2(e.target.value);
+                        if (tradingLookupError) setTradingLookupError(null);
+                      }}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
+                </label>
+
+                {/* 5. Address line 3 (left) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
+                  Address line 3 (optional)
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <rect x="4" y="4" width="16" height="16" rx="2" />
+                        <path d="M9 8h1M14 8h1M9 12h1M14 12h1M9 16h6" />
+                      </svg>
+                    </span>
+                    <input
+                      type="text"
+                      name="address-line3"
+                      autoComplete="address-line3"
+                      placeholder="Area, district or estate"
+                      value={tradingAddressLine3}
+                      onChange={(e) => {
+                        setTradingAddressLine3(e.target.value);
+                        if (tradingLookupError) setTradingLookupError(null);
+                      }}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
+                </label>
+
+                {/* 6. Town or city (right) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
+                  Town or city
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <input
+                      type="text"
+                      required
+                      name="address-level2"
+                      autoComplete="address-level2"
+                      placeholder="e.g. Manchester"
+                      value={tradingTown}
+                      onChange={(e) => {
+                        setTradingTown(e.target.value);
+                        if (tradingLookupError) setTradingLookupError(null);
+                      }}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
+                </label>
+
+                {/* 7. Postcode + Find address (left) */}
+                <div className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
+                  <label htmlFor="trading-postcode">Postcode</label>
+                  <div className="flex gap-2">
+                    <div className="relative flex-1 flex items-center min-w-0">
+                      <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                          <rect x="3" y="5" width="18" height="14" rx="2" />
+                          <path d="m3 7 9 6 9-6" />
+                        </svg>
+                      </span>
+                      <input
+                        id="trading-postcode"
+                        type="text"
+                        name="postal-code"
+                        autoComplete="postal-code"
+                        required
+                        placeholder="e.g. M1 1AE"
+                        value={tradingPostcode}
+                        onChange={(e) => {
+                          setTradingPostcode(e.target.value.toUpperCase());
+                          setTradingLookupError(null);
+                        }}
+                        onBlur={handleTradingPostcodeBlur}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter') {
+                            e.preventDefault();
+                            handleTradingLookup();
+                          }
+                        }}
+                        className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-2.5 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy uppercase placeholder:normal-case"
+                      />
+                    </div>
                     <button
                       type="button"
                       onClick={handleTradingLookup}
                       disabled={isSearchingTrading || !tradingPostcode.trim()}
-                      className="h-12 px-4 rounded-[10px] bg-brand-navy hover:bg-[#231b64] text-white font-sans font-bold text-[14px] cursor-pointer shadow-sm transition-colors disabled:opacity-50 whitespace-nowrap"
+                      className="h-11 px-3 sm:px-3.5 rounded-[10px] bg-brand-navy hover:bg-[#231b64] text-white font-sans font-bold text-[12px] sm:text-[13px] cursor-pointer shadow-sm transition-colors disabled:opacity-50 whitespace-nowrap shrink-0"
                     >
                       {isSearchingTrading ? 'Finding...' : 'Find address'}
                     </button>
@@ -872,43 +932,58 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                   </div>
                 )}
 
-                {/* 8. Email */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                {/* 8. Email (right of Postcode on desktop) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
                   Email
-                  <input
-                    type="email"
-                    required
-                    name="email"
-                    autoComplete="email"
-                    placeholder="you@yourshop.co.uk"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="m3 7 9 6 9-6" />
+                      </svg>
+                    </span>
+                    <input
+                      type="email"
+                      required
+                      name="email"
+                      autoComplete="email"
+                      placeholder="you@yourshop.co.uk"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
                 </label>
 
-                {/* 9. Phone */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                {/* 9. Phone (left) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
                   Phone
-                  <input
-                    type="tel"
-                    required
-                    name="tel"
-                    autoComplete="tel"
-                    placeholder="0161 123 4567"
-                    value={telephone}
-                    onChange={(e) => setTelephone(e.target.value)}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <input
+                      type="tel"
+                      required
+                      name="tel"
+                      autoComplete="tel"
+                      placeholder="0161 123 4567"
+                      value={telephone}
+                      onChange={(e) => setTelephone(e.target.value)}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
                 </label>
 
-                {/* 10. Business Type */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                {/* 10. Business Type (right) */}
+                <label className="flex flex-col gap-1.5 text-[13px] font-bold text-ink">
                   Type of retail business
                   <select
                     value={retailType}
                     onChange={(e) => setRetailType(e.target.value)}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
+                    className="w-full h-11 border border-field-border rounded-[10px] px-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
                   >
                     <option>Convenience store</option>
                     <option>Corner shop</option>
@@ -919,16 +994,24 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                   </select>
                 </label>
 
-                {/* 11. Symbol Group */}
-                <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
+                {/* 11. Symbol Group (full width) */}
+                <label className="col-span-full flex flex-col gap-1.5 text-[13px] font-bold text-ink">
                   Symbol group (optional)
-                  <input
-                    type="text"
-                    placeholder="Nisa, SPAR, Premier, Costcutter, independent..."
-                    value={symbolGroup}
-                    onChange={(e) => setSymbolGroup(e.target.value)}
-                    className="h-12 border border-field-border rounded-[10px] px-3.5 font-sans font-normal text-[16px] text-ink bg-white outline-none focus:border-brand-navy"
-                  />
+                  <div className="relative flex items-center">
+                    <span className="absolute left-3 text-muted pointer-events-none" aria-hidden="true">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                        <line x1="7" y1="7" x2="7.01" y2="7" />
+                      </svg>
+                    </span>
+                    <input
+                      type="text"
+                      placeholder="Nisa, SPAR, Premier, Costcutter, independent..."
+                      value={symbolGroup}
+                      onChange={(e) => setSymbolGroup(e.target.value)}
+                      className="w-full h-11 border border-field-border rounded-[10px] pl-9 pr-3 font-sans font-normal text-[14px] sm:text-[15px] text-ink bg-white outline-none focus:border-brand-navy"
+                    />
+                  </div>
                 </label>
 
                 {/* 12. Delivery Same as Trading Checkbox */}
@@ -949,7 +1032,7 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                       Delivery address
                     </span>
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4">
                       {/* Delivery Address line 1 */}
                       <label className="col-span-full flex flex-col gap-1.5 text-[14px] font-semibold text-ink">
                         Address line 1
@@ -1182,26 +1265,33 @@ export function TradeLoginStockistView({}: TradeLoginStockistViewProps = {}) {
                   I would like a rep to visit about a display stand
                 </label>
 
-                {/* Submit button */}
+                {/* Submit button (red pill with paper-plane icon matching reference) */}
                 <button
                   type="submit"
                   disabled={isRegistering}
-                  className="col-span-full h-14 border-0 rounded-xl bg-brand-red hover:bg-[#c9000b] text-white font-sans font-extrabold text-[17px] cursor-pointer shadow-sm transition-colors mt-2 disabled:opacity-60"
+                  className="col-span-full h-12 sm:h-[52px] border-0 rounded-full bg-brand-red hover:bg-[#c9000b] text-white font-sans font-extrabold text-[15px] sm:text-[16px] cursor-pointer shadow-sm transition-colors mt-1 disabled:opacity-60 flex items-center justify-center gap-2"
                 >
-                  {isRegistering ? 'Submitting application...' : 'Apply to become a stockist'}
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13" />
+                    <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                  </svg>
+                  <span>
+                    {isRegistering ? 'Submitting application...' : 'Apply to become a stockist'}
+                  </span>
                 </button>
               </form>
             </>
           )}
 
-          <div className="border-t border-line pt-5 flex flex-wrap justify-between items-center gap-3 text-[15px]">
+          <div className="border-t border-line pt-4 mt-6 flex flex-wrap justify-between items-center gap-3 text-[14px]">
             <span className="text-muted">Only buying one or two items?</span>
-            <Link href="/shop" className="font-bold text-brand-navy hover:text-brand-red">
-              Continue as a guest
+            <Link href="/shop" className="font-bold text-navy-deep hover:text-brand-red no-underline transition-colors">
+              Continue as a guest →
             </Link>
           </div>
         </div>
       </main>
+    </div>
     </div>
   );
 }

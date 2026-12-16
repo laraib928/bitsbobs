@@ -1,3 +1,5 @@
+import { escapeHtml } from '../escapeHtml';
+
 export interface TradeApprovalTemplateParams {
   customerName: string;
   businessName?: string;
@@ -21,7 +23,12 @@ export function renderTradeApprovalHtml({
   supportEmail,
   siteUrl,
 }: TradeApprovalTemplateParams): string {
-  const displayGreeting = customerName ? customerName.trim() : 'Customer';
+  const displayGreeting = escapeHtml(customerName ? customerName.trim() : 'Customer');
+  const safeSiteName = escapeHtml(siteName);
+  const safeLoginUrl = escapeHtml(loginUrl);
+  const safeSiteUrl = escapeHtml(siteUrl);
+  const safeSupportPhone = escapeHtml(supportPhone);
+  const safeSupportEmail = escapeHtml(supportEmail);
   const logoUrl = `${siteUrl.replace(/\/+$/, '')}/images/logo.png`;
 
   return `<!DOCTYPE html>
@@ -30,7 +37,7 @@ export function renderTradeApprovalHtml({
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <title>Your Trade Account Has Been Approved!</title>
+  <title>Your Bits N Bobs trade account has been approved</title>
   <!--[if mso]>
   <style type="text/css">
     body, table, td, p, a { font-family: Arial, sans-serif !important; }
@@ -93,7 +100,7 @@ export function renderTradeApprovalHtml({
               </p>
 
               <p style="margin: 0 0 26px 0; font-size: 15px; line-height: 1.6; color: #374151;">
-                You can now access your trade account and enjoy the benefits and services available to our approved trade customers.
+                You can now sign in to your trade account and start shopping at trade prices.
               </p>
 
               <!-- Trade Benefits Box -->
@@ -131,8 +138,8 @@ export function renderTradeApprovalHtml({
                     <table role="presentation" border="0" cellpadding="0" cellspacing="0">
                       <tr>
                         <td align="center" style="background-color: #E30512; border-radius: 9999px; box-shadow: 0 4px 8px rgba(227, 5, 18, 0.28);">
-                          <a href="${loginUrl}" target="_blank" style="display: inline-block; padding: 16px 40px; font-size: 16px; font-weight: 800; color: #FFFFFF; text-decoration: none; border-radius: 9999px; letter-spacing: 0.2px;">
-                            Login to Your Account &rarr;
+                          <a href="${safeLoginUrl}" target="_blank" style="display: inline-block; padding: 16px 44px; font-size: 17px; font-weight: 800; color: #FFFFFF; text-decoration: none; border-radius: 9999px; letter-spacing: 0.2px;">
+                            Sign in &rarr;
                           </a>
                         </td>
                       </tr>
@@ -156,7 +163,7 @@ export function renderTradeApprovalHtml({
               <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #100D22;">
                 Kind regards,<br>
                 <strong>Customer Support Team</strong><br>
-                ${siteName}
+                ${safeSiteName}
               </p>
             </td>
           </tr>
@@ -165,14 +172,14 @@ export function renderTradeApprovalHtml({
           <tr>
             <td style="background-color: #F9FAFB; border-top: 1px solid #E5E7EB; padding: 24px 32px; text-align: center;">
               <p style="margin: 0 0 8px 0; font-size: 13px; font-weight: 700; color: #1D1650;">
-                ${siteName}
+                ${safeSiteName}
               </p>
               <p style="margin: 0 0 8px 0; font-size: 12px; color: #6B7280; line-height: 1.5;">
-                Phone: <a href="tel:${supportPhone.replace(/\s+/g, '')}" style="color: #1D1650; font-weight: 600; text-decoration: none;">${supportPhone}</a> &bull; 
-                Email: <a href="mailto:${supportEmail}" style="color: #1D1650; font-weight: 600; text-decoration: none;">${supportEmail}</a>
+                Phone: <a href="tel:${safeSupportPhone.replace(/\s+/g, '')}" style="color: #1D1650; font-weight: 600; text-decoration: none;">${safeSupportPhone}</a> &bull; 
+                Email: <a href="mailto:${safeSupportEmail}" style="color: #1D1650; font-weight: 600; text-decoration: none;">${safeSupportEmail}</a>
               </p>
               <p style="margin: 0; font-size: 11px; color: #9CA3AF; line-height: 1.4;">
-                This email was sent to your registered trade account address. &copy; ${new Date().getFullYear()} ${siteName}. All rights reserved.
+                This email was sent to your registered trade account address. &copy; ${new Date().getFullYear()} ${safeSiteName}. All rights reserved.
               </p>
             </td>
           </tr>
@@ -197,7 +204,7 @@ export function renderTradeApprovalText({
 }: TradeApprovalTemplateParams): string {
   const displayGreeting = customerName ? customerName.trim() : 'Customer';
 
-  return `Subject: Your Trade Account Has Been Approved!
+  return `Subject: Your Bits N Bobs trade account has been approved
 
 Dear ${displayGreeting},
 
@@ -205,11 +212,9 @@ Good news!
 
 We are pleased to inform you that your Trade Account registration has been successfully reviewed and approved.
 
-Your account is now active. You can log in using your registered email address and password.
+Your account is now active. You can sign in using your registered email address and password to start shopping at trade prices.
 
-You can now access your trade account and enjoy the benefits and services available to our approved trade customers.
-
-Login to Your Account:
+Sign in:
 ${loginUrl}
 
 If you have any questions or need assistance, please feel free to contact our team.

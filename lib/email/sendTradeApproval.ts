@@ -61,7 +61,7 @@ export async function sendTradeApprovalEmail({
 
   const htmlContent = renderTradeApprovalHtml(templateParams);
   const textContent = renderTradeApprovalText(templateParams);
-  const subject = 'Your Trade Account Has Been Approved!';
+  const subject = 'Your Bits N Bobs trade account has been approved';
 
   const apiKey = process.env.RESEND_API_KEY?.trim();
   const isKeyConfigured = Boolean(apiKey && apiKey !== 're_placeholder' && !apiKey.includes('placeholder'));

@@ -104,7 +104,7 @@ function ProductPyramid({ className = '' }: { className?: string }) {
       {/* Paint Brush: left 1%, top 66.6%, width 26.5% */}
       <div className="absolute left-[1%] top-[66.6%] w-[26.5%] aspect-square bg-white rounded-[8px] sm:rounded-[14px] p-[3px] sm:p-[6px] shadow-[0_12px_28px_-10px_rgba(0,0,0,0.55)] sm:shadow-[0_20px_40px_-16px_rgba(0,0,0,0.55)] z-[4] transition-all duration-300 hover:scale-105 hover:-translate-y-1 hover:shadow-2xl cursor-pointer">
         <Image
-          src="/images/paint-brush.jpg"
+          src="/images/paint-brushes.jpg"
           alt=""
           width={150}
           height={150}

@@ -11,7 +11,7 @@ export function TopBar({ variant = 'public' }: TopBarProps) {
   const isTrade = variant === 'trade';
 
   return (
-    <div className={`${isTrade ? 'bg-[#1D1650]' : 'bg-[#14112E]'} text-white text-[14px]`}>
+    <div className={`hidden md:block ${isTrade ? 'bg-[#1D1650]' : 'bg-[#14112E]'} text-white text-[14px]`}>
       <div className="max-w-[1320px] mx-auto px-4 sm:px-8 py-2 sm:py-[10px] flex flex-wrap gap-x-8 gap-y-2 justify-between items-center">
         {/* On mobile / below md, hide long text and show only phone and social icons */}
         <span className="hidden md:inline">

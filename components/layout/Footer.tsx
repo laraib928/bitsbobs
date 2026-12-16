@@ -117,13 +117,10 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom copyright line & illustrative images notice */}
+        {/* Bottom copyright line */}
         <div className="pt-6 border-t border-[#2E2A52] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-[13px] text-[#A9A6C8]">
           <p className="m-0">
-            © 2026 Bits &apos;N&apos; Bobs. Company no. {SITE_CONFIG.placeholders.companyNumber}. VAT no. {SITE_CONFIG.placeholders.vatNumber}.
-          </p>
-          <p className="m-0 text-[12px] text-[#A9A6C8]/90">
-            Images are for illustration only. Colours and designs may vary slightly from the photographs shown.
+            © 2026 Bits &apos;N&apos; Bobs.
           </p>
         </div>
       </div>
